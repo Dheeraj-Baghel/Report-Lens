@@ -1,0 +1,1534 @@
+{
+  "split": "holdout",
+  "model": "openai/gpt-oss-20b",
+  "cases": [
+    {
+      "id": "danskgpt-pilot",
+      "http_status": 200,
+      "elapsed_ms": 52547,
+      "labeled_evidence": [
+        {
+          "source": "infosys-ar-24.pdf",
+          "pdf_page": 4,
+          "missing_anchors": []
+        }
+      ],
+      "response": {
+        "claims": [
+          {
+            "text": "It took about six weeks to get a first trial of the staff assistant running.",
+            "citations": [
+              {
+                "source": "infosys-ar-24.pdf",
+                "page": 4,
+                "scope": null,
+                "url": "/sources/infosys-ar-24.pdf#page=4"
+              }
+            ]
+          },
+          {
+            "text": "The assistant was powered by Microsoft’s Open AI services in Azure.",
+            "citations": [
+              {
+                "source": "infosys-ar-24.pdf",
+                "page": 4,
+                "scope": null,
+                "url": "/sources/infosys-ar-24.pdf#page=4"
+              }
+            ]
+          }
+        ]
+      },
+      "retrieval_ms": 801.73,
+      "evidence": {
+        "E1": {
+          "id": "infosys-ar-24.pdf:p4:c3",
+          "source": "infosys-ar-24.pdf",
+          "page": 4,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "up human staff to focus on more strategic objectives. Infosys responded with a plan to help Danske Bank set up an A-team and the appropriate generative AI technology to build a secure, ethical-by-design chat- based assistant – DanskeGPT. The intent was to prototype and scale a solution to accelerate personal productivity, first in a sandboxed environment for experimentation, while maintaining an abundance of caution that provides the guardrails to manage"
+        },
+        "E2": {
+          "id": "infosys-ar-24.pdf:p4:c6",
+          "source": "infosys-ar-24.pdf",
+          "page": 4,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "the parts of their business where the technology could have the most immediate impact. The effort also includes strategic moves to assemble a cross-functional team, including data science practitioners, legal experts, and business leaders, to scale the continued AI-powered transformation of Danske Bank. Danske Bank: Scaling assistive technology organization-wide “We are rapidly building capability to tackle hundreds of AI-powered ideas to drive productivity across our business units. From better insights"
+        },
+        "E3": {
+          "id": "infosys-ar-24.pdf:p4:c1",
+          "source": "infosys-ar-24.pdf",
+          "page": 4,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2023-24 7 Danske Bank is a Nordic bank, the largest retail bank in Denmark, with over 5 million retail customers. In the summer of 2023, the Bank announced its Forward ’28 strategy to strengthen the organization and create a more focused business trajectory to exceed its financial targets. With the maturing of generative AI, Danske Bank was quick to see its potential to revolutionize their industry"
+        },
+        "E4": {
+          "id": "infosys-ar-24.pdf:p4:c5",
+          "source": "infosys-ar-24.pdf",
+          "page": 4,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "DanskeGPT’s capabilities to assist them in their everyday activities – already seeing a 10-15% boost in productivity in some areas. Team Infosys continues to work, enhancing DanskeGPT with internal data, to deliver for Danske Bank new content, and enable new process improvements through effective ways of employing this flexible assistant. The team is also helping the Bank to quickly identify the parts of their business where the technology could have"
+        },
+        "E5": {
+          "id": "infosys-ar-24.pdf:p4:c4",
+          "source": "infosys-ar-24.pdf",
+          "page": 4,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "an abundance of caution that provides the guardrails to manage ethical and practical safeguards for issues like AI hallucinations. Microsoft’s Open AI services in Azure provided the foundation. From start to pilot, the solution was ready in about six weeks, and soon scaled for ethical and safe use for about 3,000 users. Today, Danske Bank’s entire employee base is harnessing DanskeGPT’s capabilities to assist them in their everyday activities –"
+        },
+        "E6": {
+          "id": "infosys-ar-24.pdf:p7:c5",
+          "source": "infosys-ar-24.pdf",
+          "page": 7,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "capabilities of our newly implemented data fabric by implementing a generative AI-powered sentiment analysis solution on Google Cloud, seamlessly integrating diverse data sources. This included data from sources such as Bazaar Voice, Intellytics, VoiceBot, ChatBot, and audio files. The generative AI solution included Chirp for speech-to- text conversion and Text Bison for sentiment analysis. Scalability, efficiency, and compliance with industry standards for data handling and model operationalization were seamlessly managed."
+        },
+        "E7": {
+          "id": "infosys-ar-24.pdf:p4:c2",
+          "source": "infosys-ar-24.pdf",
+          "page": 4,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "was quick to see its potential to revolutionize their industry and transform the way their own company operated, to increase efficiency and productivity, reduce costs, and open up new opportunities for growth. They were keen to start to explore a custom GPT indexed with their own business content to automate repetitive tasks and provide instant responses to tactical pursuits, freeing up human staff to focus on more strategic objectives. Infosys"
+        },
+        "E8": {
+          "id": "infosys-ar-24.pdf:p4:c7",
+          "source": "infosys-ar-24.pdf",
+          "page": 4,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "to drive productivity across our business units. From better insights and reporting to identifying risks and vulnerabilities, while improving our customer and company outcomes, we are prioritizing and delivering services into the bank with support from Infosys.’’ – Jan den Boer, Head Strategic Sourcing, Senior Vice President, Danske Bank Infosys Integrated Annual Report 2023-246"
+        },
+        "E9": {
+          "id": "infosys-ar-24.pdf:p7:c6",
+          "source": "infosys-ar-24.pdf",
+          "page": 7,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "standards for data handling and model operationalization were seamlessly managed. The solution delivers up to 50% greater efficiencies with automated consumer insights. The solution is now planned to be moved into production. LG Electronics USA, like Infosys, is acutely aware of their responsibility to deploy AI in an ethical manner. The company aims to develop AI systems that benefit all users, promote safe behavior and deliver delight to customers. LG"
+        },
+        "E10": {
+          "id": "infosys-ar-24.pdf:p7:c4",
+          "source": "infosys-ar-24.pdf",
+          "page": 7,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "unified data architecture to seamlessly integrate disparate data sources, including CRM systems, digital marketing platforms, competitor data, social media platforms, customer feedback channels, and transactional databases. Leveraging cutting-edge technologies and best practices, the data fabric solution served as the foundation for our automated consumer insights initiative. Infosys then conducted a Proof of Concept (POC) for customer sentiment analysis, leveraging the capabilities of our newly implemented data fabric by implementing a"
+        }
+      },
+      "model_claims": {
+        "claims": [
+          {
+            "text": "It took about six weeks to get a first trial of the staff assistant running.",
+            "evidence_ids": [
+              "E5"
+            ]
+          },
+          {
+            "text": "The assistant was powered by Microsoft’s Open AI services in Azure.",
+            "evidence_ids": [
+              "E5"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "sales-recommendations",
+      "http_status": 200,
+      "elapsed_ms": 6610,
+      "labeled_evidence": [
+        {
+          "source": "infosys-ar-24.pdf",
+          "pdf_page": 6,
+          "missing_anchors": [
+            "customer preferences and purchase history",
+            "wesco"
+          ]
+        }
+      ],
+      "response": {
+        "claims": [
+          {
+            "text": "Currys wanted generative AI to personalize what its sales teams suggest",
+            "citations": [
+              {
+                "source": "infosys-ar-24.pdf",
+                "page": 5,
+                "scope": null,
+                "url": "/sources/infosys-ar-24.pdf#page=5"
+              }
+            ]
+          },
+          {
+            "text": "The two kinds of information that would help tailor those suggestions are insights into customer journeys that impact conversion and the ability to query and summarize lengthy product documentation",
+            "citations": [
+              {
+                "source": "infosys-ar-24.pdf",
+                "page": 5,
+                "scope": null,
+                "url": "/sources/infosys-ar-24.pdf#page=5"
+              }
+            ]
+          }
+        ]
+      },
+      "retrieval_ms": 1311.36,
+      "evidence": {
+        "E1": {
+          "id": "infosys-ar-24.pdf:p5:c4",
+          "source": "infosys-ar-24.pdf",
+          "page": 5,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "worked with Currys to develop an ML- and AI-powered online conversion analytics engine to unearth insights into customer journeys that impact conversion. Currys is now advancing its exploration into the realm of generative AI. In tandem with Infosys, Currys is undertaking multiple programs to test and learn: • Gen AI-powered tools to query and summarize lengthy product documentation to support internal teams on their information needs • A smart repairs"
+        },
+        "E2": {
+          "id": "infosys-ar-24.pdf:p2:c4",
+          "source": "infosys-ar-24.pdf",
+          "page": 2,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "looking to solve tough business challenges with generative AI in ways that produce measurable outcomes for them. For example, supporting and personalizing customer interactions, bringing greater efficiencies to marketing and sales, improving the quality of code, and even enhancing personal and organizational productivity. They also clearly see that the advent of generative AI, with potential for more pervasive automation, will accelerate the pace of workforce transformation. Talent, across functions, will"
+        },
+        "E3": {
+          "id": "infosys-ar-24.pdf:p2:c7",
+          "source": "infosys-ar-24.pdf",
+          "page": 2,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "right here in this Integrated Annual Report. But what we hope you also won’t miss is to see how you too can navigate your next as generative AI paves the path forward for us all, and how Infosys can be the trusted partner on that journey into the future. Gen AI: Ushering in the next era of business Would you like to see yourself on the Infosys Annual report cover?"
+        },
+        "E4": {
+          "id": "infosys-ar-24.pdf:p17:c1",
+          "source": "infosys-ar-24.pdf",
+          "page": 17,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2023-24 Infosys Integrated Annual Report 2023-24 32 33 Letter to the Shareholder Performance overview Dear shareholder, Infosys is the leading company in AI and generative AI today. We are working on several projects with clients to help them benefit from generative AI. These projects are in software engineering, process optimization, customer support, advisory services, as well as sales and marketing. They are helping our clients reduce"
+        },
+        "E5": {
+          "id": "infosys-ar-24.pdf:p1:c1",
+          "source": "infosys-ar-24.pdf",
+          "page": 1,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "Generative AI and You Integrated Annual Report 2023-24"
+        },
+        "E6": {
+          "id": "infosys-ar-24.pdf:p3:c5",
+          "source": "infosys-ar-24.pdf",
+          "page": 3,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "reduced data latency and cost across the 150+ reports of operational insights that the business counts on. The new generative AI-powered knowledge repository enables the platform’s support team to provide quicker responses to queries, resulting in an 18% reduction in support ticket volume. This newfound agility, along with the self-service capabilities added to the platform, has resulted in a sharp increase in internal customer satisfaction. Microsoft Corporation: Transforming platform engineering."
+        },
+        "E7": {
+          "id": "infosys-ar-24.pdf:p5:c5",
+          "source": "infosys-ar-24.pdf",
+          "page": 5,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "internal teams on their information needs • A smart repairs and services assistant to guide on simple fixes, with the potential to reduce false returns and call volumes • Sentiment analysis and summarization based on customer feedback from surveys, to guide identification of opportunities to improve customer service experience. Currys: Driving step-change evolution of sales ROI “We exist to help everyone enjoy amazing technology. As a tech retailer, it’s in"
+        },
+        "E8": {
+          "id": "infosys-ar-24.pdf:p5:c3",
+          "source": "infosys-ar-24.pdf",
+          "page": 5,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "on its pricing, personalization, e-commerce and service strategies. Currys partnered with Infosys to build an ML- and AI-based price recommendation engine, co-developing decision- support capabilities and internal tooling, yielding strong predictive pricing performance. These recommendations are driving sustained profitable sales for Currys through better-adapted and optimized omnichannel pricing. With e-commerce bringing in 45% of Currys UK&I revenues, Infosys also simultaneously worked with Currys to develop an ML- and AI-powered online"
+        },
+        "E9": {
+          "id": "infosys-ar-24.pdf:p2:c5",
+          "source": "infosys-ar-24.pdf",
+          "page": 2,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "accelerate the pace of workforce transformation. Talent, across functions, will need support to imbibe new skills, and some will even prep for entirely new jobs that didn’t exist before. Generative AI, if embraced responsibly, could drive productivity growth and support a more sustainable, inclusive world. Embracing AI responsibly also means keeping track of emerging AI regulations across countries and jurisdictions while ensuring compliance. Existing processes, policies, guidelines, and tooling will"
+        },
+        "E10": {
+          "id": "infosys-ar-24.pdf:p2:c3",
+          "source": "infosys-ar-24.pdf",
+          "page": 2,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "compliance are just as real. A common acknowledgment is that very few of the gen AI pilots, when considered at scale, promise to deliver tangible business value. In the months to follow, we believe, some ongoing AI pilots will scale to strategic AI programs that will then help pave the way for AI-led business transformations. Our clients, across industries, are looking to solve tough business challenges with generative AI in"
+        }
+      },
+      "model_claims": {
+        "claims": [
+          {
+            "text": "Currys wanted generative AI to personalize what its sales teams suggest",
+            "evidence_ids": [
+              "E1"
+            ]
+          },
+          {
+            "text": "The two kinds of information that would help tailor those suggestions are insights into customer journeys that impact conversion and the ability to query and summarize lengthy product documentation",
+            "evidence_ids": [
+              "E1"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "hatch-existing-sites",
+      "http_status": 200,
+      "elapsed_ms": 4847,
+      "labeled_evidence": [
+        {
+          "source": "infosys-ar-25.pdf",
+          "pdf_page": 6,
+          "missing_anchors": []
+        }
+      ],
+      "response": {
+        "claims": [
+          {
+            "text": "Existing physical sites are captured using photogrammetry and lasergrammetry technologies.",
+            "citations": [
+              {
+                "source": "infosys-ar-25.pdf",
+                "page": 6,
+                "scope": null,
+                "url": "/sources/infosys-ar-25.pdf#page=6"
+              }
+            ]
+          },
+          {
+            "text": "The capture process produces intelligent 3D models and digital twins of the sites.",
+            "citations": [
+              {
+                "source": "infosys-ar-25.pdf",
+                "page": 6,
+                "scope": null,
+                "url": "/sources/infosys-ar-25.pdf#page=6"
+              }
+            ]
+          }
+        ]
+      },
+      "retrieval_ms": 1591.94,
+      "evidence": {
+        "E1": {
+          "id": "infosys-ar-25.pdf:p6:c4",
+          "source": "infosys-ar-25.pdf",
+          "page": 6,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "integrate seamlessly with Hatch’s existing systems, ensuring efficient project delivery. On a related front, Hatch’s leading AI work for brownfield assets is allowing them to digitize their existing infrastructure using photogrammetry and lasergrammetry technologies to produce the corresponding intelligent 3D models and digital twins. “Our strategic vision for enterprise AI leverages the benefits of the technology but ensures that all decisions regarding our engineering work are made by capable human"
+        },
+        "E2": {
+          "id": "infosys-ar-25.pdf:p6:c3",
+          "source": "infosys-ar-25.pdf",
+          "page": 6,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "optimize operations by leveraging gen AI responsibly at enterprise scale. They invited Infosys to partner with them on this journey. As an example of progress made early on as they navigated the enterprise AI landscape, Hatch leveraged AI-powered virtual assistants and agentic AI to amplify their engineers, boost their productivity and enable them to resolve queries faster. These AI-based solutions integrate seamlessly with Hatch’s existing systems, ensuring efficient project delivery."
+        },
+        "E3": {
+          "id": "infosys-ar-25.pdf:p6:c5",
+          "source": "infosys-ar-25.pdf",
+          "page": 6,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "decisions regarding our engineering work are made by capable human staff. Enterprise AI is a robust enabler that we use to provide additional benefits and cost efficiencies for our clients. We are leveraging Infosys’ services and pioneering research in AI to help us achieve these goals.” – Maurice Tayeh, Global Chief Information Officer, Hatch Hatch: Smartly reengineering our world for good Infosys Integrated Annual Report 2024-25 11Infosys Integrated Annual Report"
+        },
+        "E4": {
+          "id": "infosys-ar-25.pdf:p27:c10",
+          "source": "infosys-ar-25.pdf",
+          "page": 27,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "a broad range of capabilities, including algorithmic noise reduction and context-aware notifications. The digital operations suite delivers unified observability across both infrastructure and application layers, while also providing insights into capacity utilization and cost efficiency. It is designed to ingest and process large volumes of data from diverse sources within the IT ecosystem. Leveraging AI, machine learning (ML), and deep learning (DL) algorithms, the platform identifies opportunities for remediation and"
+        },
+        "E5": {
+          "id": "infosys-ar-25.pdf:p162:c1",
+          "source": "infosys-ar-25.pdf",
+          "page": 162,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2024-25 190 2. Does the entity have any sites / facilities identified as designated consumers (DCs) under the Performance, Achieve and Trade (PAT) Scheme of the Government of India? (Y / N) If yes, disclose whether targets set under the PAT scheme have been achieved. In case targets have not been achieved, provide the remedial action taken, if any. Not applicable for IT sector 3. Provide"
+        },
+        "E6": {
+          "id": "infosys-ar-25.pdf:p102:c2",
+          "source": "infosys-ar-25.pdf",
+          "page": 102,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "progress of tech stack modernization and deployment, cloud security governance, subsidiary landscape, AI and quantum computing P Reviewed the external threat landscape and environment, vulnerability management, incident metrics, global ransomware attacks, and Infosys’ preparedness, including crisis management and scenario analysis P Reviewed the details of cybersecurity incidents and the progress of mitigation actions P Frequency A Annually Q Quarterly P Periodically Corporate governance report"
+        },
+        "E7": {
+          "id": "infosys-ar-25.pdf:p6:c2",
+          "source": "infosys-ar-25.pdf",
+          "page": 6,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "in over 150 countries, to challenge the status quo and create positive change. As a digitally mature organization, Hatch is continuously investing into and innovating with integrating AI, data analytics, and automation for engineering and project management processes. With a strong foundation laid for robust systems and processes along with reliable data, Hatch started to accelerate their decision-making and to optimize operations by leveraging gen AI responsibly at enterprise scale."
+        },
+        "E8": {
+          "id": "infosys-ar-25.pdf:p6:c6",
+          "source": "infosys-ar-25.pdf",
+          "page": 6,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "good Infosys Integrated Annual Report 2024-25 11Infosys Integrated Annual Report 2024-2510"
+        },
+        "E9": {
+          "id": "infosys-ar-25.pdf:p27:c11",
+          "source": "infosys-ar-25.pdf",
+          "page": 27,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "learning (DL) algorithms, the platform identifies opportunities for remediation and optimization, driving operational excellence. Public cloud adoption Majority of internal IT applications have been moved to public cloud infrastructure. All our employees have been enabled for cloud- based collaboration for messaging, presence, video, and other requirements. Additionally, cloud- based unified internet access and secure private access has enhanced hybrid work experience. The shift to cloud has helped in optimizing the"
+        },
+        "E10": {
+          "id": "infosys-ar-25.pdf:p27:c9",
+          "source": "infosys-ar-25.pdf",
+          "page": 27,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "and touch- less management of the life cycle of infrastructure components. This methodology overcomes the traditional challenges such as growing scale of infrastructure, elastic demand, speed and consistency of deployment and interdependence between teams. This initiative delivered significant number of playbooks for automating platform-related processes across hybrid cloud. AIOps-powered digital operations InfosysIT has implemented an advanced AIOps platform equipped with a broad range of capabilities, including algorithmic noise reduction and"
+        }
+      },
+      "model_claims": {
+        "claims": [
+          {
+            "text": "Existing physical sites are captured using photogrammetry and lasergrammetry technologies.",
+            "evidence_ids": [
+              "E1"
+            ]
+          },
+          {
+            "text": "The capture process produces intelligent 3D models and digital twins of the sites.",
+            "evidence_ids": [
+              "E1"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "climate-beyond-neutral",
+      "http_status": 200,
+      "elapsed_ms": 3075,
+      "labeled_evidence": [
+        {
+          "source": "infosys-ar-25.pdf",
+          "pdf_page": 26,
+          "missing_anchors": []
+        }
+      ],
+      "response": {
+        "claims": [
+          {
+            "text": "Infosys says it is moving beyond merely balancing its carbon emissions by pursuing climate positivity—investing in regenerative practices, nature‑based solutions, and green innovations that restore ecosystems and sequester more carbon than it emits.",
+            "citations": [
+              {
+                "source": "infosys-ar-25.pdf",
+                "page": 26,
+                "scope": null,
+                "url": "/sources/infosys-ar-25.pdf#page=26"
+              }
+            ]
+          }
+        ]
+      },
+      "retrieval_ms": 964.76,
+      "evidence": {
+        "E1": {
+          "id": "infosys-ar-25.pdf:p26:c1",
+          "source": "infosys-ar-25.pdf",
+          "page": 26,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2024-25 Infosys Integrated Annual Report 2024-25 50 51 Natural Capital Delivering value Decades before climate change emerged as a global boardroom priority, Infosys had recognized that natural capital is integral to long-term value creation. Our approach to managing environmental impact is holistic, scientific, and anchored in responsible growth. We have pledged to maintain carbon neutrality across Scope 1, 2, and 3 emissions. Our commitment goes beyond"
+        },
+        "E2": {
+          "id": "infosys-ar-25.pdf:p67:c1",
+          "source": "infosys-ar-25.pdf",
+          "page": 67,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2024-25 95 We are also implementing large-scale carbon sequestration projects through nature-based solutions, including agroforestry initiatives. These projects go beyond environmental benefits, positively impacting small and marginal farmers by improving soil health, food security, and climate resilience. Carbon neutral events: Infosys is committed to hosting carbon neutral events as part of its broader climate action strategy. Infosys ensures that all event-related emissions are carefully measured, minimized,"
+        },
+        "E3": {
+          "id": "infosys-ar-25.pdf:p26:c18",
+          "source": "infosys-ar-25.pdf",
+          "page": 26,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "actively creating a net environmental benefit. Climate positivity includes investing in regenerative practices and green innovations that restore ecosystems, sequestering more carbon than we emit, and strengthening the planet’s resilience. At Infosys, we see this as a natural extension of our long- standing sustainability ethos. By embedding climate-positive thinking into our operations, products, and community programs, we aim to redefine what corporate climate leadership looks like in the coming decades."
+        },
+        "E4": {
+          "id": "infosys-ar-25.pdf:p9:c13",
+          "source": "infosys-ar-25.pdf",
+          "page": 9,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "our people have molded our unique culture We have long-established paths for employee upskilling and reskilling, and our efforts have been well-rewarded, providing value to our people and us. Infosys remains committed to nurture an inclusive workplace for our diverse talent. Natural Capital Climate action has been a key focus area in protecting and preserving our Natural Capital. We have been at the forefront of the ESG movement and became"
+        },
+        "E5": {
+          "id": "infosys-ar-25.pdf:p137:c2",
+          "source": "infosys-ar-25.pdf",
+          "page": 137,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Increased revenue through development and / or expansion of services to help our customers manage their climate change risks. – Savings from use of lower- emission sources of energy – Lead action globally on climate change through advocacy Positive : Scope to improve Infosys’ competitiveness and capitalize on evolving client preferences by leveraging our expertise in sustainability, low- carbon transition and digital/IT to support our clients on their sustainability and"
+        },
+        "E6": {
+          "id": "infosys-ar-25.pdf:p65:c3",
+          "source": "infosys-ar-25.pdf",
+          "page": 65,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "above table includes assets which have been completed in fiscal 2025. Amount spent in fiscal 2025 and does not indicate the complete value of the asset. (1) The details of CSR projects less than `1 crore will be made available on the website, at https://www.infosys.com/investors/reports-filings/documents/csr-capital-assets2024-25.pdf (2) Amount spent in previous fiscal years: (i) Equipment for an advanced chemical biology lab setup: `3.90 crore (ii) Providing medical equipment: `19.31 crore (iii)"
+        },
+        "E7": {
+          "id": "infosys-ar-25.pdf:p26:c2",
+          "source": "infosys-ar-25.pdf",
+          "page": 26,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Scope 1, 2, and 3 emissions. Our commitment goes beyond compliance – it is about leading by example and setting new standards in corporate climate responsibility. We are now evolving from carbon neutrality to climate positivity – investing in regenerative practices, nature- based solutions, and green innovation to restore ecosystems and capture more carbon than we emit. Our commitment is not just to reduce harm, but to create lasting environmental"
+        },
+        "E8": {
+          "id": "infosys-ar-25.pdf:p67:c2",
+          "source": "infosys-ar-25.pdf",
+          "page": 67,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Infosys ensures that all event-related emissions are carefully measured, minimized, and offset through certified projects. This approach not only reinforces the Company’s pledge toward climate positivity, but also demonstrates Infosys’ intent to extend our sustainability practices to external-facing events as well. In fiscal 2025, eight events organized by Infosys were declared carbon neutral. Health, Safety and Environment Our Health, Safety, and Environmental Management System (HSEMS) reflects our commitment to creating"
+        },
+        "E9": {
+          "id": "infosys-ar-25.pdf:p26:c19",
+          "source": "infosys-ar-25.pdf",
+          "page": 26,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "what corporate climate leadership looks like in the coming decades. It’s not just about doing less harm, but about doing more good. As we look to the future, we remain committed to being a catalyst for positive change, proving that sustainable development is not just possible – it is essential."
+        },
+        "E10": {
+          "id": "infosys-ar-25.pdf:p26:c17",
+          "source": "infosys-ar-25.pdf",
+          "page": 26,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "upskill 12,000 individuals, back 30 innovators, and advance performance measurement, policy, and financing mechanisms – all building on our own journey of saving over US$250 million through high-performance buildings. Climate positivity: The next frontier As we progress toward environmental stewardship, we are evolving from climate neutrality towards climate positivity – a paradigm where our actions go beyond neutralizing emissions to actively creating a net environmental benefit. Climate positivity includes investing"
+        }
+      },
+      "model_claims": {
+        "claims": [
+          {
+            "text": "Infosys says it is moving beyond merely balancing its carbon emissions by pursuing climate positivity—investing in regenerative practices, nature‑based solutions, and green innovations that restore ecosystems and sequester more carbon than it emits.",
+            "evidence_ids": [
+              "E1",
+              "E7"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "geography-revenue-shares",
+      "http_status": 200,
+      "elapsed_ms": 2125,
+      "labeled_evidence": [
+        {
+          "source": "infosys-ar-25.pdf",
+          "pdf_page": 10,
+          "missing_anchors": []
+        }
+      ],
+      "response": {
+        "claims": [
+          {
+            "text": "57.9% of revenue came from North America",
+            "citations": [
+              {
+                "source": "infosys-ar-25.pdf",
+                "page": 10,
+                "scope": null,
+                "url": "/sources/infosys-ar-25.pdf#page=10"
+              },
+              {
+                "source": "infosys-ar-25.pdf",
+                "page": 32,
+                "scope": null,
+                "url": "/sources/infosys-ar-25.pdf#page=32"
+              }
+            ]
+          },
+          {
+            "text": "29.8% of revenue came from Europe",
+            "citations": [
+              {
+                "source": "infosys-ar-25.pdf",
+                "page": 10,
+                "scope": null,
+                "url": "/sources/infosys-ar-25.pdf#page=10"
+              },
+              {
+                "source": "infosys-ar-25.pdf",
+                "page": 32,
+                "scope": null,
+                "url": "/sources/infosys-ar-25.pdf#page=32"
+              }
+            ]
+          }
+        ]
+      },
+      "retrieval_ms": 309.37,
+      "evidence": {
+        "E1": {
+          "id": "infosys-ar-25.pdf:p10:c4",
+          "source": "infosys-ar-25.pdf",
+          "page": 10,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "To amplify human potential and create the next opportunity for people, businesses and communities Revenue by geography Regions 2024-25 North America 57.9 % Europe 29.8% Rest of the World 9.2% India 3.1% 292 No. of offices 59 No. of countries For details of our global locations, visit https://www.infosys.com/investors/reports-filings/documents/global-presence2025.pdf Global presence Corporate overview Infosys began its operations in a small apartment office in Pune, India, in 1981. Today, we have offices"
+        },
+        "E2": {
+          "id": "infosys-ar-25.pdf:p32:c3",
+          "source": "infosys-ar-25.pdf",
+          "page": 32,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "(4) MFG (5) Hi-Tech (6) LS (7) Others (8) Revenue distribution by business segments (in %) 20252024 3.1 3.0 7.5 7.38.1 8.0 14.5 15.513.0 13.311.7 11.714.7 13.5 27.4 27.7 North America Europe Rest of the World India 2.5 3.1 9.8 9.2 27.6 29.8 60.1 57.9 Board’s report"
+        },
+        "E3": {
+          "id": "infosys-ar-25.pdf:p75:c3",
+          "source": "infosys-ar-25.pdf",
+          "page": 75,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "2 24.1 2024 22.1 30.6 20.5 27.6 18.8 25.4 25.2 16.0 23.7 The following graph sets forth our revenue by geography: (In ₹ crore) (60.1%) (9.8%) (27.6%) (2.5%) % growth - 2025 North America – 2.1% Europe – 15.0% India – 29.2% Rest of the World – (0.8%) Total growth 6.1% 92,411 15,111 1,53,670 3,881 42,267 (57.9%) (9.2%) (29.8%) (3.1%) 94,397 14,984 5,014 48,595 Total 20242025 1,62,990 Total Overall segment"
+        },
+        "E4": {
+          "id": "infosys-ar-25.pdf:p322:c2",
+          "source": "infosys-ar-25.pdf",
+          "page": 322,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "₹ crore) Particulars Year ended March 31, 2025 2024 Revenues by Geography* North America 94,397 92, 411 Europe 48,595 42,267 India 5,014 3,881 Rest of the world 14,984 15,111 Total 1,62,990 1,53,670 * Geographical revenue is based on the domicile of customer. The percentage of revenue from fixed-price contracts for the year ended March 31, 2025 and March 31, 2024 is 54% and 53%, respectively. Trade receivables and contract balances"
+        },
+        "E5": {
+          "id": "infosys-ar-25.pdf:p322:c1",
+          "source": "infosys-ar-25.pdf",
+          "page": 322,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2024-25 350 below presents disaggregated revenues from contracts with customers by geography and contract type. The Group believes that this disaggregation best depicts how the nature, amount, timing and uncertainty of revenues and cash flows are affected by industry, market and other economic factors. For the year ended March 31, 2025 and March 31, 2024: (In ₹ crore) Particulars Year ended March 31, 2025 2024 Revenues"
+        },
+        "E6": {
+          "id": "infosys-ar-25.pdf:p171:c2",
+          "source": "infosys-ar-25.pdf",
+          "page": 171,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "markets – including, but not limited to, the US, Canada, Europe, Australia, and India – to build mutually beneficial partnerships. Read more at https://www.infosys.com/ investors/corporate-governance/Documents/CodeofConduct.pdf. S.No Public policy advocated Method resorted for such advocacy Whether information is available in public domain (Yes/No) Frequency of review by the Board (Annually/Half-yearly/quarterly/ others-please specify) Web link, if available 1 EU AI Act Meetings and submissions to the EU Commission, Council and Parliament Yes"
+        },
+        "E7": {
+          "id": "infosys-ar-25.pdf:p10:c5",
+          "source": "infosys-ar-25.pdf",
+          "page": 10,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "office in Pune, India, in 1981. Today, we have offices across six continents. Countries where we operate Infosys is a global leader in next- generation digital services and consulting, focusing on delivering AI, cloud and other digital solutions for specific industries in more than 59 countries. We are the enterprise AI partner of choice for our clients as they navigate their business transformation. We enable them with an AI-first foundation."
+        },
+        "E8": {
+          "id": "infosys-ar-25.pdf:p10:c3",
+          "source": "infosys-ar-25.pdf",
+          "page": 10,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "standards in our business and transactions and be an exemplar for the industry and ourselves Integrity and transparency To be ethical, sincere and open in all our transactions Fairness To be objective and transaction- oriented, and thereby earn trust and respect Excellence To strive relentlessly, constantly improve ourselves, our teams, our services and products to become the best Our Purpose To amplify human potential and create the next opportunity for"
+        },
+        "E9": {
+          "id": "infosys-ar-25.pdf:p32:c2",
+          "source": "infosys-ar-25.pdf",
+          "page": 32,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "in Manufacturing (6) Hi-Tech – Includes enterprises in Hi-Tech (7) LS – Includes enterprises in Life Sciences and Healthcare (8) Others – Includes segments of businesses in India, Japan, China, Infosys Public Services and other enterprises in public services Revenue distribution by geographical segments (in %) Revenue distribution by business segments (in %) FS (1) Retail (2) COM (3) EURS (4) MFG (5) Hi-Tech (6) LS (7) Others (8) Revenue"
+        },
+        "E10": {
+          "id": "infosys-ar-25.pdf:p75:c4",
+          "source": "infosys-ar-25.pdf",
+          "page": 75,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "94,397 14,984 5,014 48,595 Total 20242025 1,62,990 Total Overall segment profitability has increased primarily on account of an increase in foreign currency translation benefits, benefit from Project Maximus arising from Value-Based Selling, and Lean and Automation, improved utilization, and an insurance claim receivable relating to a cyber event pertaining to fiscal 2024, partially offset by higher employee compensation, higher cost of third-party items bought for service delivery to clients and"
+        }
+      },
+      "model_claims": {
+        "claims": [
+          {
+            "text": "57.9% of revenue came from North America",
+            "evidence_ids": [
+              "E1",
+              "E2"
+            ]
+          },
+          {
+            "text": "29.8% of revenue came from Europe",
+            "evidence_ids": [
+              "E1",
+              "E2"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "fy24-trade-receivable-columns",
+      "http_status": 200,
+      "elapsed_ms": 2088,
+      "labeled_evidence": [
+        {
+          "source": "infosys-ar-24.pdf",
+          "pdf_page": 270,
+          "missing_anchors": [
+            "trade receivables 2.8 30,193 25,424"
+          ]
+        }
+      ],
+      "response": {
+        "claims": [
+          {
+            "text": "Trade receivables at the end of March 2024 were 30,193 crore rupees.",
+            "citations": [
+              {
+                "source": "infosys-ar-24.pdf",
+                "page": 302,
+                "scope": "consolidated",
+                "url": "/sources/infosys-ar-24.pdf#page=302"
+              }
+            ]
+          },
+          {
+            "text": "Trade receivables at the end of March 2023 were 25,424 crore rupees.",
+            "citations": [
+              {
+                "source": "infosys-ar-24.pdf",
+                "page": 302,
+                "scope": "consolidated",
+                "url": "/sources/infosys-ar-24.pdf#page=302"
+              }
+            ]
+          }
+        ]
+      },
+      "retrieval_ms": 437.26,
+      "evidence": {
+        "E1": {
+          "id": "infosys-ar-24.pdf:p252:c1",
+          "source": "infosys-ar-24.pdf",
+          "page": 252,
+          "statement_scope": "standalone",
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2023-24 279 The details of amounts due to or due from related parties as at March 31, 2024 and March 31, 2023 are as follows: (In ₹ crore) Particulars As at March 31, 2024 2023 Trade receivables BASE life science A/S 3 1 BASE life science AG 2 – Infosys China 2 1 Infosys Mexico 3 2 Infosys BPM Limited 15 10 Infy Consulting Company Limited"
+        },
+        "E2": {
+          "id": "infosys-ar-24.pdf:p317:c5",
+          "source": "infosys-ar-24.pdf",
+          "page": 317,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "to consideration is dependent on completion of contractual milestones. Invoicing in excess of earnings are classified as unearned revenue. Trade receivables and unbilled revenues are presented net of impairment in the consolidated Balance Sheet. During the year ended March 31, 2024 and March 31, 2023, the Company recognized revenue of ₹5,432 crore and ₹5,387 crore arising from opening unearned revenue as of April 1, 2023 and April 1, 2022, respectively."
+        },
+        "E3": {
+          "id": "infosys-ar-24.pdf:p320:c7",
+          "source": "infosys-ar-24.pdf",
+          "page": 320,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "ended March 31, 2024 and March 31, 2023 is as follows : (In ₹ crore) Particulars Year ended March 31, 2024 2023 Balance at the beginning 358 372 Additions – 6 Deletions (346) – Interest income accrued during the period – 13 Lease receipts (3) (63) Translation difference – 30 Balance at the end 9 358 Leases not yet commenced to which Group is committed is ₹497 crore for a"
+        },
+        "E4": {
+          "id": "infosys-ar-24.pdf:p302:c7",
+          "source": "infosys-ar-24.pdf",
+          "page": 302,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "Balance at the end 953 961 The gross carrying amount of a financial asset is written off (either partially or in full) when there is no realistic prospect of recovery. Credit exposure (In ₹ crore) Particulars Year ended March 31, 2024 2023 Trade receivables 30,193 25,424 Unbilled revenues 14,548 16,738 Days sales outstanding was 71 days and 62 days as of March 31, 2024 and March 31, 2023, respectively. Credit"
+        },
+        "E5": {
+          "id": "infosys-ar-24.pdf:p317:c6",
+          "source": "infosys-ar-24.pdf",
+          "page": 317,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "as of April 1, 2023 and April 1, 2022, respectively. During the year ended March 31, 2024 and March 31, 2023, ₹7,023 crore and ₹5,950 crore of unbilled revenue pertaining to other fixed-price and fixed-time frame contracts as of April 1, 2023 and April 1, 2022, respectively has been reclassified to trade receivables upon billing to customers on completion of milestones. Remaining performance obligation disclosure The remaining performance obligation disclosure"
+        },
+        "E6": {
+          "id": "infosys-ar-24.pdf:p209:c2",
+          "source": "infosys-ar-24.pdf",
+          "page": 209,
+          "statement_scope": "standalone",
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "year ended March 31, 2024 and March 31, 2023 is as follows : (In ₹ crore) Particulars As at March 31, 2024 2023 Balance at the beginning 4,266 3,786 Additions 590 883 Finance cost accrued during the period 166 151 Deletions (413) (26) Payment of lease liabilities (852) (706) Translation difference 9 178 Balance at the end 3,766 4,266 The details regarding the contractual maturities of lease liabilities as at"
+        },
+        "E7": {
+          "id": "infosys-ar-24.pdf:p252:c2",
+          "source": "infosys-ar-24.pdf",
+          "page": 252,
+          "statement_scope": "standalone",
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "2 Infosys BPM Limited 15 10 Infy Consulting Company Limited 12 11 Infosys Public Services 55 90 Infosys Public Services Canada Inc. 10 – Infosys Sweden 7 6 Fluido Oy 3 1 Simplus Australia Pty Ltd 1 1 Infosys McCamish Systems LLC 45 66 Panaya Ltd 2 2 Infosys Compaz Pte Ltd 55 61 Stater Nederland B.V. 1 7 Outbox systems Inc. dba Simplus (US) – 1 Infosys Luxembourg S.a.r.l"
+        },
+        "E8": {
+          "id": "infosys-ar-24.pdf:p317:c4",
+          "source": "infosys-ar-24.pdf",
+          "page": 317,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "and is due only after a passage of time. Invoicing to the clients for other fixed-price contracts is based on milestones as defined in the contract and therefore the timing of revenue recognition is different from the timing of invoicing to the customers. Therefore, unbilled revenues for other fixed-price contracts (contract asset) are classified as non-financial asset because the right to consideration is dependent on completion of contractual milestones. Invoicing"
+        },
+        "E9": {
+          "id": "infosys-ar-24.pdf:p320:c8",
+          "source": "infosys-ar-24.pdf",
+          "page": 320,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "to which Group is committed is ₹497 crore for a lease term ranging from three years to eight years."
+        },
+        "E10": {
+          "id": "infosys-ar-24.pdf:p320:c6",
+          "source": "infosys-ar-24.pdf",
+          "page": 320,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "lease liabilities as the current assets are sufficient to meet the obligations related to lease liabilities as and when they fall due. Rental expense recorded for short-term leases was ₹97 crore and ₹92 crore for the year ended March 31, 2024 and March 31, 2023, respectively. The movement in the net investment in sublease of ROU assets during the year ended March 31, 2024 and March 31, 2023 is as"
+        }
+      },
+      "model_claims": {
+        "claims": [
+          {
+            "text": "Trade receivables at the end of March 2024 were 30,193 crore rupees.",
+            "evidence_ids": [
+              "E4"
+            ]
+          },
+          {
+            "text": "Trade receivables at the end of March 2023 were 25,424 crore rupees.",
+            "evidence_ids": [
+              "E4"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "fy25-lease-liability-rows",
+      "http_status": 200,
+      "elapsed_ms": 2722,
+      "labeled_evidence": [
+        {
+          "source": "infosys-ar-25.pdf",
+          "pdf_page": 275,
+          "missing_anchors": [
+            "lease liabilities 2.21 5,772 6,400",
+            "lease liabilities 2.21 2,455 1,959"
+          ]
+        }
+      ],
+      "response": {
+        "claims": [
+          {
+            "text": "Current lease liabilities as of March 31, 2025 (consolidated) were ₹2,455 crore.",
+            "citations": [
+              {
+                "source": "infosys-ar-25.pdf",
+                "page": 326,
+                "scope": "consolidated",
+                "url": "/sources/infosys-ar-25.pdf#page=326"
+              }
+            ]
+          },
+          {
+            "text": "Non‑current lease liabilities as of March 31, 2025 (consolidated) were ₹5,772 crore.",
+            "citations": [
+              {
+                "source": "infosys-ar-25.pdf",
+                "page": 326,
+                "scope": "consolidated",
+                "url": "/sources/infosys-ar-25.pdf#page=326"
+              }
+            ]
+          }
+        ]
+      },
+      "retrieval_ms": 484.33,
+      "evidence": {
+        "E1": {
+          "id": "infosys-ar-25.pdf:p212:c1",
+          "source": "infosys-ar-25.pdf",
+          "page": 212,
+          "statement_scope": "standalone",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2024-25 240 The break-up of current and non-current lease liabilities as at March 31, 2025 and March 31, 2024 is as follows: (In ₹ crore) Particulars As at March 31, 2025 2024 Current lease liabilities 765 678 Non-current lease liabilities 2,694 3,088 Total 3,459 3,766 The movement in lease liabilities during the year ended March 31, 2025 and March 31, 2024 is as follows: (In ₹"
+        },
+        "E2": {
+          "id": "infosys-ar-25.pdf:p326:c1",
+          "source": "infosys-ar-25.pdf",
+          "page": 326,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2024-25 354 The following is the break-up of current and non-current lease liabilities as at March 31, 2025 and March 31, 2024: (In ₹ crore) Particulars Year ended March 31, 2025 2024 Current lease liabilities 2,455 1,959 Non-current lease liabilities 5,772 6,400 Total 8,227 8,359 The movement in lease liabilities during the year ended March 31, 2025 and March 31, 2024 is as follows: (In ₹"
+        },
+        "E3": {
+          "id": "infosys-ar-25.pdf:p212:c3",
+          "source": "infosys-ar-25.pdf",
+          "page": 212,
+          "statement_scope": "standalone",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "of lease liabilities as at March 31, 2025 and March 31, 2024 on an undiscounted basis are as follows: (In ₹ crore) Particulars As at March 31, 2025 2024 Less than one year 812 803 One to five years 2,152 2,735 More than five years 990 819 Total 3,954 4,357 The Company does not face a significant liquidity risk with regard to its lease liabilities as the current assets are"
+        },
+        "E4": {
+          "id": "infosys-ar-25.pdf:p212:c2",
+          "source": "infosys-ar-25.pdf",
+          "page": 212,
+          "statement_scope": "standalone",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "2025 and March 31, 2024 is as follows: (In ₹ crore) Particulars As at March 31, 2025 2024 Balance at the beginning 3,766 4,266 Additions 718 590 Finance cost accrued during the period 162 166 Deletions (394) (413) Payment of lease liabilities (859) (852) Translation Difference 66 9 Balance at the end 3,459 3,766 The details regarding the contractual maturities of lease liabilities as at March 31, 2025 and March"
+        },
+        "E5": {
+          "id": "infosys-ar-25.pdf:p326:c2",
+          "source": "infosys-ar-25.pdf",
+          "page": 326,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "2025 and March 31, 2024 is as follows: (In ₹ crore) Particulars Year ended March 31, 2025 2024 Balance at the beginning 8,359 8,299 Additions 2,156 2,190 Addition due to Business Combination (Refer to Note 2.1) 160 – Deletions (553) (444) Finance cost accrued during the period 341 326 Payment of lease liabilities (2,355) (2,030) Translation difference 119 18 Balance at the end 8,227 8,359 The details regarding the contractual"
+        },
+        "E6": {
+          "id": "infosys-ar-25.pdf:p322:c6",
+          "source": "infosys-ar-25.pdf",
+          "page": 322,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "and unbilled revenues are presented net of impairment in the consolidated Balance Sheet. During the year ended March 31, 2025 and March 31, 2024, the Company recognized revenue of ₹5,669 crore and ₹5,432 crore arising from opening unearned revenue as of April 1, 2024 and April 1, 2023 respectively. During the year ended March 31, 2025 and March 31, 2024, ₹4,896 crore and ₹7,023 crore of unbilled revenue pertaining to"
+        },
+        "E7": {
+          "id": "infosys-ar-25.pdf:p212:c4",
+          "source": "infosys-ar-25.pdf",
+          "page": 212,
+          "statement_scope": "standalone",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "regard to its lease liabilities as the current assets are sufficient to meet the obligations related to lease liabilities as and when they fall due. Rental expense recorded for short-term leases was ₹19 crore and ₹16 crore for the year ended March 31, 2025 and March 31, 2024 respectively. Leases not yet commenced to which the Company is committed to ₹66 crore for a lease term up to 5 years."
+        },
+        "E8": {
+          "id": "infosys-ar-25.pdf:p326:c3",
+          "source": "infosys-ar-25.pdf",
+          "page": 326,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "at the end 8,227 8,359 The details regarding the contractual maturities of lease liabilities as at March 31, 2025 and March 31, 2024 on an undiscounted basis are as follows: (In ₹ crore) Particulars Year ended March 31, 2025 2024 Less than one year 2,483 2,152 One to five years 5,195 6,123 More than five years 1,296 994 Total 8,974 9,269 The Group does not face a significant liquidity risk"
+        },
+        "E9": {
+          "id": "infosys-ar-25.pdf:p322:c7",
+          "source": "infosys-ar-25.pdf",
+          "page": 322,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "₹4,896 crore and ₹7,023 crore of unbilled revenue pertaining to other fixed-price and fixed time-frame contracts as of April 1, 2024 and April 1, 2023, respectively has been reclassified to Trade receivables upon billing to customers on completion of milestones. Remaining performance obligation disclosure The remaining performance obligation disclosure provides the aggregate amount of the transaction price yet to be recognized as at the end of the reporting period and"
+        },
+        "E10": {
+          "id": "infosys-ar-25.pdf:p322:c5",
+          "source": "infosys-ar-25.pdf",
+          "page": 322,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "as defined in the contract and therefore the timing of revenue recognition is different from the timing of invoicing to the customers. Therefore unbilled revenues for other fixed-price contracts (contract asset) are classified as non-financial asset because the right to consideration is dependent on completion of contractual milestones. Invoicing in excess of earnings are classified as unearned revenue. Trade receivables and unbilled revenues are presented net of impairment in the"
+        }
+      },
+      "model_claims": {
+        "claims": [
+          {
+            "text": "Current lease liabilities as of March 31, 2025 (consolidated) were ₹2,455 crore.",
+            "evidence_ids": [
+              "E2"
+            ]
+          },
+          {
+            "text": "Non‑current lease liabilities as of March 31, 2025 (consolidated) were ₹5,772 crore.",
+            "evidence_ids": [
+              "E2"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "fy25-travel-and-communication",
+      "http_status": 200,
+      "elapsed_ms": 49247,
+      "labeled_evidence": [
+        {
+          "source": "infosys-ar-25.pdf",
+          "pdf_page": 276,
+          "missing_anchors": []
+        }
+      ],
+      "response": {
+        "claims": [
+          {
+            "text": "Travel expenses for the year ended March 31, 2025 were ₹1,894 crore.",
+            "citations": [
+              {
+                "source": "infosys-ar-25.pdf",
+                "page": 276,
+                "scope": "consolidated",
+                "url": "/sources/infosys-ar-25.pdf#page=276"
+              }
+            ]
+          },
+          {
+            "text": "Communication expenses for the year ended March 31, 2025 were ₹620 crore.",
+            "citations": [
+              {
+                "source": "infosys-ar-25.pdf",
+                "page": 276,
+                "scope": "consolidated",
+                "url": "/sources/infosys-ar-25.pdf#page=276"
+              }
+            ]
+          }
+        ]
+      },
+      "retrieval_ms": 159.18,
+      "evidence": {
+        "E1": {
+          "id": "infosys-ar-25.pdf:p276:c1",
+          "source": "infosys-ar-25.pdf",
+          "page": 276,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2024-25 304 Consolidated Statement of Profit and Loss (In ₹ crore, except equity share and per equity share data) Particulars Note Year ended March 31, 2025 2024 Revenue from operations 2.18 162,990 153,670 Other income, net 2.19 3,600 4,711 Total income 166,590 158,381 Expenses Employee benefit expenses 2.22 85,950 82,620 Cost of technical sub-contractors 12,937 12,232 Travel expenses 1,894 1,759 Cost of software packages and others"
+        },
+        "E2": {
+          "id": "infosys-ar-25.pdf:p294:c1",
+          "source": "infosys-ar-25.pdf",
+          "page": 294,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2024-25 322 Research and Development expenditure Research and development expense recognized in the Consolidated Statement of Profit and Loss for the year ended March 31, 2025 and March 31, 2024 was ₹1,296 crore and ₹1,118 crore respectively. 2.5 Investments (In ₹ crore) Particulars As at March 31, 2025 2024 Non-current Investments Unquoted Investments carried at fair value through other comprehensive income Preference securities 167 91 Equity"
+        },
+        "E3": {
+          "id": "infosys-ar-25.pdf:p346:c1",
+          "source": "infosys-ar-25.pdf",
+          "page": 346,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2024-25 374 2.27 Function-wise classification of Consolidated Statement of Profit and Loss (In ₹ crore) Particulars Note Year ended March 31, 2025 2024 Revenue from operations 2.18 1,62,990 1,53,670 Cost of sales 1,13,347 1, 07, 413 Gross profit 49,643 46,257 Operating expenses Selling and marketing expenses 7, 58 8 6,973 General and administration expenses 7, 631 7, 537 Total operating expenses 15,219 14,510 Operating profit 34,424"
+        },
+        "E4": {
+          "id": "infosys-ar-25.pdf:p331:c1",
+          "source": "infosys-ar-25.pdf",
+          "page": 331,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2024-25 359 Amount recognized in the Consolidated Statement of Other Comprehensive Incomefor the year ended March 31, 2025 and March 31, 2024 is as follows: (In ₹ crore) Particulars Year ended March 31, 2025 2024 Remeasurements of the net defined benefit liability / (asset) Actuarial (gains) / losses 218 96 (Return) / loss on plan assets excluding amounts included in the net interest on the net"
+        },
+        "E5": {
+          "id": "infosys-ar-25.pdf:p330:c11",
+          "source": "infosys-ar-25.pdf",
+          "page": 330,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "in the consolidated statement of profit and loss for the year ended March 31, 2025 and March 31, 2024 is as follows: (In ₹ crore) Particulars Year ended March 31, 2025 2024 Service cost 952 880 Net interest on the net defined benefit liability / asset 4 24 Net provident fund cost 956 904"
+        },
+        "E6": {
+          "id": "infosys-ar-25.pdf:p345:c1",
+          "source": "infosys-ar-25.pdf",
+          "page": 345,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2024-25 373 Business segments Year ended March 31, 2025 and March 31, 2024: (In ₹ crore) Particulars Financial Services (1) Retail (2) Communication(3) Energy, Utilities, Resources and Services Manufacturing Hi-Tech Life Sciences(4) All other segments(5) Total Revenue from operations 45,175 22,059 19,108 21,710 25,207 13,090 11, 831 4,810 1,62,990 42,158 22,504 17,9 91 20,035 22,298 12, 411 11, 515 4,758 1,53,670 Identifiable operating expenses 25,871 10,931"
+        },
+        "E7": {
+          "id": "infosys-ar-25.pdf:p276:c2",
+          "source": "infosys-ar-25.pdf",
+          "page": 276,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Travel expenses 1,894 1,759 Cost of software packages and others 2.20 15,911 13,515 Communication expenses 620 677 Consultancy and professional charges 1,655 1,726 Depreciation and amortization expenses 2.2, 2.4.2 and 2.21 4,812 4,678 Finance cost 416 470 Other expenses 2.20 4,787 4,716 Total expenses 128,982 122,393 Profit before tax 37,608 35,988 Tax expense: Current tax 2.17 12,130 8,390 Deferred tax 2.17 (1,272) 1,350 Profit for the year 26,750 26,248 Other"
+        },
+        "E8": {
+          "id": "infosys-ar-25.pdf:p294:c2",
+          "source": "infosys-ar-25.pdf",
+          "page": 294,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "value through other comprehensive income Preference securities 167 91 Equity instruments 2 2 169 93 Investments carried at fair value through profit or loss Target maturity fund units 465 431 Equity and Preference securities 25 – Others(1) 196 198 686 629 Quoted Investments carried at amortized cost Government bonds 16 28 Tax-free bonds 1,465 1,731 1,481 1,759 Investments carried at fair value through other comprehensive income Non convertible debentures 3,320"
+        },
+        "E9": {
+          "id": "infosys-ar-25.pdf:p346:c2",
+          "source": "infosys-ar-25.pdf",
+          "page": 346,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "7, 537 Total operating expenses 15,219 14,510 Operating profit 34,424 31,747 Other income, net 2.19 3,600 4,711 Finance cost 416 470 Profit before tax 37,608 35,988 Tax expense: Current tax 2.17 12,130 8,390 Deferred tax 2.17 (1,272) 1,350 Profit for the period 26,750 26,248 Other comprehensive income Items that will not be reclassified subsequently to profit or loss Remeasurement of the net defined benefit liability / asset, net 2.22 (92)"
+        },
+        "E10": {
+          "id": "infosys-ar-25.pdf:p331:c2",
+          "source": "infosys-ar-25.pdf",
+          "page": 331,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "excluding amounts included in the net interest on the net defined benefit liability / (asset) (245) (234) Irrecoverable surplus - effect of asset ceiling 61 – 34 (138) The assumptions used in determining the present value obligation of the defined benefit plan under the Deterministic Approach are as follows: (In %) Particulars As at March 31, 2025 2024 Government of India (GOI) bond yield(1) 6.50 7.0 0 Expected rate of"
+        }
+      },
+      "model_claims": {
+        "claims": [
+          {
+            "text": "Travel expenses for the year ended March 31, 2025 were ₹1,894 crore.",
+            "evidence_ids": [
+              "E1",
+              "E7"
+            ]
+          },
+          {
+            "text": "Communication expenses for the year ended March 31, 2025 were ₹620 crore.",
+            "evidence_ids": [
+              "E7"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "future-audited-receivables",
+      "http_status": 200,
+      "elapsed_ms": 608,
+      "labeled_evidence": [],
+      "response": {
+        "claims": []
+      },
+      "retrieval_ms": 572.06,
+      "evidence": {}
+    },
+    {
+      "id": "hatch-assistant-count",
+      "http_status": 200,
+      "elapsed_ms": 2561,
+      "labeled_evidence": [],
+      "response": {
+        "claims": []
+      },
+      "retrieval_ms": 724.53,
+      "evidence": {
+        "E1": {
+          "id": "infosys-ar-25.pdf:p6:c3",
+          "source": "infosys-ar-25.pdf",
+          "page": 6,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "optimize operations by leveraging gen AI responsibly at enterprise scale. They invited Infosys to partner with them on this journey. As an example of progress made early on as they navigated the enterprise AI landscape, Hatch leveraged AI-powered virtual assistants and agentic AI to amplify their engineers, boost their productivity and enable them to resolve queries faster. These AI-based solutions integrate seamlessly with Hatch’s existing systems, ensuring efficient project delivery."
+        },
+        "E2": {
+          "id": "infosys-ar-25.pdf:p6:c5",
+          "source": "infosys-ar-25.pdf",
+          "page": 6,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "decisions regarding our engineering work are made by capable human staff. Enterprise AI is a robust enabler that we use to provide additional benefits and cost efficiencies for our clients. We are leveraging Infosys’ services and pioneering research in AI to help us achieve these goals.” – Maurice Tayeh, Global Chief Information Officer, Hatch Hatch: Smartly reengineering our world for good Infosys Integrated Annual Report 2024-25 11Infosys Integrated Annual Report"
+        },
+        "E3": {
+          "id": "infosys-ar-25.pdf:p18:c13",
+          "source": "infosys-ar-25.pdf",
+          "page": 18,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Applications - AI Services: Global • Recognized as a leader by Avasant in – - Applied AI Services 2024 RadarviewTM • Recognized as a leader by ISG Provider LensTM study in – - Intelligent Automation Services 2024 in US and Europe - Advanced Analytics and AI Services 2024 in US and Europe • Infosys BPM won an award at NIQR Lean Six Sigma Case Study Contest 2024 • Infosys BPM"
+        },
+        "E4": {
+          "id": "infosys-ar-25.pdf:p6:c2",
+          "source": "infosys-ar-25.pdf",
+          "page": 6,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "in over 150 countries, to challenge the status quo and create positive change. As a digitally mature organization, Hatch is continuously investing into and innovating with integrating AI, data analytics, and automation for engineering and project management processes. With a strong foundation laid for robust systems and processes along with reliable data, Hatch started to accelerate their decision-making and to optimize operations by leveraging gen AI responsibly at enterprise scale."
+        },
+        "E5": {
+          "id": "infosys-ar-25.pdf:p6:c4",
+          "source": "infosys-ar-25.pdf",
+          "page": 6,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "integrate seamlessly with Hatch’s existing systems, ensuring efficient project delivery. On a related front, Hatch’s leading AI work for brownfield assets is allowing them to digitize their existing infrastructure using photogrammetry and lasergrammetry technologies to produce the corresponding intelligent 3D models and digital twins. “Our strategic vision for enterprise AI leverages the benefits of the technology but ensures that all decisions regarding our engineering work are made by capable human"
+        },
+        "E6": {
+          "id": "infosys-ar-25.pdf:p2:c2",
+          "source": "infosys-ar-25.pdf",
+          "page": 2,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "experiment faster has been insatiable. With growing ease of use and increasing access to AI assistants, co-pilots and tools, AI use-cases and pilots have mushroomed and burgeoned across the enterprise, with some value realized. The unbridled enthusiasm around AI has meant that CXOs are no longer having to advocate for the value of AI within the enterprise. Instead, they can invest now in scaling, driving adoption and governing. The distinct"
+        },
+        "E7": {
+          "id": "infosys-ar-25.pdf:p6:c6",
+          "source": "infosys-ar-25.pdf",
+          "page": 6,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "good Infosys Integrated Annual Report 2024-25 11Infosys Integrated Annual Report 2024-2510"
+        },
+        "E8": {
+          "id": "infosys-ar-25.pdf:p18:c14",
+          "source": "infosys-ar-25.pdf",
+          "page": 18,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Lean Six Sigma Case Study Contest 2024 • Infosys BPM won an award at the CII National Lean Competition 2024 • Infosys BPM won the SS&C Blue Prism Partner Excellence Award 2024, under the ‘Intelligent Automation Award’ category for the APAC Region"
+        },
+        "E9": {
+          "id": "infosys-ar-25.pdf:p18:c12",
+          "source": "infosys-ar-25.pdf",
+          "page": 18,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Vendor Assessment • Featured by Constellation Research in – - Public Cloud Transformation Services: Global • Positioned as a leader in HFS Horizons for – - AADA Quadfecta of Analytics, AI, Data Platforms, and Automation Services for Generative Enterprise 2024 AI • Infosys featured by Constellation Research in – - Artificial Intelligence and Machine Learning Best-of-Breed Platforms - AI-Driven Cognitive Applications - AI Services: Global • Recognized as a leader"
+        },
+        "E10": {
+          "id": "infosys-ar-25.pdf:p6:c1",
+          "source": "infosys-ar-25.pdf",
+          "page": 6,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Hatch is a global engineering, project delivery, and professional services firm. Whatever clients envision, their teams design and build. With over six decades of business and technical experience in the mining, energy, and infrastructure sectors, they understand clients’ business challenges. They respond quickly with solutions that are smarter, more efficient, and innovative. They draw upon their 10,000-strong staff, with experience in over 150 countries, to challenge the status quo and"
+        }
+      },
+      "model_claims": {
+        "claims": []
+      }
+    },
+    {
+      "id": "danske-pilot-participants",
+      "http_status": 200,
+      "elapsed_ms": 2006,
+      "labeled_evidence": [],
+      "response": {
+        "claims": [
+          {
+            "text": "The initial DanskeGPT pilot involved approximately 3,000 employees.",
+            "citations": [
+              {
+                "source": "infosys-ar-24.pdf",
+                "page": 4,
+                "scope": null,
+                "url": "/sources/infosys-ar-24.pdf#page=4"
+              }
+            ]
+          }
+        ]
+      },
+      "retrieval_ms": 400.4,
+      "evidence": {
+        "E1": {
+          "id": "infosys-ar-24.pdf:p4:c4",
+          "source": "infosys-ar-24.pdf",
+          "page": 4,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "an abundance of caution that provides the guardrails to manage ethical and practical safeguards for issues like AI hallucinations. Microsoft’s Open AI services in Azure provided the foundation. From start to pilot, the solution was ready in about six weeks, and soon scaled for ethical and safe use for about 3,000 users. Today, Danske Bank’s entire employee base is harnessing DanskeGPT’s capabilities to assist them in their everyday activities –"
+        },
+        "E2": {
+          "id": "infosys-ar-24.pdf:p4:c3",
+          "source": "infosys-ar-24.pdf",
+          "page": 4,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "up human staff to focus on more strategic objectives. Infosys responded with a plan to help Danske Bank set up an A-team and the appropriate generative AI technology to build a secure, ethical-by-design chat- based assistant – DanskeGPT. The intent was to prototype and scale a solution to accelerate personal productivity, first in a sandboxed environment for experimentation, while maintaining an abundance of caution that provides the guardrails to manage"
+        },
+        "E3": {
+          "id": "infosys-ar-24.pdf:p207:c10",
+          "source": "infosys-ar-24.pdf",
+          "page": 207,
+          "statement_scope": "standalone",
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "suitable alternatives. The lease term in future periods is reassessed to ensure that the lease term reflects the current economic circumstances. Certain lease arrangements include the options to extend or terminate the lease before the end of the lease term. ROU assets and lease liabilities include these options when it is reasonably certain that they will be exercised. The right-of-use assets are initially recognized at cost, which comprises the initial"
+        },
+        "E4": {
+          "id": "infosys-ar-24.pdf:p4:c1",
+          "source": "infosys-ar-24.pdf",
+          "page": 4,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2023-24 7 Danske Bank is a Nordic bank, the largest retail bank in Denmark, with over 5 million retail customers. In the summer of 2023, the Bank announced its Forward ’28 strategy to strengthen the organization and create a more focused business trajectory to exceed its financial targets. With the maturing of generative AI, Danske Bank was quick to see its potential to revolutionize their industry"
+        },
+        "E5": {
+          "id": "infosys-ar-24.pdf:p319:c7",
+          "source": "infosys-ar-24.pdf",
+          "page": 319,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "to extend or terminate the lease before the end of the lease term. ROU assets and lease liabilities includes these options when it is reasonably certain that they will be exercised. The ROU assets are initially recognized at cost, which comprises the initial amount of the lease liability adjusted for any lease payments made at or prior to the commencement date of the lease plus any initial direct costs less"
+        },
+        "E6": {
+          "id": "infosys-ar-24.pdf:p75:c13",
+          "source": "infosys-ar-24.pdf",
+          "page": 75,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "in the IT industry back to the mainstream. Through this successful initiative, we have hired 517 women into the Infosys ecosystem. During fiscal 2024, we received 24,36,929 employment applications, interviewed 1,94,367 applicants and extended offers of employment to 26,975 applicants. These statistics do not include our subsidiaries. Education, training and assessment (ETA) Infosys continues to invest in developing human potential for the organization, and the world at large. We are"
+        },
+        "E7": {
+          "id": "infosys-ar-24.pdf:p4:c5",
+          "source": "infosys-ar-24.pdf",
+          "page": 4,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "DanskeGPT’s capabilities to assist them in their everyday activities – already seeing a 10-15% boost in productivity in some areas. Team Infosys continues to work, enhancing DanskeGPT with internal data, to deliver for Danske Bank new content, and enable new process improvements through effective ways of employing this flexible assistant. The team is also helping the Bank to quickly identify the parts of their business where the technology could have"
+        },
+        "E8": {
+          "id": "infosys-ar-24.pdf:p4:c2",
+          "source": "infosys-ar-24.pdf",
+          "page": 4,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "was quick to see its potential to revolutionize their industry and transform the way their own company operated, to increase efficiency and productivity, reduce costs, and open up new opportunities for growth. They were keen to start to explore a custom GPT indexed with their own business content to automate repetitive tasks and provide instant responses to tactical pursuits, freeing up human staff to focus on more strategic objectives. Infosys"
+        },
+        "E9": {
+          "id": "infosys-ar-24.pdf:p207:c11",
+          "source": "infosys-ar-24.pdf",
+          "page": 207,
+          "statement_scope": "standalone",
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "assets are initially recognized at cost, which comprises the initial amount of the lease liability adjusted for any lease payments made at or prior to the commencement date of the lease plus any initial direct costs less any lease incentives. They are subsequently measured at cost less accumulated depreciation and impairment losses. Right-of-use assets are depreciated from the commencement date on a straight-line basis over the shorter of the lease"
+        },
+        "E10": {
+          "id": "infosys-ar-24.pdf:p207:c9",
+          "source": "infosys-ar-24.pdf",
+          "page": 207,
+          "statement_scope": "standalone",
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "to extend or terminate the contract will be exercised. In evaluating the lease term, the Company considers factors, such as any significant leasehold improvements undertaken over the lease term, costs relating to the termination of the lease and the importance of the underlying asset to Infosys’s operations taking into account the location of the underlying asset and the availability of suitable alternatives. The lease term in future periods is reassessed"
+        }
+      },
+      "model_claims": {
+        "claims": [
+          {
+            "text": "The initial DanskeGPT pilot involved approximately 3,000 employees.",
+            "evidence_ids": [
+              "E1"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "bengaluru-engineer-salary",
+      "http_status": 200,
+      "elapsed_ms": 2062,
+      "labeled_evidence": [],
+      "response": {
+        "claims": []
+      },
+      "retrieval_ms": 479.03,
+      "evidence": {
+        "E1": {
+          "id": "infosys-ar-25.pdf:p324:c1",
+          "source": "infosys-ar-25.pdf",
+          "page": 324,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2024-25 352 2.20 Expenses (In ₹ crore) Particulars Year ended March 31, 2025 2024 Employee benefit expenses Salaries including bonus 82,232 79,315 Contribution to provident and other funds 2,338 2,213 Share-based payments to employees (Refer to Note 2.12) 802 652 Staff welfare 578 440 85,950 82,620 Cost of software packages and others For own use 2,467 2,145 Third-party items bought for service delivery to clients 13,444"
+        },
+        "E2": {
+          "id": "infosys-ar-25.pdf:p196:c1",
+          "source": "infosys-ar-25.pdf",
+          "page": 196,
+          "statement_scope": "standalone",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2024-25 224 Statement of Profit and Loss (In ₹ crore, except equity share and per equity share data) Particulars Note Year ended March 31, 2025 2024 Revenue from operations 2.18 1,36,592 1,28,933 Other income, net 2.19 4,782 7, 417 Total income 1,41,374 1,36,350 Expenses Employee benefit expenses 2.20 67, 4 6 6 65,139 Cost of technical sub-contractors 19,353 18,638 Travel expenses 1,467 1,372 Cost of software"
+        },
+        "E3": {
+          "id": "infosys-ar-25.pdf:p276:c1",
+          "source": "infosys-ar-25.pdf",
+          "page": 276,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2024-25 304 Consolidated Statement of Profit and Loss (In ₹ crore, except equity share and per equity share data) Particulars Note Year ended March 31, 2025 2024 Revenue from operations 2.18 162,990 153,670 Other income, net 2.19 3,600 4,711 Total income 166,590 158,381 Expenses Employee benefit expenses 2.22 85,950 82,620 Cost of technical sub-contractors 12,937 12,232 Travel expenses 1,894 1,759 Cost of software packages and others"
+        },
+        "E4": {
+          "id": "infosys-ar-25.pdf:p249:c4",
+          "source": "infosys-ar-25.pdf",
+          "page": 249,
+          "statement_scope": "standalone",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "in the Statement of Profit and Loss under the head employee benefit expense. The provident plans are applicable only to employees drawing a salary in Indian rupees. Employee benefits cost include: (In ₹ crore) Particulars Year ended March 31, 2025 2024 Salaries and bonus(1) 65,492 63,274 Defined contribution plans 493 493 Defined benefit plans 1,481 1,372 67,466 65,139 (1) Includes employee stock compensation expense of ₹712 crore and ₹575 crore"
+        },
+        "E5": {
+          "id": "infosys-ar-25.pdf:p180:c1",
+          "source": "infosys-ar-25.pdf",
+          "page": 180,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2024-25 208 The Board of Directors Infosys Limited, Bengaluru Dear members of the Board, We, Salil Parekh, Chief Executive Officer and Managing Director, and Jayesh Sanghrajka, Chief Financial Officer of Infosys Limited, to the best of our knowledge and belief, certify that: 1. We have reviewed the Balance Sheet as at March 31, 2025, the Statement of Profit and Loss, the Statement of Changes in Equity"
+        },
+        "E6": {
+          "id": "infosys-ar-25.pdf:p59:c1",
+          "source": "infosys-ar-25.pdf",
+          "page": 59,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2024-25 87 Annexure A To, The Members, Infosys Limited Electronics City, Hosur Road Bengaluru-560100, Karnataka, India Our report of even date is to be read along with this letter. 1. Maintenance of secretarial record is the responsibility of the Management of the Company. Our responsibility is to express an opinion on these secretarial records based on our audit. 2. We have followed the audit practices and"
+        },
+        "E7": {
+          "id": "infosys-ar-25.pdf:p324:c2",
+          "source": "infosys-ar-25.pdf",
+          "page": 324,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "2,145 Third-party items bought for service delivery to clients 13,444 11, 370 15,911 13,515 Other expenses Repairs and maintenance 1,320 1,278 Power and fuel 222 199 Brand and marketing 1,223 1,007 Rates and taxes 346 326 Consumables 227 170 Insurance 301 210 Provision for post-sales client support and others (110) 75 Commission to non-whole time directors 18 16 Impairment loss recognized / (reversed) under expected credit loss model 48 121"
+        },
+        "E8": {
+          "id": "infosys-ar-25.pdf:p196:c2",
+          "source": "infosys-ar-25.pdf",
+          "page": 196,
+          "statement_scope": "standalone",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "sub-contractors 19,353 18,638 Travel expenses 1,467 1,372 Cost of software packages and others 2.20 9,617 6,891 Communication expenses 448 489 Consultancy and professional charges 1,245 1,059 Depreciation and amortization expenses 2.1, 2.2.2, and 2.3 2,619 2,944 Finance cost 221 277 Other expenses 2.20 3,497 3,588 Total expenses 1,05,933 1,00,397 Profit before tax 35,441 35,953 Tax expense: Current tax 2.17 10,836 7,306 Deferred tax 2.17 (963) 1,413 Profit for the year"
+        },
+        "E9": {
+          "id": "infosys-ar-25.pdf:p276:c2",
+          "source": "infosys-ar-25.pdf",
+          "page": 276,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Travel expenses 1,894 1,759 Cost of software packages and others 2.20 15,911 13,515 Communication expenses 620 677 Consultancy and professional charges 1,655 1,726 Depreciation and amortization expenses 2.2, 2.4.2 and 2.21 4,812 4,678 Finance cost 416 470 Other expenses 2.20 4,787 4,716 Total expenses 128,982 122,393 Profit before tax 37,608 35,988 Tax expense: Current tax 2.17 12,130 8,390 Deferred tax 2.17 (1,272) 1,350 Profit for the year 26,750 26,248 Other"
+        },
+        "E10": {
+          "id": "infosys-ar-25.pdf:p249:c5",
+          "source": "infosys-ar-25.pdf",
+          "page": 249,
+          "statement_scope": "standalone",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "employee stock compensation expense of ₹712 crore and ₹575 crore for the year ended March 31, 2025 and March 31, 2024, respectively (Refer to Note 2.12). 2.22 Earnings per equity share Accounting Policy Basic earnings per equity share is computed by dividing the net profit attributable to the equity holders of the Company by the weighted average number of equity shares outstanding during the period. Diluted earnings per equity share"
+        }
+      },
+      "model_claims": {
+        "claims": []
+      }
+    }
+  ]
+}

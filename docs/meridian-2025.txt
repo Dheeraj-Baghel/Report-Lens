@@ -1,0 +1,12 @@
+Meridian Tools — FY2025 sample annual report
+
+Fictional data for the Report Lens tutorial. All amounts are in INR crore.
+
+Financial highlights
+Revenue for FY2025 was 148 crore. Operating profit was 24 crore.
+
+Operations
+The company added a regional warehouse and finished the year with 342 employees.
+
+Risks
+The board identified exchange-rate volatility and delays in commissioning new equipment.

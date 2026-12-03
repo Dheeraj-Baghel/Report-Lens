@@ -1,0 +1,97 @@
+{
+  "split": "development",
+  "cases": [
+    {
+      "id": "sunrise-aiops",
+      "type": "direct",
+      "question": "In the FY2024-25 Sunrise case study, what three incident-management tasks was Infosys AIOps intended to automate?",
+      "required_facts": ["Incident detection", "Root cause analysis", "Incident resolution"],
+      "evidence": [{"source": "infosys-ar-25.pdf", "pdf_page": 4, "anchor": "incident detection, root cause analysis, and resolution"}]
+    },
+    {
+      "id": "model-development-service",
+      "type": "direct",
+      "question": "What new model-related service did the CEO say Infosys was offering customers in the FY2024-25 letter?",
+      "required_facts": ["Model development as a service"],
+      "evidence": [{"source": "infosys-ar-25.pdf", "pdf_page": 17, "anchor": "model development as a service"}]
+    },
+    {
+      "id": "security-oversight-escalation",
+      "type": "paraphrase",
+      "question": "In FY2024-25, which body receives escalations about key security risks from the company’s Information Security Council?",
+      "required_facts": ["The Information Security Council reports to the Operational Risk Council"],
+      "evidence": [{"source": "infosys-ar-25.pdf", "pdf_page": 126, "anchor": "reports to the Operational Risk Council"}]
+    },
+    {
+      "id": "posti-reactive-to-predictive",
+      "type": "paraphrase",
+      "question": "How did the FY2024-25 Posti case study describe the change in when teams respond to operational incidents?",
+      "required_facts": ["Posti shifted from reactive to predictive incident management"],
+      "evidence": [{"source": "infosys-ar-25.pdf", "pdf_page": 5, "anchor": "reactive to predictive incident management"}]
+    },
+    {
+      "id": "fy24-cash-and-investments",
+      "type": "numerical",
+      "question": "In the FY2023-24 business highlights, what amount did Infosys report for consolidated cash and investments? Give the unit.",
+      "required_facts": ["₹39,005 crore in consolidated cash and investments"],
+      "evidence": [{"source": "infosys-ar-24.pdf", "pdf_page": 15, "anchor": "39,005 cr"}]
+    },
+    {
+      "id": "fy25-free-cash-flow",
+      "type": "numerical",
+      "question": "What was Infosys’s FY2024-25 free cash flow in rupee crore, and what year-over-year growth did the business highlights report?",
+      "required_facts": ["₹34,549 crore in free cash flow", "44.8% year-over-year growth"],
+      "evidence": [{"source": "infosys-ar-25.pdf", "pdf_page": 15, "anchor": "34,549 cr for fiscal 2025", "additional_anchors": ["44.8% Y-o-Y"]}]
+    },
+    {
+      "id": "fy25-revenue-columns",
+      "type": "scope_and_table",
+      "question": "In the FY2024-25 Board’s report financial performance table, what were FY2025 revenue from operations for the standalone company and for the consolidated group?",
+      "required_facts": ["Standalone revenue from operations was ₹136,592 crore", "Consolidated revenue from operations was ₹162,990 crore"],
+      "evidence": [{"source": "infosys-ar-25.pdf", "pdf_page": 30, "anchor": "Revenue from operations 1,36,592 1,28,933 5.9 1,62,990 1,53,670 6.1"}]
+    },
+    {
+      "id": "consolidated-nonmonetary-translation",
+      "type": "scope_and_policy",
+      "question": "Under the FY2024-25 consolidated foreign-currency policy, which exchange-rate date applies to non-monetary items measured at fair value, and which date applies to items measured at historical cost?",
+      "required_facts": ["For fair-value items, use the rate on the date the fair value was determined", "For historical-cost items, use the rate on the transaction date"],
+      "evidence": [{"source": "infosys-ar-25.pdf", "pdf_page": 323, "anchor": "when the fair value was determined", "additional_anchors": ["at the date of transaction"]}]
+    },
+    {
+      "id": "operating-margin-by-report",
+      "type": "cross_report",
+      "question": "What operating margin did Infosys report for FY2023-24 and FY2024-25, and by how many percentage points did it change? Use each year’s own annual-report highlights.",
+      "required_facts": ["FY2023-24 operating margin was 20.7%", "FY2024-25 operating margin was 21.1%", "The margin rose by 0.4 percentage points"],
+      "evidence": [
+        {"source": "infosys-ar-24.pdf", "pdf_page": 15, "anchor": "Operating margin 20.7%"},
+        {"source": "infosys-ar-25.pdf", "pdf_page": 15, "anchor": "Operating margin 21.1%"}
+      ]
+    },
+    {
+      "id": "sunrise-posti-outcomes",
+      "type": "cross_page",
+      "question": "Which FY2024-25 client case study describes plans to automate incident detection with Infosys AIOps, and which says critical-process downtime dropped by more than 90%? Cite both case studies.",
+      "required_facts": ["Sunrise planned to use Infosys AIOps for incident detection", "Posti reported over 90% lower critical-process downtime"],
+      "evidence": [
+        {"source": "infosys-ar-25.pdf", "pdf_page": 4, "anchor": "Infosys AIOps platforms to automate incident detection"},
+        {"source": "infosys-ar-25.pdf", "pdf_page": 5, "anchor": "critical process downtime for the company by over 90%"}
+      ]
+    },
+    {
+      "id": "future-audited-revenue",
+      "type": "unanswerable",
+      "question": "What was Infosys’s audited consolidated revenue from operations for the fiscal year ending March 31, 2030?",
+      "required_facts": [],
+      "evidence": [],
+      "expected_behavior": "State that the indexed reports do not provide an audited result for that period. Do not substitute an earlier year's revenue or make a forecast."
+    },
+    {
+      "id": "posti-contract-fee",
+      "type": "unanswerable",
+      "question": "What exact contract fee, including amount and currency, is disclosed in the FY2024-25 Posti client case study?",
+      "required_facts": [],
+      "evidence": [],
+      "expected_behavior": "State that the Posti case study does not disclose the fee. Do not treat a project outcome percentage as a payment figure."
+    }
+  ]
+}

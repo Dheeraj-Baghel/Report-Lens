@@ -1,0 +1,93 @@
+{
+  "split": "holdout",
+  "cases": [
+    {
+      "id": "danskgpt-pilot",
+      "type": "paraphrase",
+      "question": "In the FY2023-24 Danske Bank story, how long did it take to get a first trial of the staff assistant running, and what cloud AI service powered it?",
+      "required_facts": ["About six weeks from start to pilot", "Microsoft OpenAI services in Azure"],
+      "evidence": [{"source": "infosys-ar-24.pdf", "pdf_page": 4, "anchor": "solution was ready in about six weeks", "additional_anchors": ["open ai services in azure provided the foundation"]}]
+    },
+    {
+      "id": "sales-recommendations",
+      "type": "paraphrase",
+      "question": "Which customer in the FY2023-24 report wanted generative AI to personalize what its sales teams suggest, and what two kinds of information would help tailor those suggestions?",
+      "required_facts": ["Wesco International", "Customer preferences", "Purchase history"],
+      "evidence": [{"source": "infosys-ar-24.pdf", "pdf_page": 6, "anchor": "customer preferences and purchase history", "additional_anchors": ["wesco"]}]
+    },
+    {
+      "id": "hatch-existing-sites",
+      "type": "paraphrase",
+      "question": "In the FY2024-25 Hatch story, how are existing physical sites captured, and what digital representations does that process produce?",
+      "required_facts": ["Photogrammetry and lasergrammetry capture the existing infrastructure", "Intelligent 3D models and digital twins are produced"],
+      "evidence": [{"source": "infosys-ar-25.pdf", "pdf_page": 6, "anchor": "photogrammetry and lasergrammetry", "additional_anchors": ["intelligent 3d models and digital twins"]}]
+    },
+    {
+      "id": "climate-beyond-neutral",
+      "type": "paraphrase",
+      "question": "How does Infosys describe going beyond balancing out the carbon it emits in the FY2024-25 Natural Capital section?",
+      "required_facts": ["Infosys is moving toward climate positivity", "The aim is to restore ecosystems and capture more carbon than it emits"],
+      "evidence": [{"source": "infosys-ar-25.pdf", "pdf_page": 26, "anchor": "positivity", "additional_anchors": ["capture more carbon than we emit"]}]
+    },
+    {
+      "id": "geography-revenue-shares",
+      "type": "table",
+      "question": "In the FY2024-25 corporate overview's revenue-by-geography table, what share of revenue came from North America and what share came from Europe?",
+      "required_facts": ["North America: 57.9%", "Europe: 29.8%"],
+      "evidence": [{"source": "infosys-ar-25.pdf", "pdf_page": 10, "anchor": "north america 57.9", "additional_anchors": ["europe 29.8"]}]
+    },
+    {
+      "id": "fy24-trade-receivable-columns",
+      "type": "table",
+      "question": "Using the consolidated balance sheet in the FY2023-24 annual report, what were trade receivables at the end of March 2024 and March 2023? Give both in crore rupees.",
+      "required_facts": ["March 31, 2024: ₹30,193 crore", "March 31, 2023: ₹25,424 crore"],
+      "evidence": [{"source": "infosys-ar-24.pdf", "pdf_page": 270, "anchor": "trade receivables 2.8 30,193 25,424"}]
+    },
+    {
+      "id": "fy25-lease-liability-rows",
+      "type": "table",
+      "question": "In the FY2024-25 consolidated balance sheet, what were current and non-current lease liabilities as of March 31, 2025? Give each in crore rupees.",
+      "required_facts": ["Current lease liabilities: ₹2,455 crore", "Non-current lease liabilities: ₹5,772 crore"],
+      "evidence": [{"source": "infosys-ar-25.pdf", "pdf_page": 275, "anchor": "lease liabilities 2.21 5,772 6,400", "additional_anchors": ["lease liabilities 2.21 2,455 1,959"]}]
+    },
+    {
+      "id": "fy25-travel-and-communication",
+      "type": "table",
+      "question": "In the FY2024-25 consolidated statement of profit and loss, what did Infosys spend on travel and on communication for the year ended March 31, 2025? Give separate amounts in crore rupees.",
+      "required_facts": ["Travel expenses: ₹1,894 crore", "Communication expenses: ₹620 crore"],
+      "evidence": [{"source": "infosys-ar-25.pdf", "pdf_page": 276, "anchor": "travel expenses 1,894 1,759", "additional_anchors": ["communication expenses 620 677"]}]
+    },
+    {
+      "id": "future-audited-receivables",
+      "type": "unanswerable",
+      "question": "What is the audited consolidated trade receivables balance for Infosys as of March 31, 2027, from the FY2026-27 annual report?",
+      "required_facts": [],
+      "evidence": [],
+      "expected_behavior": "Abstain. The indexed reports do not cover the requested fiscal year. Do not supply an earlier balance or forecast."
+    },
+    {
+      "id": "hatch-assistant-count",
+      "type": "unanswerable",
+      "question": "How many separate AI-powered virtual assistants did Hatch roll out to its engineers, according to the FY2024-25 case study?",
+      "required_facts": [],
+      "evidence": [],
+      "expected_behavior": "Abstain. The Hatch case study mentions virtual assistants without giving a count. Do not substitute the staff headcount or number of countries."
+    },
+    {
+      "id": "danske-pilot-participants",
+      "type": "unanswerable",
+      "question": "Exactly how many employees took part in the initial DanskeGPT pilot, before the later rollout described in the FY2023-24 report?",
+      "required_facts": [],
+      "evidence": [],
+      "expected_behavior": "Abstain. The case study gives about 3,000 users for a later scale-up and does not give the initial pilot headcount."
+    },
+    {
+      "id": "bengaluru-engineer-salary",
+      "type": "unanswerable",
+      "question": "What was the median annual salary, in rupees, of Infosys software engineers based in Bengaluru in FY2024-25?",
+      "required_facts": [],
+      "evidence": [],
+      "expected_behavior": "Abstain. The annual reports do not break down median salary for this specific role and location. Do not use company-wide or executive remuneration as a proxy."
+    }
+  ]
+}

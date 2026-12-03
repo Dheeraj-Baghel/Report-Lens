@@ -1,0 +1,6 @@
+pypdf>=6,<8
+fastembed>=0.9.1,<0.10
+numpy>=2,<3
+groq>=0.30,<2
+fastapi>=0.116,<1
+uvicorn>=0.34,<1

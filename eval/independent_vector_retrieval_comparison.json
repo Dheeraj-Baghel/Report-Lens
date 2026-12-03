@@ -1,0 +1,1407 @@
+{
+  "setup": {
+    "chunks": 6141,
+    "index_seconds": 350.2476863999909,
+    "embedding_seconds": 2248.7738234999997,
+    "vector_bytes": 9432576
+  },
+  "repeats": 5,
+  "cases": [
+    {
+      "split": "development",
+      "id": "sunrise-aiops",
+      "before": {
+        "evidence_ids": [
+          "infosys-ar-25.pdf:p4:c4",
+          "infosys-ar-25.pdf:p5:c3",
+          "infosys-ar-25.pdf:p18:c13",
+          "infosys-ar-25.pdf:p102:c2",
+          "infosys-ar-25.pdf:p151:c4",
+          "infosys-ar-25.pdf:p27:c9",
+          "infosys-ar-25.pdf:p4:c5",
+          "infosys-ar-25.pdf:p4:c3",
+          "infosys-ar-25.pdf:p5:c4",
+          "infosys-ar-25.pdf:p5:c2"
+        ],
+        "coverage": [
+          {
+            "source": "infosys-ar-25.pdf",
+            "pdf_page": 4,
+            "missing_anchors": []
+          }
+        ],
+        "timings_ms": [
+          624.41,
+          613.601,
+          465.352,
+          654.609,
+          747.995
+        ]
+      },
+      "after": {
+        "evidence_ids": [
+          "infosys-ar-25.pdf:p4:c4",
+          "infosys-ar-25.pdf:p5:c3",
+          "infosys-ar-25.pdf:p18:c13",
+          "infosys-ar-25.pdf:p27:c9",
+          "infosys-ar-25.pdf:p102:c2",
+          "infosys-ar-25.pdf:p151:c4",
+          "infosys-ar-25.pdf:p4:c5",
+          "infosys-ar-25.pdf:p4:c3",
+          "infosys-ar-25.pdf:p5:c4",
+          "infosys-ar-25.pdf:p5:c2"
+        ],
+        "coverage": [
+          {
+            "source": "infosys-ar-25.pdf",
+            "pdf_page": 4,
+            "missing_anchors": []
+          }
+        ],
+        "timings_ms": [
+          688.196,
+          893.212,
+          583.094,
+          700.969,
+          518.045
+        ]
+      },
+      "baseline_order_matches_saved_trace": true
+    },
+    {
+      "split": "development",
+      "id": "model-development-service",
+      "before": {
+        "evidence_ids": [
+          "infosys-ar-25.pdf:p79:c1",
+          "infosys-ar-25.pdf:p25:c1",
+          "infosys-ar-25.pdf:p14:c1",
+          "infosys-ar-25.pdf:p20:c7",
+          "infosys-ar-25.pdf:p183:c1",
+          "infosys-ar-25.pdf:p78:c13",
+          "infosys-ar-25.pdf:p79:c2",
+          "infosys-ar-25.pdf:p25:c2",
+          "infosys-ar-25.pdf:p14:c2",
+          "infosys-ar-25.pdf:p20:c8"
+        ],
+        "coverage": [
+          {
+            "source": "infosys-ar-25.pdf",
+            "pdf_page": 17,
+            "missing_anchors": [
+              "model development as a service"
+            ]
+          }
+        ],
+        "timings_ms": [
+          694.205,
+          2073.61,
+          827.66,
+          1737.595,
+          1566.606
+        ]
+      },
+      "after": {
+        "evidence_ids": [
+          "infosys-ar-25.pdf:p17:c3",
+          "infosys-ar-25.pdf:p302:c1",
+          "infosys-ar-25.pdf:p85:c6",
+          "infosys-ar-25.pdf:p301:c1",
+          "infosys-ar-25.pdf:p20:c7",
+          "infosys-ar-25.pdf:p71:c1",
+          "infosys-ar-25.pdf:p17:c4",
+          "infosys-ar-25.pdf:p17:c2",
+          "infosys-ar-25.pdf:p302:c2",
+          "infosys-ar-25.pdf:p85:c7"
+        ],
+        "coverage": [
+          {
+            "source": "infosys-ar-25.pdf",
+            "pdf_page": 17,
+            "missing_anchors": []
+          }
+        ],
+        "timings_ms": [
+          1126.953,
+          179470.756,
+          839.367,
+          2562.092,
+          741.827
+        ]
+      },
+      "baseline_order_matches_saved_trace": true
+    },
+    {
+      "split": "development",
+      "id": "security-oversight-escalation",
+      "before": {
+        "evidence_ids": [
+          "infosys-ar-25.pdf:p100:c7",
+          "infosys-ar-25.pdf:p126:c7",
+          "infosys-ar-25.pdf:p121:c1",
+          "infosys-ar-25.pdf:p126:c6",
+          "infosys-ar-25.pdf:p122:c5",
+          "infosys-ar-25.pdf:p125:c1",
+          "infosys-ar-25.pdf:p100:c8",
+          "infosys-ar-25.pdf:p100:c6",
+          "infosys-ar-25.pdf:p121:c2",
+          "infosys-ar-25.pdf:p126:c5"
+        ],
+        "coverage": [
+          {
+            "source": "infosys-ar-25.pdf",
+            "pdf_page": 126,
+            "missing_anchors": []
+          }
+        ],
+        "timings_ms": [
+          688.494,
+          698.556,
+          653.895,
+          554.05,
+          754.531
+        ]
+      },
+      "after": {
+        "evidence_ids": [
+          "infosys-ar-25.pdf:p121:c1",
+          "infosys-ar-25.pdf:p126:c6",
+          "infosys-ar-25.pdf:p122:c5",
+          "infosys-ar-25.pdf:p126:c7",
+          "infosys-ar-25.pdf:p100:c7",
+          "infosys-ar-25.pdf:p125:c1",
+          "infosys-ar-25.pdf:p121:c2",
+          "infosys-ar-25.pdf:p126:c5",
+          "infosys-ar-25.pdf:p122:c6",
+          "infosys-ar-25.pdf:p122:c4"
+        ],
+        "coverage": [
+          {
+            "source": "infosys-ar-25.pdf",
+            "pdf_page": 126,
+            "missing_anchors": []
+          }
+        ],
+        "timings_ms": [
+          702.919,
+          746.381,
+          586.741,
+          807.013,
+          729.939
+        ]
+      },
+      "baseline_order_matches_saved_trace": true
+    },
+    {
+      "split": "development",
+      "id": "posti-reactive-to-predictive",
+      "before": {
+        "evidence_ids": [
+          "infosys-ar-25.pdf:p5:c4",
+          "infosys-ar-25.pdf:p123:c9",
+          "infosys-ar-25.pdf:p123:c10",
+          "infosys-ar-25.pdf:p178:c1",
+          "infosys-ar-25.pdf:p18:c13",
+          "infosys-ar-25.pdf:p5:c2",
+          "infosys-ar-25.pdf:p5:c5",
+          "infosys-ar-25.pdf:p5:c3",
+          "infosys-ar-25.pdf:p123:c8",
+          "infosys-ar-25.pdf:p123:c11"
+        ],
+        "coverage": [
+          {
+            "source": "infosys-ar-25.pdf",
+            "pdf_page": 5,
+            "missing_anchors": []
+          }
+        ],
+        "timings_ms": [
+          517.754,
+          847.741,
+          713.219,
+          493.582,
+          575.122
+        ]
+      },
+      "after": {
+        "evidence_ids": [
+          "infosys-ar-25.pdf:p5:c4",
+          "infosys-ar-25.pdf:p5:c3",
+          "infosys-ar-25.pdf:p123:c10",
+          "infosys-ar-25.pdf:p151:c1",
+          "infosys-ar-25.pdf:p5:c6",
+          "infosys-ar-25.pdf:p5:c1",
+          "infosys-ar-25.pdf:p5:c5",
+          "infosys-ar-25.pdf:p5:c2",
+          "infosys-ar-25.pdf:p123:c11",
+          "infosys-ar-25.pdf:p123:c9"
+        ],
+        "coverage": [
+          {
+            "source": "infosys-ar-25.pdf",
+            "pdf_page": 5,
+            "missing_anchors": []
+          }
+        ],
+        "timings_ms": [
+          736.909,
+          1181.658,
+          529.309,
+          720.382,
+          764.558
+        ]
+      },
+      "baseline_order_matches_saved_trace": true
+    },
+    {
+      "split": "development",
+      "id": "fy24-cash-and-investments",
+      "before": {
+        "evidence_ids": [
+          "infosys-ar-24.pdf:p15:c1",
+          "infosys-ar-24.pdf:p15:c5",
+          "infosys-ar-24.pdf:p15:c2",
+          "infosys-ar-24.pdf:p15:c7",
+          "infosys-ar-24.pdf:p15:c3",
+          "infosys-ar-24.pdf:p15:c6",
+          "infosys-ar-24.pdf:p15:c4"
+        ],
+        "coverage": [
+          {
+            "source": "infosys-ar-24.pdf",
+            "pdf_page": 15,
+            "missing_anchors": []
+          }
+        ],
+        "timings_ms": [
+          104.0,
+          112.391,
+          142.011,
+          196.276,
+          186.239
+        ]
+      },
+      "after": {
+        "evidence_ids": [
+          "infosys-ar-24.pdf:p15:c1",
+          "infosys-ar-24.pdf:p15:c5",
+          "infosys-ar-24.pdf:p15:c2",
+          "infosys-ar-24.pdf:p15:c7",
+          "infosys-ar-24.pdf:p15:c3",
+          "infosys-ar-24.pdf:p15:c6",
+          "infosys-ar-24.pdf:p15:c4"
+        ],
+        "coverage": [
+          {
+            "source": "infosys-ar-24.pdf",
+            "pdf_page": 15,
+            "missing_anchors": []
+          }
+        ],
+        "timings_ms": [
+          144.923,
+          128.52,
+          142.35,
+          78.701,
+          78.434
+        ]
+      },
+      "baseline_order_matches_saved_trace": true
+    },
+    {
+      "split": "development",
+      "id": "fy25-free-cash-flow",
+      "before": {
+        "evidence_ids": [
+          "infosys-ar-25.pdf:p15:c1",
+          "infosys-ar-25.pdf:p15:c6",
+          "infosys-ar-25.pdf:p15:c2",
+          "infosys-ar-25.pdf:p15:c3",
+          "infosys-ar-25.pdf:p15:c5",
+          "infosys-ar-25.pdf:p15:c7",
+          "infosys-ar-25.pdf:p15:c4"
+        ],
+        "coverage": [
+          {
+            "source": "infosys-ar-25.pdf",
+            "pdf_page": 15,
+            "missing_anchors": []
+          }
+        ],
+        "timings_ms": [
+          86.27,
+          50.354,
+          54.429,
+          51.374,
+          70.694
+        ]
+      },
+      "after": {
+        "evidence_ids": [
+          "infosys-ar-25.pdf:p15:c1",
+          "infosys-ar-25.pdf:p15:c2",
+          "infosys-ar-25.pdf:p15:c6",
+          "infosys-ar-25.pdf:p15:c5",
+          "infosys-ar-25.pdf:p15:c3",
+          "infosys-ar-25.pdf:p15:c4",
+          "infosys-ar-25.pdf:p15:c7"
+        ],
+        "coverage": [
+          {
+            "source": "infosys-ar-25.pdf",
+            "pdf_page": 15,
+            "missing_anchors": []
+          }
+        ],
+        "timings_ms": [
+          71.756,
+          50.073,
+          56.924,
+          49.723,
+          74.89
+        ]
+      },
+      "baseline_order_matches_saved_trace": true
+    },
+    {
+      "split": "development",
+      "id": "fy25-revenue-columns",
+      "before": {
+        "evidence_ids": [
+          "infosys-ar-25.pdf:p72:c3",
+          "infosys-ar-25.pdf:p265:c1",
+          "infosys-ar-25.pdf:p30:c1",
+          "infosys-ar-25.pdf:p36:c8",
+          "infosys-ar-25.pdf:p185:c4",
+          "infosys-ar-25.pdf:p321:c14",
+          "infosys-ar-25.pdf:p72:c4",
+          "infosys-ar-25.pdf:p72:c2",
+          "infosys-ar-25.pdf:p265:c2",
+          "infosys-ar-25.pdf:p30:c2"
+        ],
+        "coverage": [
+          {
+            "source": "infosys-ar-25.pdf",
+            "pdf_page": 30,
+            "missing_anchors": []
+          }
+        ],
+        "timings_ms": [
+          608.11,
+          824.522,
+          762.222,
+          815.795,
+          876.943
+        ]
+      },
+      "after": {
+        "evidence_ids": [
+          "infosys-ar-25.pdf:p72:c3",
+          "infosys-ar-25.pdf:p265:c1",
+          "infosys-ar-25.pdf:p30:c1",
+          "infosys-ar-25.pdf:p36:c8",
+          "infosys-ar-25.pdf:p185:c4",
+          "infosys-ar-25.pdf:p321:c14",
+          "infosys-ar-25.pdf:p72:c4",
+          "infosys-ar-25.pdf:p72:c2",
+          "infosys-ar-25.pdf:p265:c2",
+          "infosys-ar-25.pdf:p30:c2"
+        ],
+        "coverage": [
+          {
+            "source": "infosys-ar-25.pdf",
+            "pdf_page": 30,
+            "missing_anchors": []
+          }
+        ],
+        "timings_ms": [
+          812.926,
+          707.964,
+          873.996,
+          810.903,
+          705.389
+        ]
+      },
+      "baseline_order_matches_saved_trace": true
+    },
+    {
+      "split": "development",
+      "id": "consolidated-nonmonetary-translation",
+      "before": {
+        "evidence_ids": [
+          "infosys-ar-25.pdf:p323:c2",
+          "infosys-ar-25.pdf:p323:c3",
+          "infosys-ar-25.pdf:p323:c1",
+          "infosys-ar-25.pdf:p323:c4",
+          "infosys-ar-25.pdf:p285:c4",
+          "infosys-ar-25.pdf:p287:c4",
+          "infosys-ar-25.pdf:p323:c5",
+          "infosys-ar-25.pdf:p285:c5",
+          "infosys-ar-25.pdf:p285:c3",
+          "infosys-ar-25.pdf:p287:c5"
+        ],
+        "coverage": [
+          {
+            "source": "infosys-ar-25.pdf",
+            "pdf_page": 323,
+            "missing_anchors": []
+          }
+        ],
+        "timings_ms": [
+          173.66,
+          200.982,
+          275.376,
+          227.623,
+          222.234
+        ]
+      },
+      "after": {
+        "evidence_ids": [
+          "infosys-ar-25.pdf:p323:c2",
+          "infosys-ar-25.pdf:p323:c3",
+          "infosys-ar-25.pdf:p323:c1",
+          "infosys-ar-25.pdf:p323:c4",
+          "infosys-ar-25.pdf:p287:c4",
+          "infosys-ar-25.pdf:p304:c2",
+          "infosys-ar-25.pdf:p323:c5",
+          "infosys-ar-25.pdf:p287:c5",
+          "infosys-ar-25.pdf:p287:c3",
+          "infosys-ar-25.pdf:p304:c3"
+        ],
+        "coverage": [
+          {
+            "source": "infosys-ar-25.pdf",
+            "pdf_page": 323,
+            "missing_anchors": []
+          }
+        ],
+        "timings_ms": [
+          225.922,
+          217.86,
+          231.563,
+          196.129,
+          227.565
+        ]
+      },
+      "baseline_order_matches_saved_trace": true
+    },
+    {
+      "split": "development",
+      "id": "operating-margin-by-report",
+      "before": {
+        "evidence_ids": [
+          "infosys-ar-24.pdf:p15:c7",
+          "infosys-ar-25.pdf:p15:c1",
+          "infosys-ar-24.pdf:p15:c1",
+          "infosys-ar-25.pdf:p15:c6",
+          "infosys-ar-24.pdf:p15:c2",
+          "infosys-ar-25.pdf:p15:c2",
+          "infosys-ar-24.pdf:p15:c6",
+          "infosys-ar-25.pdf:p15:c7",
+          "infosys-ar-24.pdf:p15:c3",
+          "infosys-ar-25.pdf:p15:c5"
+        ],
+        "coverage": [
+          {
+            "source": "infosys-ar-24.pdf",
+            "pdf_page": 15,
+            "missing_anchors": []
+          },
+          {
+            "source": "infosys-ar-25.pdf",
+            "pdf_page": 15,
+            "missing_anchors": []
+          }
+        ],
+        "timings_ms": [
+          173.741,
+          238.615,
+          260.331,
+          191.008,
+          279.899
+        ]
+      },
+      "after": {
+        "evidence_ids": [
+          "infosys-ar-24.pdf:p15:c7",
+          "infosys-ar-25.pdf:p15:c1",
+          "infosys-ar-24.pdf:p15:c1",
+          "infosys-ar-25.pdf:p15:c2",
+          "infosys-ar-24.pdf:p15:c2",
+          "infosys-ar-25.pdf:p15:c6",
+          "infosys-ar-24.pdf:p15:c6",
+          "infosys-ar-25.pdf:p15:c4",
+          "infosys-ar-24.pdf:p15:c3",
+          "infosys-ar-25.pdf:p15:c5"
+        ],
+        "coverage": [
+          {
+            "source": "infosys-ar-24.pdf",
+            "pdf_page": 15,
+            "missing_anchors": []
+          },
+          {
+            "source": "infosys-ar-25.pdf",
+            "pdf_page": 15,
+            "missing_anchors": []
+          }
+        ],
+        "timings_ms": [
+          403.775,
+          176.985,
+          208.755,
+          247.136,
+          207.169
+        ]
+      },
+      "baseline_order_matches_saved_trace": true
+    },
+    {
+      "split": "development",
+      "id": "sunrise-posti-outcomes",
+      "before": {
+        "evidence_ids": [
+          "infosys-ar-25.pdf:p4:c4",
+          "infosys-ar-25.pdf:p5:c3",
+          "infosys-ar-25.pdf:p18:c13",
+          "infosys-ar-25.pdf:p28:c6",
+          "infosys-ar-25.pdf:p80:c14",
+          "infosys-ar-25.pdf:p18:c14",
+          "infosys-ar-25.pdf:p4:c5",
+          "infosys-ar-25.pdf:p4:c3",
+          "infosys-ar-25.pdf:p5:c4",
+          "infosys-ar-25.pdf:p5:c2"
+        ],
+        "coverage": [
+          {
+            "source": "infosys-ar-25.pdf",
+            "pdf_page": 4,
+            "missing_anchors": []
+          },
+          {
+            "source": "infosys-ar-25.pdf",
+            "pdf_page": 5,
+            "missing_anchors": []
+          }
+        ],
+        "timings_ms": [
+          906.294,
+          1004.028,
+          752.515,
+          1430.725,
+          1098.695
+        ]
+      },
+      "after": {
+        "evidence_ids": [
+          "infosys-ar-25.pdf:p4:c4",
+          "infosys-ar-25.pdf:p5:c3",
+          "infosys-ar-25.pdf:p18:c13",
+          "infosys-ar-25.pdf:p20:c12",
+          "infosys-ar-25.pdf:p80:c14",
+          "infosys-ar-25.pdf:p79:c1",
+          "infosys-ar-25.pdf:p4:c5",
+          "infosys-ar-25.pdf:p4:c3",
+          "infosys-ar-25.pdf:p5:c4",
+          "infosys-ar-25.pdf:p5:c2"
+        ],
+        "coverage": [
+          {
+            "source": "infosys-ar-25.pdf",
+            "pdf_page": 4,
+            "missing_anchors": []
+          },
+          {
+            "source": "infosys-ar-25.pdf",
+            "pdf_page": 5,
+            "missing_anchors": []
+          }
+        ],
+        "timings_ms": [
+          935.244,
+          1012.475,
+          1173.229,
+          2982.979,
+          1637.758
+        ]
+      },
+      "baseline_order_matches_saved_trace": true
+    },
+    {
+      "split": "development",
+      "id": "future-audited-revenue",
+      "before": {
+        "evidence_ids": [
+          "infosys-ar-24.pdf:p272:c1",
+          "infosys-ar-25.pdf:p276:c1",
+          "infosys-ar-24.pdf:p338:c1",
+          "infosys-ar-25.pdf:p346:c1",
+          "infosys-ar-24.pdf:p192:c1",
+          "infosys-ar-25.pdf:p196:c1",
+          "infosys-ar-24.pdf:p272:c2",
+          "infosys-ar-25.pdf:p276:c2",
+          "infosys-ar-24.pdf:p338:c2",
+          "infosys-ar-25.pdf:p346:c2"
+        ],
+        "coverage": [],
+        "timings_ms": [
+          1778.206,
+          1445.578,
+          1762.886,
+          2288.396,
+          1348.491
+        ]
+      },
+      "after": {
+        "evidence_ids": [
+          "infosys-ar-24.pdf:p272:c1",
+          "infosys-ar-25.pdf:p276:c1",
+          "infosys-ar-24.pdf:p338:c1",
+          "infosys-ar-25.pdf:p346:c1",
+          "infosys-ar-24.pdf:p192:c1",
+          "infosys-ar-25.pdf:p196:c1",
+          "infosys-ar-24.pdf:p272:c2",
+          "infosys-ar-25.pdf:p276:c2",
+          "infosys-ar-24.pdf:p338:c2",
+          "infosys-ar-25.pdf:p346:c2"
+        ],
+        "coverage": [],
+        "timings_ms": [
+          1062.757,
+          1897.017,
+          1415.152,
+          1367.587,
+          1101.262
+        ]
+      },
+      "baseline_order_matches_saved_trace": true
+    },
+    {
+      "split": "development",
+      "id": "posti-contract-fee",
+      "before": {
+        "evidence_ids": [
+          "infosys-ar-25.pdf:p143:c1",
+          "infosys-ar-25.pdf:p286:c7",
+          "infosys-ar-25.pdf:p360:c6",
+          "infosys-ar-25.pdf:p106:c1",
+          "infosys-ar-25.pdf:p361:c3",
+          "infosys-ar-25.pdf:p142:c6",
+          "infosys-ar-25.pdf:p143:c2",
+          "infosys-ar-25.pdf:p286:c8",
+          "infosys-ar-25.pdf:p286:c6",
+          "infosys-ar-25.pdf:p360:c5"
+        ],
+        "coverage": [],
+        "timings_ms": [
+          628.98,
+          608.252,
+          520.155,
+          585.193,
+          581.185
+        ]
+      },
+      "after": {
+        "evidence_ids": [
+          "infosys-ar-25.pdf:p360:c6",
+          "infosys-ar-25.pdf:p237:c5",
+          "infosys-ar-25.pdf:p316:c5",
+          "infosys-ar-25.pdf:p143:c1",
+          "infosys-ar-25.pdf:p305:c1",
+          "infosys-ar-25.pdf:p227:c5",
+          "infosys-ar-25.pdf:p360:c5",
+          "infosys-ar-25.pdf:p237:c6",
+          "infosys-ar-25.pdf:p237:c4",
+          "infosys-ar-25.pdf:p316:c6"
+        ],
+        "coverage": [],
+        "timings_ms": [
+          696.077,
+          613.015,
+          655.12,
+          562.644,
+          510.691
+        ]
+      },
+      "baseline_order_matches_saved_trace": true
+    },
+    {
+      "split": "holdout",
+      "id": "danskgpt-pilot",
+      "before": {
+        "evidence_ids": [
+          "infosys-ar-24.pdf:p4:c3",
+          "infosys-ar-24.pdf:p4:c6",
+          "infosys-ar-24.pdf:p4:c1",
+          "infosys-ar-24.pdf:p4:c5",
+          "infosys-ar-24.pdf:p4:c4",
+          "infosys-ar-24.pdf:p7:c5",
+          "infosys-ar-24.pdf:p4:c2",
+          "infosys-ar-24.pdf:p4:c7",
+          "infosys-ar-24.pdf:p7:c6",
+          "infosys-ar-24.pdf:p7:c4"
+        ],
+        "coverage": [
+          {
+            "source": "infosys-ar-24.pdf",
+            "pdf_page": 4,
+            "missing_anchors": []
+          }
+        ],
+        "timings_ms": [
+          534.94,
+          479.38,
+          487.182,
+          507.855,
+          473.325
+        ]
+      },
+      "after": {
+        "evidence_ids": [
+          "infosys-ar-24.pdf:p4:c3",
+          "infosys-ar-24.pdf:p4:c6",
+          "infosys-ar-24.pdf:p4:c1",
+          "infosys-ar-24.pdf:p4:c5",
+          "infosys-ar-24.pdf:p4:c4",
+          "infosys-ar-24.pdf:p7:c5",
+          "infosys-ar-24.pdf:p4:c2",
+          "infosys-ar-24.pdf:p4:c7",
+          "infosys-ar-24.pdf:p7:c6",
+          "infosys-ar-24.pdf:p7:c4"
+        ],
+        "coverage": [
+          {
+            "source": "infosys-ar-24.pdf",
+            "pdf_page": 4,
+            "missing_anchors": []
+          }
+        ],
+        "timings_ms": [
+          612.958,
+          511.904,
+          480.476,
+          467.982,
+          501.388
+        ]
+      },
+      "baseline_order_matches_saved_trace": true
+    },
+    {
+      "split": "holdout",
+      "id": "sales-recommendations",
+      "before": {
+        "evidence_ids": [
+          "infosys-ar-24.pdf:p5:c4",
+          "infosys-ar-24.pdf:p2:c4",
+          "infosys-ar-24.pdf:p2:c7",
+          "infosys-ar-24.pdf:p17:c1",
+          "infosys-ar-24.pdf:p1:c1",
+          "infosys-ar-24.pdf:p69:c5",
+          "infosys-ar-24.pdf:p5:c5",
+          "infosys-ar-24.pdf:p5:c3",
+          "infosys-ar-24.pdf:p2:c5",
+          "infosys-ar-24.pdf:p2:c3"
+        ],
+        "coverage": [
+          {
+            "source": "infosys-ar-24.pdf",
+            "pdf_page": 6,
+            "missing_anchors": [
+              "customer preferences and purchase history",
+              "wesco"
+            ]
+          }
+        ],
+        "timings_ms": [
+          507.734,
+          482.242,
+          405.477,
+          446.769,
+          371.092
+        ]
+      },
+      "after": {
+        "evidence_ids": [
+          "infosys-ar-24.pdf:p5:c4",
+          "infosys-ar-24.pdf:p2:c4",
+          "infosys-ar-24.pdf:p2:c7",
+          "infosys-ar-24.pdf:p17:c1",
+          "infosys-ar-24.pdf:p1:c1",
+          "infosys-ar-24.pdf:p3:c5",
+          "infosys-ar-24.pdf:p5:c5",
+          "infosys-ar-24.pdf:p5:c3",
+          "infosys-ar-24.pdf:p2:c5",
+          "infosys-ar-24.pdf:p2:c3"
+        ],
+        "coverage": [
+          {
+            "source": "infosys-ar-24.pdf",
+            "pdf_page": 6,
+            "missing_anchors": [
+              "customer preferences and purchase history",
+              "wesco"
+            ]
+          }
+        ],
+        "timings_ms": [
+          483.738,
+          503.904,
+          394.935,
+          390.473,
+          474.69
+        ]
+      },
+      "baseline_order_matches_saved_trace": true
+    },
+    {
+      "split": "holdout",
+      "id": "hatch-existing-sites",
+      "before": {
+        "evidence_ids": [
+          "infosys-ar-25.pdf:p6:c4",
+          "infosys-ar-25.pdf:p6:c3",
+          "infosys-ar-25.pdf:p162:c1",
+          "infosys-ar-25.pdf:p6:c5",
+          "infosys-ar-25.pdf:p351:c13",
+          "infosys-ar-25.pdf:p25:c10",
+          "infosys-ar-25.pdf:p6:c2",
+          "infosys-ar-25.pdf:p162:c2",
+          "infosys-ar-25.pdf:p6:c6",
+          "infosys-ar-25.pdf:p351:c14"
+        ],
+        "coverage": [
+          {
+            "source": "infosys-ar-25.pdf",
+            "pdf_page": 6,
+            "missing_anchors": []
+          }
+        ],
+        "timings_ms": [
+          576.335,
+          654.938,
+          543.729,
+          601.654,
+          743.43
+        ]
+      },
+      "after": {
+        "evidence_ids": [
+          "infosys-ar-25.pdf:p6:c4",
+          "infosys-ar-25.pdf:p6:c3",
+          "infosys-ar-25.pdf:p6:c5",
+          "infosys-ar-25.pdf:p27:c10",
+          "infosys-ar-25.pdf:p162:c1",
+          "infosys-ar-25.pdf:p102:c2",
+          "infosys-ar-25.pdf:p6:c2",
+          "infosys-ar-25.pdf:p6:c6",
+          "infosys-ar-25.pdf:p27:c11",
+          "infosys-ar-25.pdf:p27:c9"
+        ],
+        "coverage": [
+          {
+            "source": "infosys-ar-25.pdf",
+            "pdf_page": 6,
+            "missing_anchors": []
+          }
+        ],
+        "timings_ms": [
+          569.212,
+          698.095,
+          564.541,
+          580.823,
+          595.471
+        ]
+      },
+      "baseline_order_matches_saved_trace": true
+    },
+    {
+      "split": "holdout",
+      "id": "climate-beyond-neutral",
+      "before": {
+        "evidence_ids": [
+          "infosys-ar-25.pdf:p26:c1",
+          "infosys-ar-25.pdf:p67:c1",
+          "infosys-ar-25.pdf:p26:c18",
+          "infosys-ar-25.pdf:p22:c7",
+          "infosys-ar-25.pdf:p9:c13",
+          "infosys-ar-25.pdf:p26:c2",
+          "infosys-ar-25.pdf:p67:c2",
+          "infosys-ar-25.pdf:p26:c19",
+          "infosys-ar-25.pdf:p26:c17",
+          "infosys-ar-25.pdf:p22:c8"
+        ],
+        "coverage": [
+          {
+            "source": "infosys-ar-25.pdf",
+            "pdf_page": 26,
+            "missing_anchors": []
+          }
+        ],
+        "timings_ms": [
+          600.822,
+          425.566,
+          433.439,
+          401.249,
+          476.164
+        ]
+      },
+      "after": {
+        "evidence_ids": [
+          "infosys-ar-25.pdf:p26:c1",
+          "infosys-ar-25.pdf:p67:c1",
+          "infosys-ar-25.pdf:p26:c18",
+          "infosys-ar-25.pdf:p9:c13",
+          "infosys-ar-25.pdf:p137:c2",
+          "infosys-ar-25.pdf:p65:c3",
+          "infosys-ar-25.pdf:p26:c2",
+          "infosys-ar-25.pdf:p67:c2",
+          "infosys-ar-25.pdf:p26:c19",
+          "infosys-ar-25.pdf:p26:c17"
+        ],
+        "coverage": [
+          {
+            "source": "infosys-ar-25.pdf",
+            "pdf_page": 26,
+            "missing_anchors": []
+          }
+        ],
+        "timings_ms": [
+          513.087,
+          406.757,
+          498.85,
+          473.973,
+          540.122
+        ]
+      },
+      "baseline_order_matches_saved_trace": true
+    },
+    {
+      "split": "holdout",
+      "id": "geography-revenue-shares",
+      "before": {
+        "evidence_ids": [
+          "infosys-ar-25.pdf:p10:c4",
+          "infosys-ar-25.pdf:p32:c3",
+          "infosys-ar-25.pdf:p75:c3",
+          "infosys-ar-25.pdf:p322:c2",
+          "infosys-ar-25.pdf:p19:c15",
+          "infosys-ar-25.pdf:p228:c3",
+          "infosys-ar-25.pdf:p10:c5",
+          "infosys-ar-25.pdf:p10:c3",
+          "infosys-ar-25.pdf:p32:c2",
+          "infosys-ar-25.pdf:p75:c4"
+        ],
+        "coverage": [
+          {
+            "source": "infosys-ar-25.pdf",
+            "pdf_page": 10,
+            "missing_anchors": []
+          }
+        ],
+        "timings_ms": [
+          428.369,
+          437.326,
+          450.999,
+          438.1,
+          504.307
+        ]
+      },
+      "after": {
+        "evidence_ids": [
+          "infosys-ar-25.pdf:p10:c4",
+          "infosys-ar-25.pdf:p32:c3",
+          "infosys-ar-25.pdf:p75:c3",
+          "infosys-ar-25.pdf:p322:c2",
+          "infosys-ar-25.pdf:p322:c1",
+          "infosys-ar-25.pdf:p171:c2",
+          "infosys-ar-25.pdf:p10:c5",
+          "infosys-ar-25.pdf:p10:c3",
+          "infosys-ar-25.pdf:p32:c2",
+          "infosys-ar-25.pdf:p75:c4"
+        ],
+        "coverage": [
+          {
+            "source": "infosys-ar-25.pdf",
+            "pdf_page": 10,
+            "missing_anchors": []
+          }
+        ],
+        "timings_ms": [
+          495.181,
+          490.6,
+          488.795,
+          458.982,
+          464.832
+        ]
+      },
+      "baseline_order_matches_saved_trace": true
+    },
+    {
+      "split": "holdout",
+      "id": "fy24-trade-receivable-columns",
+      "before": {
+        "evidence_ids": [
+          "infosys-ar-24.pdf:p317:c5",
+          "infosys-ar-24.pdf:p252:c1",
+          "infosys-ar-24.pdf:p302:c7",
+          "infosys-ar-24.pdf:p209:c2",
+          "infosys-ar-24.pdf:p320:c7",
+          "infosys-ar-24.pdf:p317:c2",
+          "infosys-ar-24.pdf:p317:c6",
+          "infosys-ar-24.pdf:p317:c4",
+          "infosys-ar-24.pdf:p252:c2",
+          "infosys-ar-24.pdf:p302:c8"
+        ],
+        "coverage": [
+          {
+            "source": "infosys-ar-24.pdf",
+            "pdf_page": 270,
+            "missing_anchors": [
+              "trade receivables 2.8 30,193 25,424"
+            ]
+          }
+        ],
+        "timings_ms": [
+          622.758,
+          580.049,
+          624.947,
+          639.392,
+          582.235
+        ]
+      },
+      "after": {
+        "evidence_ids": [
+          "infosys-ar-24.pdf:p252:c1",
+          "infosys-ar-24.pdf:p317:c5",
+          "infosys-ar-24.pdf:p320:c7",
+          "infosys-ar-24.pdf:p209:c2",
+          "infosys-ar-24.pdf:p209:c5",
+          "infosys-ar-24.pdf:p293:c4",
+          "infosys-ar-24.pdf:p252:c2",
+          "infosys-ar-24.pdf:p317:c6",
+          "infosys-ar-24.pdf:p317:c4",
+          "infosys-ar-24.pdf:p320:c8"
+        ],
+        "coverage": [
+          {
+            "source": "infosys-ar-24.pdf",
+            "pdf_page": 270,
+            "missing_anchors": [
+              "trade receivables 2.8 30,193 25,424"
+            ]
+          }
+        ],
+        "timings_ms": [
+          640.846,
+          610.411,
+          625.206,
+          565.621,
+          576.117
+        ]
+      },
+      "baseline_order_matches_saved_trace": true
+    },
+    {
+      "split": "holdout",
+      "id": "fy25-lease-liability-rows",
+      "before": {
+        "evidence_ids": [
+          "infosys-ar-25.pdf:p212:c1",
+          "infosys-ar-25.pdf:p326:c1",
+          "infosys-ar-25.pdf:p212:c3",
+          "infosys-ar-25.pdf:p212:c2",
+          "infosys-ar-25.pdf:p326:c2",
+          "infosys-ar-25.pdf:p322:c6",
+          "infosys-ar-25.pdf:p212:c4",
+          "infosys-ar-25.pdf:p326:c3",
+          "infosys-ar-25.pdf:p322:c7",
+          "infosys-ar-25.pdf:p322:c5"
+        ],
+        "coverage": [
+          {
+            "source": "infosys-ar-25.pdf",
+            "pdf_page": 275,
+            "missing_anchors": [
+              "lease liabilities 2.21 5,772 6,400",
+              "lease liabilities 2.21 2,455 1,959"
+            ]
+          }
+        ],
+        "timings_ms": [
+          536.181,
+          475.37,
+          586.033,
+          652.748,
+          628.141
+        ]
+      },
+      "after": {
+        "evidence_ids": [
+          "infosys-ar-25.pdf:p212:c1",
+          "infosys-ar-25.pdf:p326:c1",
+          "infosys-ar-25.pdf:p212:c3",
+          "infosys-ar-25.pdf:p212:c2",
+          "infosys-ar-25.pdf:p326:c2",
+          "infosys-ar-25.pdf:p322:c6",
+          "infosys-ar-25.pdf:p212:c4",
+          "infosys-ar-25.pdf:p326:c3",
+          "infosys-ar-25.pdf:p322:c7",
+          "infosys-ar-25.pdf:p322:c5"
+        ],
+        "coverage": [
+          {
+            "source": "infosys-ar-25.pdf",
+            "pdf_page": 275,
+            "missing_anchors": [
+              "lease liabilities 2.21 5,772 6,400",
+              "lease liabilities 2.21 2,455 1,959"
+            ]
+          }
+        ],
+        "timings_ms": [
+          495.714,
+          461.524,
+          495.795,
+          546.895,
+          617.592
+        ]
+      },
+      "baseline_order_matches_saved_trace": true
+    },
+    {
+      "split": "holdout",
+      "id": "fy25-travel-and-communication",
+      "before": {
+        "evidence_ids": [
+          "infosys-ar-25.pdf:p276:c1",
+          "infosys-ar-25.pdf:p294:c1",
+          "infosys-ar-25.pdf:p346:c1",
+          "infosys-ar-25.pdf:p331:c1",
+          "infosys-ar-25.pdf:p330:c11",
+          "infosys-ar-25.pdf:p331:c7",
+          "infosys-ar-25.pdf:p276:c2",
+          "infosys-ar-25.pdf:p294:c2",
+          "infosys-ar-25.pdf:p346:c2",
+          "infosys-ar-25.pdf:p331:c2"
+        ],
+        "coverage": [
+          {
+            "source": "infosys-ar-25.pdf",
+            "pdf_page": 276,
+            "missing_anchors": []
+          }
+        ],
+        "timings_ms": [
+          192.417,
+          233.552,
+          238.412,
+          215.206,
+          223.651
+        ]
+      },
+      "after": {
+        "evidence_ids": [
+          "infosys-ar-25.pdf:p276:c1",
+          "infosys-ar-25.pdf:p294:c1",
+          "infosys-ar-25.pdf:p346:c1",
+          "infosys-ar-25.pdf:p331:c1",
+          "infosys-ar-25.pdf:p330:c11",
+          "infosys-ar-25.pdf:p345:c1",
+          "infosys-ar-25.pdf:p276:c2",
+          "infosys-ar-25.pdf:p294:c2",
+          "infosys-ar-25.pdf:p346:c2",
+          "infosys-ar-25.pdf:p331:c2"
+        ],
+        "coverage": [
+          {
+            "source": "infosys-ar-25.pdf",
+            "pdf_page": 276,
+            "missing_anchors": []
+          }
+        ],
+        "timings_ms": [
+          205.7,
+          242.73,
+          264.484,
+          243.82,
+          241.108
+        ]
+      },
+      "baseline_order_matches_saved_trace": true
+    },
+    {
+      "split": "holdout",
+      "id": "future-audited-receivables",
+      "before": {
+        "evidence_ids": [],
+        "coverage": [],
+        "timings_ms": [
+          5.489,
+          7.843,
+          4.683,
+          9.87,
+          6.995
+        ]
+      },
+      "after": {
+        "evidence_ids": [],
+        "coverage": [],
+        "timings_ms": [
+          98.229,
+          92.44,
+          100.437,
+          79.474,
+          88.695
+        ]
+      },
+      "baseline_order_matches_saved_trace": true
+    },
+    {
+      "split": "holdout",
+      "id": "hatch-assistant-count",
+      "before": {
+        "evidence_ids": [
+          "infosys-ar-25.pdf:p6:c3",
+          "infosys-ar-25.pdf:p18:c13",
+          "infosys-ar-25.pdf:p24:c15",
+          "infosys-ar-25.pdf:p21:c4",
+          "infosys-ar-25.pdf:p6:c5",
+          "infosys-ar-25.pdf:p3:c4",
+          "infosys-ar-25.pdf:p6:c4",
+          "infosys-ar-25.pdf:p6:c2",
+          "infosys-ar-25.pdf:p18:c14",
+          "infosys-ar-25.pdf:p18:c12"
+        ],
+        "coverage": [],
+        "timings_ms": [
+          673.339,
+          532.42,
+          557.387,
+          522.375,
+          509.814
+        ]
+      },
+      "after": {
+        "evidence_ids": [
+          "infosys-ar-25.pdf:p6:c3",
+          "infosys-ar-25.pdf:p6:c5",
+          "infosys-ar-25.pdf:p18:c13",
+          "infosys-ar-25.pdf:p6:c2",
+          "infosys-ar-25.pdf:p6:c4",
+          "infosys-ar-25.pdf:p2:c2",
+          "infosys-ar-25.pdf:p6:c6",
+          "infosys-ar-25.pdf:p18:c14",
+          "infosys-ar-25.pdf:p18:c12",
+          "infosys-ar-25.pdf:p6:c1"
+        ],
+        "coverage": [],
+        "timings_ms": [
+          772.52,
+          708.923,
+          550.991,
+          532.988,
+          817.447
+        ]
+      },
+      "baseline_order_matches_saved_trace": true
+    },
+    {
+      "split": "holdout",
+      "id": "danske-pilot-participants",
+      "before": {
+        "evidence_ids": [
+          "infosys-ar-24.pdf:p4:c4",
+          "infosys-ar-24.pdf:p16:c1",
+          "infosys-ar-24.pdf:p91:c10",
+          "infosys-ar-24.pdf:p36:c3",
+          "infosys-ar-24.pdf:p147:c4",
+          "infosys-ar-24.pdf:p23:c5",
+          "infosys-ar-24.pdf:p4:c5",
+          "infosys-ar-24.pdf:p4:c3",
+          "infosys-ar-24.pdf:p16:c2",
+          "infosys-ar-24.pdf:p91:c11"
+        ],
+        "coverage": [],
+        "timings_ms": [
+          553.839,
+          588.486,
+          613.248,
+          423.725,
+          427.185
+        ]
+      },
+      "after": {
+        "evidence_ids": [
+          "infosys-ar-24.pdf:p4:c4",
+          "infosys-ar-24.pdf:p4:c3",
+          "infosys-ar-24.pdf:p207:c10",
+          "infosys-ar-24.pdf:p4:c1",
+          "infosys-ar-24.pdf:p319:c7",
+          "infosys-ar-24.pdf:p75:c13",
+          "infosys-ar-24.pdf:p4:c5",
+          "infosys-ar-24.pdf:p4:c2",
+          "infosys-ar-24.pdf:p207:c11",
+          "infosys-ar-24.pdf:p207:c9"
+        ],
+        "coverage": [],
+        "timings_ms": [
+          627.697,
+          653.925,
+          522.179,
+          430.314,
+          394.677
+        ]
+      },
+      "baseline_order_matches_saved_trace": true
+    },
+    {
+      "split": "holdout",
+      "id": "bengaluru-engineer-salary",
+      "before": {
+        "evidence_ids": [
+          "infosys-ar-25.pdf:p324:c1",
+          "infosys-ar-25.pdf:p59:c1",
+          "infosys-ar-25.pdf:p180:c1",
+          "infosys-ar-25.pdf:p271:c1",
+          "infosys-ar-25.pdf:p132:c1",
+          "infosys-ar-25.pdf:p249:c4",
+          "infosys-ar-25.pdf:p324:c2",
+          "infosys-ar-25.pdf:p59:c2",
+          "infosys-ar-25.pdf:p180:c2",
+          "infosys-ar-25.pdf:p271:c2"
+        ],
+        "coverage": [],
+        "timings_ms": [
+          614.411,
+          608.624,
+          550.943,
+          589.995,
+          613.908
+        ]
+      },
+      "after": {
+        "evidence_ids": [
+          "infosys-ar-25.pdf:p324:c1",
+          "infosys-ar-25.pdf:p196:c1",
+          "infosys-ar-25.pdf:p276:c1",
+          "infosys-ar-25.pdf:p180:c1",
+          "infosys-ar-25.pdf:p59:c1",
+          "infosys-ar-25.pdf:p263:c4",
+          "infosys-ar-25.pdf:p324:c2",
+          "infosys-ar-25.pdf:p196:c2",
+          "infosys-ar-25.pdf:p276:c2",
+          "infosys-ar-25.pdf:p180:c2"
+        ],
+        "coverage": [],
+        "timings_ms": [
+          803.049,
+          649.11,
+          535.703,
+          593.08,
+          766.844
+        ]
+      },
+      "baseline_order_matches_saved_trace": true
+    }
+  ]
+}

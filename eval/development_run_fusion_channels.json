@@ -1,0 +1,1617 @@
+{
+  "split": "development",
+  "model": "openai/gpt-oss-20b",
+  "cases": [
+    {
+      "id": "sunrise-aiops",
+      "http_status": 200,
+      "elapsed_ms": 4441,
+      "labeled_evidence": [
+        {
+          "source": "infosys-ar-25.pdf",
+          "pdf_page": 4,
+          "missing_anchors": []
+        }
+      ],
+      "response": {
+        "claims": [
+          {
+            "text": "Infosys AIOps was intended to automate incident detection",
+            "citations": [
+              {
+                "source": "infosys-ar-25.pdf",
+                "page": 4,
+                "scope": null,
+                "url": "/sources/infosys-ar-25.pdf#page=4"
+              }
+            ]
+          },
+          {
+            "text": "Infosys AIOps was intended to automate root cause analysis",
+            "citations": [
+              {
+                "source": "infosys-ar-25.pdf",
+                "page": 4,
+                "scope": null,
+                "url": "/sources/infosys-ar-25.pdf#page=4"
+              }
+            ]
+          },
+          {
+            "text": "Infosys AIOps was intended to automate incident resolution",
+            "citations": [
+              {
+                "source": "infosys-ar-25.pdf",
+                "page": 4,
+                "scope": null,
+                "url": "/sources/infosys-ar-25.pdf#page=4"
+              }
+            ]
+          }
+        ]
+      },
+      "retrieval_ms": 659.97,
+      "evidence": {
+        "E1": {
+          "id": "infosys-ar-25.pdf:p4:c4",
+          "source": "infosys-ar-25.pdf",
+          "page": 4,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "process automation for back-office operations and plans to implement the Infosys AIOps platforms to automate incident detection, root cause analysis, and resolution, thereby enhancing operational efficiency and service reliability. By adopting the full Microsoft M365 suite, Sunrise is nurturing a fully modern, AI-driven, cloud-based collaborative workplace, in collaboration with Infosys. To share experiences and accelerate responsible AI innovation at scale, Sunrise has created an AI Community of Practice across the"
+        },
+        "E2": {
+          "id": "infosys-ar-25.pdf:p5:c3",
+          "source": "infosys-ar-25.pdf",
+          "page": 5,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "transformed its business process monitoring. The Platform addresses visibility gaps, enabling automated monitoring and AI-based incident triaging. By correlating insights from the Infosys platform with its other platforms, Posti has a comprehensive and unified view of its entire IT landscape. This has dramatically reduced critical process downtime for the company by over 90%, and helped it shift from reactive to predictive incident management. • Proactive IT operations management: Posti leverages"
+        },
+        "E3": {
+          "id": "infosys-ar-25.pdf:p18:c13",
+          "source": "infosys-ar-25.pdf",
+          "page": 18,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Applications - AI Services: Global • Recognized as a leader by Avasant in – - Applied AI Services 2024 RadarviewTM • Recognized as a leader by ISG Provider LensTM study in – - Intelligent Automation Services 2024 in US and Europe - Advanced Analytics and AI Services 2024 in US and Europe • Infosys BPM won an award at NIQR Lean Six Sigma Case Study Contest 2024 • Infosys BPM"
+        },
+        "E4": {
+          "id": "infosys-ar-25.pdf:p27:c9",
+          "source": "infosys-ar-25.pdf",
+          "page": 27,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "and touch- less management of the life cycle of infrastructure components. This methodology overcomes the traditional challenges such as growing scale of infrastructure, elastic demand, speed and consistency of deployment and interdependence between teams. This initiative delivered significant number of playbooks for automating platform-related processes across hybrid cloud. AIOps-powered digital operations InfosysIT has implemented an advanced AIOps platform equipped with a broad range of capabilities, including algorithmic noise reduction and"
+        },
+        "E5": {
+          "id": "infosys-ar-25.pdf:p102:c2",
+          "source": "infosys-ar-25.pdf",
+          "page": 102,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "progress of tech stack modernization and deployment, cloud security governance, subsidiary landscape, AI and quantum computing P Reviewed the external threat landscape and environment, vulnerability management, incident metrics, global ransomware attacks, and Infosys’ preparedness, including crisis management and scenario analysis P Reviewed the details of cybersecurity incidents and the progress of mitigation actions P Frequency A Annually Q Quarterly P Periodically Corporate governance report"
+        },
+        "E6": {
+          "id": "infosys-ar-25.pdf:p151:c4",
+          "source": "infosys-ar-25.pdf",
+          "page": 151,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "measures to ensure a safe and healthy workplace: 1. Incident management: Incidents, which include near misses / potential hazards / accidents, are reported through internal applications or email. The causes of incidents are identified, analyzed and appropriate corrective actions are taken to prevent recurrence or occurrence of incidents leading to injuries / losses. 2. OH&S Committee: Both employees and contract workers are part of the Infosys OH&S Committee, which helps"
+        },
+        "E7": {
+          "id": "infosys-ar-25.pdf:p4:c5",
+          "source": "infosys-ar-25.pdf",
+          "page": 4,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Sunrise has created an AI Community of Practice across the enterprise, governed by the CIO unit together with the contribution of all business units and enablement functions. This helps the entire organization remain aligned on new uses cases, on the learnings, and the underlying technologies, security and ethical guidelines while also working effectively. Sunrise CIO department partnered with Infosys, building on this foundation to further drive AI initiatives. “Sunrise is"
+        },
+        "E8": {
+          "id": "infosys-ar-25.pdf:p4:c3",
+          "source": "infosys-ar-25.pdf",
+          "page": 4,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "building blocks that are being worked on are AI/ML models to generate actionable insights for personalized customer experiences, predictive maintenance, and fraud detection as well as comprehensive self-service options tailored to digitally savvy customers. The goal is to drive customer retention and loyalty in addition to enabling targeted marketing and improving customer support efficiency. Sunrise is also investing in robotic process automation for back-office operations and plans to implement the"
+        },
+        "E9": {
+          "id": "infosys-ar-25.pdf:p5:c4",
+          "source": "infosys-ar-25.pdf",
+          "page": 5,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "predictive incident management. • Proactive IT operations management: Posti leverages GitHub Copilot to accelerate legacy code comprehension and improve its application lifecycle management. Furthermore, the deployment of Nanoheal, a self-help/self-heal tool, along with a generative AI-powered chatbot, drives proactive resolution of IT incidents across the company. These innovations have also resulted in reduced support call volumes for the organization along with dips of almost 40% in Mean Time to Resolution."
+        },
+        "E10": {
+          "id": "infosys-ar-25.pdf:p5:c2",
+          "source": "infosys-ar-25.pdf",
+          "page": 5,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "and amplify its ability to deliver exceptional services, optimize operations, and strengthen its position as a leading delivery and logistics provider. In partnership with Infosys, Posti was quick to create an AI-powered efficient and customer centric organization with: • Enhanced operational efficiency and observability: By implementing Infosys’ Live Enterprise Application Management Platform with embedded generative AI capabilities, Posti has fully transformed its business process monitoring. The Platform addresses visibility gaps,"
+        }
+      },
+      "model_claims": {
+        "claims": [
+          {
+            "text": "Infosys AIOps was intended to automate incident detection",
+            "evidence_ids": [
+              "E1"
+            ]
+          },
+          {
+            "text": "Infosys AIOps was intended to automate root cause analysis",
+            "evidence_ids": [
+              "E1"
+            ]
+          },
+          {
+            "text": "Infosys AIOps was intended to automate incident resolution",
+            "evidence_ids": [
+              "E1"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "model-development-service",
+      "http_status": 200,
+      "elapsed_ms": 3134,
+      "labeled_evidence": [
+        {
+          "source": "infosys-ar-25.pdf",
+          "pdf_page": 17,
+          "missing_anchors": []
+        }
+      ],
+      "response": {
+        "claims": [
+          {
+            "text": "Infosys is now offering model development as a service to its customers.",
+            "citations": [
+              {
+                "source": "infosys-ar-25.pdf",
+                "page": 17,
+                "scope": null,
+                "url": "/sources/infosys-ar-25.pdf#page=17"
+              }
+            ]
+          }
+        ]
+      },
+      "retrieval_ms": 667.05,
+      "evidence": {
+        "E1": {
+          "id": "infosys-ar-25.pdf:p17:c3",
+          "source": "infosys-ar-25.pdf",
+          "page": 17,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "in areas such as code generation, IT operations, bill-to-cash, and quote-to-order. We have developed domain-specific language models for some industries, IT operations, and cybersecurity. As a result of our expertise and strong partnership with industry leaders, we are now offering model development as a service to our customers. Our Cobalt cloud capabilities provide the foundation for AI. We are working with the leading public cloud providers, private cloud players, SaaS"
+        },
+        "E2": {
+          "id": "infosys-ar-25.pdf:p302:c1",
+          "source": "infosys-ar-25.pdf",
+          "page": 302,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2024-25 330 Particulars"
+        },
+        "E3": {
+          "id": "infosys-ar-25.pdf:p85:c6",
+          "source": "infosys-ar-25.pdf",
+          "page": 85,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "all matters related to the management of the Company. He is responsible for achieving annual and long-term business targets. The CEO & MD also monitors the external and internal competitive landscape, and new industry developments and standards, identifies opportunities for expansion and acquisition, and builds relationships with customers and markets to enhance shareholder value and implement the organization’s vision, mission, and overall direction. The CEO & MD acts as a"
+        },
+        "E4": {
+          "id": "infosys-ar-25.pdf:p301:c1",
+          "source": "infosys-ar-25.pdf",
+          "page": 301,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2024-25 329 Particulars"
+        },
+        "E5": {
+          "id": "infosys-ar-25.pdf:p20:c7",
+          "source": "infosys-ar-25.pdf",
+          "page": 20,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "in a rapidly changing marketplace, especially with the emergence of new players in niche technology areas. Infosys’ industry expertise, end-to-end service capability and digital solutions, ability to scale, established platforms, superior quality and process execution, distributed agile global delivery model, experienced management team, talented professionals and track record are often cited as clear differentiators. 39 For more awards and recognition, visit https://www.infosys.com/about/awards. html Awards and recognitions • Infosys Finacle received"
+        },
+        "E6": {
+          "id": "infosys-ar-25.pdf:p71:c1",
+          "source": "infosys-ar-25.pdf",
+          "page": 71,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2024-25 99 Management’s discussion and analysis Statutory reports Overview Infosys is a leading provider of consulting, technology, outsourcing and next-generation digital services, enabling clients to create and execute strategies for their digital transformation and AI journey. Our purpose is to amplify human potential and create the next opportunity for people, business and communities. We are guided by our value system which motivates our attitudes and actions."
+        },
+        "E7": {
+          "id": "infosys-ar-25.pdf:p17:c4",
+          "source": "infosys-ar-25.pdf",
+          "page": 17,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "with the leading public cloud providers, private cloud players, SaaS companies, and PaaS platforms. Data is another foundational element for AI. Our capabilities in data architecture and managing structured and unstructured data give our clients confidence to use their data for enterprise AI deployment. Our expertise across enterprise solutions, engineering services, cybersecurity, applications, infrastructure, and operations continues to drive value creation for our clients. We have continued our focus on"
+        },
+        "E8": {
+          "id": "infosys-ar-25.pdf:p17:c2",
+          "source": "infosys-ar-25.pdf",
+          "page": 17,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "of `21 per share). Infosys is the leader in AI, cloud, data, and digital for our clients. Infosys Topaz brings the power of AI, with a strong foundation of cloud and data, to help our clients leverage the next generation of opportunities. To help our clients with AI, we have built a repository of AI agents. These agents improve productivity in areas such as code generation, IT operations, bill-to-cash, and"
+        },
+        "E9": {
+          "id": "infosys-ar-25.pdf:p302:c2",
+          "source": "infosys-ar-25.pdf",
+          "page": 302,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Amortized cost"
+        },
+        "E10": {
+          "id": "infosys-ar-25.pdf:p85:c7",
+          "source": "infosys-ar-25.pdf",
+          "page": 85,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "and overall direction. The CEO & MD acts as a link between the Board and the Management and is also responsible for leading and evaluating the work of other executive leaders. Lead Independent Director The lead independent director was appointed by the Board to ensure robust independent leadership of the Board. The general authority and responsibilities of the lead independent director are decided by the group of independent directors. The"
+        }
+      },
+      "model_claims": {
+        "claims": [
+          {
+            "text": "Infosys is now offering model development as a service to its customers.",
+            "evidence_ids": [
+              "E1"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "security-oversight-escalation",
+      "http_status": 200,
+      "elapsed_ms": 2912,
+      "labeled_evidence": [
+        {
+          "source": "infosys-ar-25.pdf",
+          "pdf_page": 126,
+          "missing_anchors": []
+        }
+      ],
+      "response": {
+        "claims": [
+          {
+            "text": "Escalations about key security risks from the Information Security Council are reported to the Operational Risk Council.",
+            "citations": [
+              {
+                "source": "infosys-ar-25.pdf",
+                "page": 126,
+                "scope": null,
+                "url": "/sources/infosys-ar-25.pdf#page=126"
+              }
+            ]
+          }
+        ]
+      },
+      "retrieval_ms": 739.49,
+      "evidence": {
+        "E1": {
+          "id": "infosys-ar-25.pdf:p121:c1",
+          "source": "infosys-ar-25.pdf",
+          "page": 121,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2024-25 149 “Risks related to the geo-political changes, uncertainties in the economy, supply chain constraints, evolving regulations, technology disruption and cyber security have impacted businesses across the world during the fiscal year. Our enterprise risk management processes were instrumental in keeping the Company focused on our most important priorities toward all our stakeholders.” Deepak Bhalla EVP – Chief Risk Officer Note: The risk-related information outlined in"
+        },
+        "E2": {
+          "id": "infosys-ar-25.pdf:p126:c6",
+          "source": "infosys-ar-25.pdf",
+          "page": 126,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "supplemented by policies, processes and controls (preventive, detective, and corrective). Our strategy is focused on four areas: transparency and experience; continual improvement and compliance; cyber resilience; and building and maintaining a positive cybersecurity culture within the organization. A high-level working group, the enterprise Information Security Council (ISC), has been established, which is responsible for governing and overseeing the Information Security Management System (ISMS) at Infosys. ISC focuses on establishing, directing,"
+        },
+        "E3": {
+          "id": "infosys-ar-25.pdf:p122:c5",
+          "source": "infosys-ar-25.pdf",
+          "page": 122,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "they evaluate risks and opportunities before taking key business decisions. This first line works closely with corporate ERM through risk councils and sub-risk councils created across the organization in different units. The second line of defence consists of various risk functions such as Information Security Group (ISG), Data Privacy Office (DPO), Quality, Delivery Risk Management (DRM), Business Continuity, Legal, Compliance, etc., who work very closely with ERM function in identifying,"
+        },
+        "E4": {
+          "id": "infosys-ar-25.pdf:p100:c7",
+          "source": "infosys-ar-25.pdf",
+          "page": 100,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "to the achievement of ESG goals A Reviewed the cybersecurity-related risks, mitigations and oversight of the Cybersecurity Risk Sub‐committee Q Reviewed the Company’s information security and data privacy policies, incident policy, related system controls, GDPR and similar regulatory requirements, risks and progress of mitigation actions P Submitted regular reports and recommendations to the Board with respect to risk management and mitigation procedures Q Undertook an annual performance evaluation of its"
+        },
+        "E5": {
+          "id": "infosys-ar-25.pdf:p102:c2",
+          "source": "infosys-ar-25.pdf",
+          "page": 102,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "progress of tech stack modernization and deployment, cloud security governance, subsidiary landscape, AI and quantum computing P Reviewed the external threat landscape and environment, vulnerability management, incident metrics, global ransomware attacks, and Infosys’ preparedness, including crisis management and scenario analysis P Reviewed the details of cybersecurity incidents and the progress of mitigation actions P Frequency A Annually Q Quarterly P Periodically Corporate governance report"
+        },
+        "E6": {
+          "id": "infosys-ar-25.pdf:p126:c7",
+          "source": "infosys-ar-25.pdf",
+          "page": 126,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Management System (ISMS) at Infosys. ISC focuses on establishing, directing, monitoring, and executing the information security program with representation from various departments and business units at Infosys and reports to the Operational Risk Council highlighting key risks to the executive leadership. Risk management report"
+        },
+        "E7": {
+          "id": "infosys-ar-25.pdf:p121:c2",
+          "source": "infosys-ar-25.pdf",
+          "page": 121,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "– Chief Risk Officer Note: The risk-related information outlined in this section may not be exhaustive. The discussion may contain statements that are forward looking in nature. Our business is subject to uncertainties that could cause actual results to differ materially from those reflected in the forward looking statements. If any of the risks materializes, our business, financial conditions or prospects could be materially and adversely affected. Our business, operating"
+        },
+        "E8": {
+          "id": "infosys-ar-25.pdf:p126:c5",
+          "source": "infosys-ar-25.pdf",
+          "page": 126,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "assess changes to the regulatory landscape • Contract awareness programs and trainings for employees and vendors • Periodic compliance certification with clear accountability and responsibility defined • Comprehensive monitoring, reporting and governance including Board oversight Cybersecurity risk management Cyber risks, being one of the key risks, is managed through multi-layered controls with a defence-in-depth approach starting from the cybersecurity strategy, supplemented by policies, processes and controls (preventive, detective, and corrective)."
+        },
+        "E9": {
+          "id": "infosys-ar-25.pdf:p122:c6",
+          "source": "infosys-ar-25.pdf",
+          "page": 122,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "etc., who work very closely with ERM function in identifying, assessing, reporting and governing the risks. While risks are largely mitigated by the first line / business, they are tracked and governed by the second line. These are reported to the executive leadership through various councils, including the Operational Risk Council (ORC) and the Legal & Compliance Risk Council (LCRC). These key risks are also presented to the Risk Management"
+        },
+        "E10": {
+          "id": "infosys-ar-25.pdf:p122:c4",
+          "source": "infosys-ar-25.pdf",
+          "page": 122,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "development process and project execution. Risk management has been ingrained into the job description of senior management, middle management, and people who front-end the customer work. Achieving strategic goals by proactively managing the risks is the responsibility of the Company’s management at all levels. Financial incentives are linked to the achievement of strategic goals. As the first line of defence, they evaluate risks and opportunities before taking key business decisions."
+        }
+      },
+      "model_claims": {
+        "claims": [
+          {
+            "text": "Escalations about key security risks from the Information Security Council are reported to the Operational Risk Council.",
+            "evidence_ids": [
+              "E6"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "posti-reactive-to-predictive",
+      "http_status": 200,
+      "elapsed_ms": 2563,
+      "labeled_evidence": [
+        {
+          "source": "infosys-ar-25.pdf",
+          "pdf_page": 5,
+          "missing_anchors": []
+        }
+      ],
+      "response": {
+        "claims": [
+          {
+            "text": "The FY2024-25 Posti case study described a shift from reactive to predictive incident management, meaning teams now respond to operational incidents earlier and more proactively.",
+            "citations": [
+              {
+                "source": "infosys-ar-25.pdf",
+                "page": 5,
+                "scope": null,
+                "url": "/sources/infosys-ar-25.pdf#page=5"
+              }
+            ]
+          }
+        ]
+      },
+      "retrieval_ms": 482.99,
+      "evidence": {
+        "E1": {
+          "id": "infosys-ar-25.pdf:p5:c4",
+          "source": "infosys-ar-25.pdf",
+          "page": 5,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "predictive incident management. • Proactive IT operations management: Posti leverages GitHub Copilot to accelerate legacy code comprehension and improve its application lifecycle management. Furthermore, the deployment of Nanoheal, a self-help/self-heal tool, along with a generative AI-powered chatbot, drives proactive resolution of IT incidents across the company. These innovations have also resulted in reduced support call volumes for the organization along with dips of almost 40% in Mean Time to Resolution."
+        },
+        "E2": {
+          "id": "infosys-ar-25.pdf:p5:c3",
+          "source": "infosys-ar-25.pdf",
+          "page": 5,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "transformed its business process monitoring. The Platform addresses visibility gaps, enabling automated monitoring and AI-based incident triaging. By correlating insights from the Infosys platform with its other platforms, Posti has a comprehensive and unified view of its entire IT landscape. This has dramatically reduced critical process downtime for the company by over 90%, and helped it shift from reactive to predictive incident management. • Proactive IT operations management: Posti leverages"
+        },
+        "E3": {
+          "id": "infosys-ar-25.pdf:p123:c10",
+          "source": "infosys-ar-25.pdf",
+          "page": 123,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "to build operational agility to respond to situations • Implement currency hedging best practices to minimize the impact due to the volatility • Implement strong business continuity protocols in the regions affected by the geo-political conflicts • Hybrid working model to address evolving geo-political risks • Diversified supply chain to address potential disruptions due to geo-political conflicts, tariff or trade restrictions • Acquisitions to expand our footprint in newer areas"
+        },
+        "E4": {
+          "id": "infosys-ar-25.pdf:p178:c1",
+          "source": "infosys-ar-25.pdf",
+          "page": 178,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2024-25 206 PRINCIPLE 9: Businesses should engage with and provide value to their consumers in a responsible manner Essential indicators 1. Describe the mechanisms in place to receive and respond to consumer complaints and feedback. We prioritize our clients’ satisfaction and have a comprehensive system in place to address their feedback and complaints. Our clientele, which spans diverse industry verticals, is equipped with multiple channels to"
+        },
+        "E5": {
+          "id": "infosys-ar-25.pdf:p151:c1",
+          "source": "infosys-ar-25.pdf",
+          "page": 151,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2024-25 179 11. Details of safety related incidents, in the following format: Safety Incident/Number Category Fiscal 2025(1) Fiscal 2024(1) Lost Time Injury Frequency Rate (LTIFR) (per one million-person hours worked) Employees(2) 0.088 0.127 Workers(3) NA NA Total recordable work-related injuries Employees(2) 20 23 Workers(3) NA NA No. of fatalities Employees(2) 1 0 Workers(3) NA NA High consequence work-related injury or ill-health (excluding fatalities) Employees(2) 0 0"
+        },
+        "E6": {
+          "id": "infosys-ar-25.pdf:p5:c6",
+          "source": "infosys-ar-25.pdf",
+          "page": 5,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "in a fast-changing marketplace. “As we navigate the next phase of our evolution with enterprise AI, with Infosys, Posti will not only become a leader in the logistics and e-commerce sector, but a true digital frontrunner in the Nordics.” – Petteri Naulapää, CIO and SVP, ICT and Digitalisation, Posti Group Posti: Where the future of logistics is AI-first Infosys Integrated Annual Report 2024-25 9Infosys Integrated Annual Report 2024-258"
+        },
+        "E7": {
+          "id": "infosys-ar-25.pdf:p5:c5",
+          "source": "infosys-ar-25.pdf",
+          "page": 5,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "with dips of almost 40% in Mean Time to Resolution. • Accelerated application development: GitHub Copilot has significantly increased the pace of Posti’s software development lifecycle. The capability has boosted the company’s application lifecycle productivity by approximately 35%, accelerating both application development and deployment. This enables Posti to bring new and enhanced services to market faster, strengthening its competitive edge in a fast-changing marketplace. “As we navigate the next phase"
+        },
+        "E8": {
+          "id": "infosys-ar-25.pdf:p5:c2",
+          "source": "infosys-ar-25.pdf",
+          "page": 5,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "and amplify its ability to deliver exceptional services, optimize operations, and strengthen its position as a leading delivery and logistics provider. In partnership with Infosys, Posti was quick to create an AI-powered efficient and customer centric organization with: • Enhanced operational efficiency and observability: By implementing Infosys’ Live Enterprise Application Management Platform with embedded generative AI capabilities, Posti has fully transformed its business process monitoring. The Platform addresses visibility gaps,"
+        },
+        "E9": {
+          "id": "infosys-ar-25.pdf:p123:c11",
+          "source": "infosys-ar-25.pdf",
+          "page": 123,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "restrictions • Acquisitions to expand our footprint in newer areas or regions • Opportunity – Clients are looking for cost takeout projects and vendor consolidation"
+        },
+        "E10": {
+          "id": "infosys-ar-25.pdf:p123:c9",
+          "source": "infosys-ar-25.pdf",
+          "page": 123,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Uncertainty and unpredictability of policy changes by governments such as tariffs, trade restrictions etc., sometimes make it difficult to predict and assess the impact. • Impacted capitals: Financial, Social & Relationship and Human • Broad-based growth to reduce concentration in any single region, client or industry • Monitor geo-political and macroeconomic scenarios, identify potential business impact and implement additional controls to build operational agility to respond to situations • Implement"
+        }
+      },
+      "model_claims": {
+        "claims": [
+          {
+            "text": "The FY2024-25 Posti case study described a shift from reactive to predictive incident management, meaning teams now respond to operational incidents earlier and more proactively.",
+            "evidence_ids": [
+              "E2"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "fy24-cash-and-investments",
+      "http_status": 200,
+      "elapsed_ms": 2523,
+      "labeled_evidence": [
+        {
+          "source": "infosys-ar-24.pdf",
+          "pdf_page": 15,
+          "missing_anchors": []
+        }
+      ],
+      "response": {
+        "claims": [
+          {
+            "text": "39,005 crore",
+            "citations": [
+              {
+                "source": "infosys-ar-24.pdf",
+                "page": 15,
+                "scope": null,
+                "url": "/sources/infosys-ar-24.pdf#page=15"
+              }
+            ]
+          }
+        ]
+      },
+      "retrieval_ms": 85.33,
+      "evidence": {
+        "E1": {
+          "id": "infosys-ar-24.pdf:p15:c1",
+          "source": "infosys-ar-24.pdf",
+          "page": 15,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": "business highlights",
+          "text": "Business highlights Performance overview Dividend per share(2) (in ₹) 46.0 35.3% growth Y-o-Y Revenues ₹ 1,53,670 cr 4.7% growth Y-o-Y 1.4% CC growth Y-o-Y Operating margin 20.7% Robust operating margin 85% of free cash flow for fiscal 2020 to fiscal 2024 returned to shareholders in line with the Capital Allocation Policy. Free cash(4) ₹ 23,865 cr FCF conversion at 90.9% of net profit Consolidated cash and investments(1) ₹ 39,005 cr"
+        },
+        "E2": {
+          "id": "infosys-ar-24.pdf:p15:c5",
+          "source": "infosys-ar-24.pdf",
+          "page": 15,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": "business highlights",
+          "text": "74,425 72,351 104,706 79,760 34,966 Notes: * Based on IFRS consolidated financial statements # Attributable to owners of the Company Key trends Note: (1) Comprise cash and cash equivalents, current and non-current investments excluding investments in equity and preference shares, and others. (2) Dividend includes special dividend of `8.00 per share. (3) As per the consolidated financial statements prepared under IFRS (4) Free cash flow is defined as net cash"
+        },
+        "E3": {
+          "id": "infosys-ar-24.pdf:p15:c2",
+          "source": "infosys-ar-24.pdf",
+          "page": 15,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": "business highlights",
+          "text": "of net profit Consolidated cash and investments(1) ₹ 39,005 cr Continue to main strong liquidity position Return on equity(3) 32.1% Improved by 0.9% over the last fiscal Basic earnings per share (par value of ₹ 5 each) 63.39 10.0% growth Y-o-Y Number of US$ 50 million + clients 83 Strong client metrics with increase of 8 clients Y-o-Y Large deal TCV (Total contract value in US$ billion) 17.7 Sustained momentum"
+        },
+        "E4": {
+          "id": "infosys-ar-24.pdf:p15:c7",
+          "source": "infosys-ar-24.pdf",
+          "page": 15,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": "business highlights",
+          "text": "for Good solutions in e-governance, education and healthcare Carbon neutrality Carbon neutral for 5 years in a row Scope 1, 2 and 3 emissions 2,50,000+ AI Aware employees Infosys Integrated Annual Report 2023-24 29Infosys Integrated Annual Report 2023-2428"
+        },
+        "E5": {
+          "id": "infosys-ar-24.pdf:p15:c3",
+          "source": "infosys-ar-24.pdf",
+          "page": 15,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": "business highlights",
+          "text": "TCV (Total contract value in US$ billion) 17.7 Sustained momentum in large deal wins continues Carbon offset programs 2,64,000+ Rural families continue to benefit In ₹ crore, except per equity share data FY 2024 FY 2023 FY 2022 FY 2021 FY 2020 Revenues* 1,53,670 1,46,767 1,21,641 1,00,472 90,791 Net profit*# 26,233 24,095 22,110 19,351 16,594 Basic earnings per share (in ₹)* 63.39 57. 63 52.52 45.61 38.97 Market capitalization 6,21,821"
+        },
+        "E6": {
+          "id": "infosys-ar-24.pdf:p15:c6",
+          "source": "infosys-ar-24.pdf",
+          "page": 15,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": "business highlights",
+          "text": "IFRS (4) Free cash flow is defined as net cash provided by operating activities less capital expenditure as per the Consolidated Statement of Cash Flows prepared under IFRS. Women employees 39.3% Steady progress towards gender diversity goals Digital skilling 11.75mn People are a part of our digital skilling initiatives Tech for Good 119 mn + Lives empowered via our Tech for Good solutions in e-governance, education and healthcare Carbon neutrality"
+        },
+        "E7": {
+          "id": "infosys-ar-24.pdf:p15:c4",
+          "source": "infosys-ar-24.pdf",
+          "page": 15,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": "business highlights",
+          "text": "₹)* 63.39 57. 63 52.52 45.61 38.97 Market capitalization 6,21,821 5,92,394 8,02,162 5,82,880 2,73,214 In US$ million, except per equity share data FY 2024 FY 2023 FY 2022 FY 2021 FY 2020 Revenues* 18,562 18,212 16 , 311 13,561 12,780 Net profit*# 3,167 2,981 2,963 2,613 2,331 Basic earnings per share (in ₹)* 0.77 0.71 0.70 0.62 0.55 Market capitalization 74,425 72,351 104,706 79,760 34,966 Notes: * Based on IFRS"
+        }
+      },
+      "model_claims": {
+        "claims": [
+          {
+            "text": "39,005 crore",
+            "evidence_ids": [
+              "E1"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "fy25-free-cash-flow",
+      "http_status": 200,
+      "elapsed_ms": 2169,
+      "labeled_evidence": [
+        {
+          "source": "infosys-ar-25.pdf",
+          "pdf_page": 15,
+          "missing_anchors": []
+        }
+      ],
+      "response": {
+        "claims": [
+          {
+            "text": "Infosys’ FY2024-25 free cash flow was ₹34,549 crore.",
+            "citations": [
+              {
+                "source": "infosys-ar-25.pdf",
+                "page": 15,
+                "scope": null,
+                "url": "/sources/infosys-ar-25.pdf#page=15"
+              }
+            ]
+          },
+          {
+            "text": "The business highlights report stated a 44.8% year‑over‑year growth in free cash flow.",
+            "citations": [
+              {
+                "source": "infosys-ar-25.pdf",
+                "page": 15,
+                "scope": null,
+                "url": "/sources/infosys-ar-25.pdf#page=15"
+              }
+            ]
+          }
+        ]
+      },
+      "retrieval_ms": 75.47,
+      "evidence": {
+        "E1": {
+          "id": "infosys-ar-25.pdf:p15:c1",
+          "source": "infosys-ar-25.pdf",
+          "page": 15,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": "business highlights",
+          "text": "Infosys Integrated Annual Report 2024-25 Infosys Integrated Annual Report 2024-25 28 29 Business highlights Performance overview Dividend per share (in ₹) 43.0 13.2% growth Y-o-Y (2) Revenues ₹ 1,62,990 cr 6.1% growth Y-o-Y 4.2% CC growth Y-o-Y Operating margin 21.1% Robust operating margin Highest ever free cash flow of `34,549 cr for fiscal 2025 Free cash flow growth(3) 44.8% Y-o-Y FCF conversion at 129.2% of net profit Consolidated cash and"
+        },
+        "E2": {
+          "id": "infosys-ar-25.pdf:p15:c2",
+          "source": "infosys-ar-25.pdf",
+          "page": 15,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": "business highlights",
+          "text": "FCF conversion at 129.2% of net profit Consolidated cash and investments(1) ₹ 47, 5 4 9 cr Continue to main strong liquidity position Basic earnings per share (par value of ₹ 5 each) 64.50 8.3% growth Y-o-Y(4) Number of US$50 million + clients 85 Strong client metrics with increase of 2 clients Y-o-Y Large deal TCV (Total contract value in US$ billion) 11. 6 Sustained momentum in large deal wins"
+        },
+        "E3": {
+          "id": "infosys-ar-25.pdf:p15:c6",
+          "source": "infosys-ar-25.pdf",
+          "page": 15,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": "business highlights",
+          "text": "and preference shares, and others. (2) Dividend excludes special dividend of `8.00 per share declared in line with the Capital Allocation Policy for financial year 2024. (3) Free cash flow is defined as net cash provided by operating activities less capital expenditure as per the Consolidated Statement of Cash Flows prepared under IFRS. (4) EPS increase post normalization of income tax refunds Digital skilling 13.3 mn People are a part"
+        },
+        "E4": {
+          "id": "infosys-ar-25.pdf:p15:c5",
+          "source": "infosys-ar-25.pdf",
+          "page": 15,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": "business highlights",
+          "text": ", 311 13,561 Net profit*# 3,158 3,167 2,981 2,963 2,613 Basic earnings per share (in ₹)* 0.76 0.77 0.71 0.70 0.62 Market capitalization 75,797 74,425 72,351 104,706 79,760 Notes: * Based on IFRS consolidated financial statements # Attributable to owners of the Company Key trends Note: (1) Comprise cash and cash equivalents, current and non-current investments excluding investments in equity and preference shares, and others. (2) Dividend excludes special dividend"
+        },
+        "E5": {
+          "id": "infosys-ar-25.pdf:p15:c3",
+          "source": "infosys-ar-25.pdf",
+          "page": 15,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": "business highlights",
+          "text": "US$ billion) 11. 6 Sustained momentum in large deal wins continues Carbon offset programs 2,72,000+ Rural families continue to benefit 11 Lake rejuvenation projects over the last two years, achieving an increase of 4.3 bn liters in water holding capacity. 60 MW Solar captive power plants installed In ₹ crore, except per equity share data FY 2025 FY 2024 FY 2023 FY 2022 FY 2021 Revenues* 1,62,990 1,53,670 1,46,767 1,21,641"
+        },
+        "E6": {
+          "id": "infosys-ar-25.pdf:p15:c4",
+          "source": "infosys-ar-25.pdf",
+          "page": 15,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": "business highlights",
+          "text": "2023 FY 2022 FY 2021 Revenues* 1,62,990 1,53,670 1,46,767 1,21,641 1,00,472 Net profit*# 26,713 26,233 24,095 22,110 19,351 Basic earnings per share (in ₹)* 64.50 63.39 57. 63 52.52 45.61 Market capitalization 6,52,332 6,21,821 5,92,394 8,02,162 5,82,880 In US$ million, except per equity share data FY 2025 FY 2024 FY 2023 FY 2022 FY 2021 Revenues* 19,277 18,562 18,212 16 , 311 13,561 Net profit*# 3,158 3,167 2,981 2,963 2,613"
+        },
+        "E7": {
+          "id": "infosys-ar-25.pdf:p15:c7",
+          "source": "infosys-ar-25.pdf",
+          "page": 15,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": "business highlights",
+          "text": "tax refunds Digital skilling 13.3 mn People are a part of our digital skilling initiatives Tech for Good 125 mn + Lives empowered via our Tech for Good solutions in e-governance, education and healthcare Carbon neutrality Carbon neutral for 6 years in a row Scope 1, 2 and 3 emissions 2,70,000+ AI Aware employees"
+        }
+      },
+      "model_claims": {
+        "claims": [
+          {
+            "text": "Infosys’ FY2024-25 free cash flow was ₹34,549 crore.",
+            "evidence_ids": [
+              "E1"
+            ]
+          },
+          {
+            "text": "The business highlights report stated a 44.8% year‑over‑year growth in free cash flow.",
+            "evidence_ids": [
+              "E1"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "fy25-revenue-columns",
+      "http_status": 200,
+      "elapsed_ms": 2634,
+      "labeled_evidence": [
+        {
+          "source": "infosys-ar-25.pdf",
+          "pdf_page": 30,
+          "missing_anchors": []
+        }
+      ],
+      "response": {
+        "claims": [
+          {
+            "text": "FY2025 revenue from operations for the standalone company was 1,36,592 crore.",
+            "citations": [
+              {
+                "source": "infosys-ar-25.pdf",
+                "page": 30,
+                "scope": null,
+                "url": "/sources/infosys-ar-25.pdf#page=30"
+              }
+            ]
+          },
+          {
+            "text": "FY2025 revenue from operations for the consolidated group was 1,62,990 crore.",
+            "citations": [
+              {
+                "source": "infosys-ar-25.pdf",
+                "page": 30,
+                "scope": null,
+                "url": "/sources/infosys-ar-25.pdf#page=30"
+              }
+            ]
+          }
+        ]
+      },
+      "retrieval_ms": 597.56,
+      "evidence": {
+        "E1": {
+          "id": "infosys-ar-25.pdf:p72:c3",
+          "source": "infosys-ar-25.pdf",
+          "page": 72,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "2.4.2 of the Consolidated financial statements for further details. 5. Financial assets A. Investments On a standalone basis, during the year, we invested additionally in our subsidiaries, for the purpose of acquisition of entities, operations and expansions. Refer to Annexure 1 to the Board’s report for the statement pursuant to Section 129(3) of the Companies Act, 2013, for the summary of the financial performance of our subsidiaries. The audited financial"
+        },
+        "E2": {
+          "id": "infosys-ar-25.pdf:p265:c1",
+          "source": "infosys-ar-25.pdf",
+          "page": 265,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2024-25 293 Independent Auditor’s Report To The Members of Infosys Limited Report on the Audit of the Consolidated Financial Statements Opinion We have audited the accompanying consolidated financial statements of INFOSYS LIMITED (the “Company”) and its subsidiaries (the Company and its subsidiaries together referred to as the “Group”) which comprise the Consolidated Balance Sheet as at March 31, 2025, and the Consolidated Statement of Profit and"
+        },
+        "E3": {
+          "id": "infosys-ar-25.pdf:p30:c1",
+          "source": "infosys-ar-25.pdf",
+          "page": 30,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2024-25 58 Dear Members, The Board of Directors hereby submits the report of the business and operations of your Company (“the Company” or “Infosys”), along with the audited financial statements, for the financial year ended March 31, 2025. The consolidated performance of the Company and its subsidiaries has been referred to wherever required. 1. Results of our operations and state of affairs (in ` crore, except"
+        },
+        "E4": {
+          "id": "infosys-ar-25.pdf:p30:c2",
+          "source": "infosys-ar-25.pdf",
+          "page": 30,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "our operations and state of affairs (in ` crore, except per equity share data) Particulars Standalone Consolidated For the year ended March 31, YoY growth (%) For the year ended March 31, YoY growth (%)2025 2024 2025 2024 Revenue from operations 1,36,592 1,28,933 5.9 1,62,990 1,53,670 6.1 Other income, net* 4,782 7, 417 (35.5) 3,600 4,711 (23.6) Total income 1,41,374 1,36,350 3.7 1,66,590 1,58,381 5.2 Expenses Cost of sales 9"
+        },
+        "E5": {
+          "id": "infosys-ar-25.pdf:p36:c8",
+          "source": "infosys-ar-25.pdf",
+          "page": 36,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "In accordance with Section 129(3) of the Act, we have prepared the Consolidated financial statements of the Company, which form part of this Integrated Annual Report. Further, a statement containing the salient features of the financial statements of our subsidiaries in the prescribed format AOC-1 is appended as Annexure 1 to the Board’s report. The statement also provides details of the performance and financial position of each of the subsidiaries,"
+        },
+        "E6": {
+          "id": "infosys-ar-25.pdf:p185:c4",
+          "source": "infosys-ar-25.pdf",
+          "page": 185,
+          "statement_scope": "standalone",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "report in this regard. Responsibilities of Management and Board of Directors for the Standalone Financial Statements The Company’s Board of Directors is responsible for the matters stated in section 134(5) of the Act with respect to the preparation of these Standalone Financial Statements that give a true and fair view of the financial position, financial performance, including other comprehensive income, changes in equity and cash flows of the Company in"
+        },
+        "E7": {
+          "id": "infosys-ar-25.pdf:p72:c4",
+          "source": "infosys-ar-25.pdf",
+          "page": 72,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "of the financial performance of our subsidiaries. The audited financial statements and related information of subsidiaries will be available on our website, at www.infosys.com. We invest in the startup ecosystem to gain access to innovations that, when combined with our services and solutions, can benefit our clients. These investments are typically minority equity positions in startup companies and / or venture capital funds. Our investments comprise liquid mutual funds units,"
+        },
+        "E8": {
+          "id": "infosys-ar-25.pdf:p72:c2",
+          "source": "infosys-ar-25.pdf",
+          "page": 72,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Holding GmbH amounted to ₹2,593 crore. On a consolidated basis, the carrying value of intangible assets as on March 31, 2025 is ₹2,766 crore, whereas on March 31, 2024, it was ₹1,397 crore. During the year ended March 31, 2025, gross intangibles amounting to ₹1,940 crore comprising mainly of customer-related intangibles were added on account of acquisitions. Refer to Note 2.4.2 of the Consolidated financial statements for further details. 5."
+        },
+        "E9": {
+          "id": "infosys-ar-25.pdf:p265:c2",
+          "source": "infosys-ar-25.pdf",
+          "page": 265,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "March 31, 2025, and the Consolidated Statement of Profit and Loss (including Other Comprehensive Income), the Consolidated Statement of Changes in Equity and the Consolidated Statement of Cash Flows for the year ended on that date, and notes to the financial statements, including a summary of material accounting policies and other explanatory information (hereinafter referred to as the “Consolidated Financial Statements”). In our opinion and to the best of our"
+        },
+        "E10": {
+          "id": "infosys-ar-25.pdf:p30:c3",
+          "source": "infosys-ar-25.pdf",
+          "page": 30,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "1,36,350 3.7 1,66,590 1,58,381 5.2 Expenses Cost of sales 9 4,111 89,032 5.7 1,13,347 1, 07, 413 5.5 Selling and marketing expenses 6,282 5,668 10.8 7, 58 8 6,973 8.8 General and administration expenses 5,319 5,420 (1.9) 7, 631 7, 537 1.2 Total expenses 1,05,712 1,00,120 5.6 1,28,566 1,21,923 5.4 Profit / loss before finance cost and tax expenses 35,662 36,230 (1.6) 38,024 36,458 4.3 Finance cost 221 277 (20.2)"
+        }
+      },
+      "model_claims": {
+        "claims": [
+          {
+            "text": "FY2025 revenue from operations for the standalone company was 1,36,592 crore.",
+            "evidence_ids": [
+              "E4"
+            ]
+          },
+          {
+            "text": "FY2025 revenue from operations for the consolidated group was 1,62,990 crore.",
+            "evidence_ids": [
+              "E4"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "consolidated-nonmonetary-translation",
+      "http_status": 200,
+      "elapsed_ms": 48756,
+      "labeled_evidence": [
+        {
+          "source": "infosys-ar-25.pdf",
+          "pdf_page": 323,
+          "missing_anchors": []
+        }
+      ],
+      "response": {
+        "claims": [
+          {
+            "text": "Non‑monetary items measured at fair value are translated at the exchange rate prevailing on the date when the fair value was determined.",
+            "citations": [
+              {
+                "source": "infosys-ar-25.pdf",
+                "page": 323,
+                "scope": "consolidated",
+                "url": "/sources/infosys-ar-25.pdf#page=323"
+              }
+            ]
+          },
+          {
+            "text": "Non‑monetary items measured at historical cost are translated at the exchange rate prevailing on the date of the transaction.",
+            "citations": [
+              {
+                "source": "infosys-ar-25.pdf",
+                "page": 323,
+                "scope": "consolidated",
+                "url": "/sources/infosys-ar-25.pdf#page=323"
+              }
+            ]
+          }
+        ]
+      },
+      "retrieval_ms": 163.3,
+      "evidence": {
+        "E1": {
+          "id": "infosys-ar-25.pdf:p323:c2",
+          "source": "infosys-ar-25.pdf",
+          "page": 323,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "and liabilities, net, except when deferred in Other Comprehensive Income as qualifying cash flow hedges. Non-monetary assets and non-monetary liabilities denominated in a foreign currency and measured at fair value are translated at the exchange rate prevalent at the date when the fair value was determined. Non- monetary assets and non-monetary liabilities denominated in a foreign currency and measured at historical cost are translated at the exchange rate prevalent at"
+        },
+        "E2": {
+          "id": "infosys-ar-25.pdf:p323:c3",
+          "source": "infosys-ar-25.pdf",
+          "page": 323,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "historical cost are translated at the exchange rate prevalent at the date of transaction. The related revenue and expense are recognized using the same exchange rate. Transaction gains or losses realized upon settlement of foreign currency transactions are included in determining net profit for the period in which the transaction is settled. Revenue, expense and cash-flow items denominated in foreign currencies are translated into the relevant functional currencies using the"
+        },
+        "E3": {
+          "id": "infosys-ar-25.pdf:p323:c1",
+          "source": "infosys-ar-25.pdf",
+          "page": 323,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2024-25 351 Transactions and translations Foreign-currency denominated monetary assets and liabilities are translated into the relevant functional currency at exchange rates in effect at the Balance Sheet date. The gains or losses resulting from such translations are recognized in the Consolidated Statement of Profit and Loss and reported within exchange gains/ (losses) on translation of assets and liabilities, net, except when deferred in Other Comprehensive Income"
+        },
+        "E4": {
+          "id": "infosys-ar-25.pdf:p323:c4",
+          "source": "infosys-ar-25.pdf",
+          "page": 323,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "currencies are translated into the relevant functional currencies using the exchange rate in effect on the date of the transaction. The translation of financial statements of the foreign subsidiaries to the presentation currency is performed for assets and liabilities using the exchange rate in effect at the Balance Sheet date and for revenue, expense and cash-flow items using the average exchange rate for the respective periods. The gains or losses"
+        },
+        "E5": {
+          "id": "infosys-ar-25.pdf:p287:c4",
+          "source": "infosys-ar-25.pdf",
+          "page": 287,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "the estimated present value of gross obligations. Such options are subsequently measured at fair value in order to reflect the amount payable under the option at the date at which it becomes exercisable. In the event that the option expires unexercised, the liability is derecognized. Acquisition InSemi On May 10, 2024, Infosys Limited acquired 100% voting interests in InSemi Technology Services Private Limited, a semiconductor design services company headquartered in"
+        },
+        "E6": {
+          "id": "infosys-ar-25.pdf:p304:c2",
+          "source": "infosys-ar-25.pdf",
+          "page": 304,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "such as foreign exchange forward and option contracts to mitigate the risk of changes in exchange rates on foreign currency exposures. The Group is also exposed to foreign exchange risk arising on intercompany transaction in foreign currencies. The exchange rate between the Indian rupee and foreign currencies has changed substantially in recent years and may fluctuate substantially in the future. Consequently, the results of the Group’s operations are adversely affected"
+        },
+        "E7": {
+          "id": "infosys-ar-25.pdf:p323:c5",
+          "source": "infosys-ar-25.pdf",
+          "page": 323,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "exchange rate for the respective periods. The gains or losses resulting from such translation are included in currency translation reserves under other components of equity. When a subsidiary is disposed off, in full, the relevant amount is transferred to net profit in the Consolidated Statement of Profit and Loss. However when a change in the parent's ownership does not result in loss of control of a subsidiary, such changes are"
+        },
+        "E8": {
+          "id": "infosys-ar-25.pdf:p287:c5",
+          "source": "infosys-ar-25.pdf",
+          "page": 287,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Services Private Limited, a semiconductor design services company headquartered in India. This acquisition is expected to strengthen our expertise in semiconductor ecosystem and Engineering R&D services. The purchase price is allocated to assets acquired and liabilities assumed based upon determination of fair values at the date of acquisition as follows: (In ₹ crore) Component Acquiree's carrying amount Fair value adjustments Purchase price allocated Net assets(1) 40 – 40 Intangible assets:"
+        },
+        "E9": {
+          "id": "infosys-ar-25.pdf:p287:c3",
+          "source": "infosys-ar-25.pdf",
+          "page": 287,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "interests’ share of subsequent changes in equity of subsidiaries. Business combinations between entities under common control is accounted for at carrying value of the assets acquired and liabilities assumed in the Group's consolidated financial statements. The payments related to options issued by the Group over the non-controlling interests in its subsidiaries are accounted as financial liabilities and initially recognized at the estimated present value of gross obligations. Such options are"
+        },
+        "E10": {
+          "id": "infosys-ar-25.pdf:p304:c3",
+          "source": "infosys-ar-25.pdf",
+          "page": 304,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Consequently, the results of the Group’s operations are adversely affected as the rupee appreciates/ depreciates against these currencies. The analysis of foreign currency risk from financial assets and liabilities as at March 31, 2025 is as follows: (In ₹ crore) Particulars US Dollar Euro United Kingdom Pound Sterling Australian Dollar Other currencies Total Net financial assets 26,821 11,791 2,228 1,356 3,090 45,286 Net financial liabilities (13,154) (3,766) (1,026) (706) (2,161)"
+        }
+      },
+      "model_claims": {
+        "claims": [
+          {
+            "text": "Non‑monetary items measured at fair value are translated at the exchange rate prevailing on the date when the fair value was determined.",
+            "evidence_ids": [
+              "E1"
+            ]
+          },
+          {
+            "text": "Non‑monetary items measured at historical cost are translated at the exchange rate prevailing on the date of the transaction.",
+            "evidence_ids": [
+              "E2"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "operating-margin-by-report",
+      "http_status": 200,
+      "elapsed_ms": 2262,
+      "labeled_evidence": [
+        {
+          "source": "infosys-ar-24.pdf",
+          "pdf_page": 15,
+          "missing_anchors": []
+        },
+        {
+          "source": "infosys-ar-25.pdf",
+          "pdf_page": 15,
+          "missing_anchors": []
+        }
+      ],
+      "response": {
+        "claims": [
+          {
+            "text": "Infosys reported an operating margin of 20.7% for FY2023-24.",
+            "citations": [
+              {
+                "source": "infosys-ar-24.pdf",
+                "page": 15,
+                "scope": null,
+                "url": "/sources/infosys-ar-24.pdf#page=15"
+              }
+            ]
+          },
+          {
+            "text": "Infosys reported an operating margin of 21.1% for FY2024-25.",
+            "citations": [
+              {
+                "source": "infosys-ar-25.pdf",
+                "page": 15,
+                "scope": null,
+                "url": "/sources/infosys-ar-25.pdf#page=15"
+              }
+            ]
+          },
+          {
+            "text": "The operating margin increased by 0.4 percentage points from FY2023-24 to FY2024-25.",
+            "citations": [
+              {
+                "source": "infosys-ar-24.pdf",
+                "page": 15,
+                "scope": null,
+                "url": "/sources/infosys-ar-24.pdf#page=15"
+              },
+              {
+                "source": "infosys-ar-25.pdf",
+                "page": 15,
+                "scope": null,
+                "url": "/sources/infosys-ar-25.pdf#page=15"
+              }
+            ]
+          }
+        ]
+      },
+      "retrieval_ms": 119.06,
+      "evidence": {
+        "E1": {
+          "id": "infosys-ar-24.pdf:p15:c7",
+          "source": "infosys-ar-24.pdf",
+          "page": 15,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": "business highlights",
+          "text": "for Good solutions in e-governance, education and healthcare Carbon neutrality Carbon neutral for 5 years in a row Scope 1, 2 and 3 emissions 2,50,000+ AI Aware employees Infosys Integrated Annual Report 2023-24 29Infosys Integrated Annual Report 2023-2428"
+        },
+        "E2": {
+          "id": "infosys-ar-25.pdf:p15:c1",
+          "source": "infosys-ar-25.pdf",
+          "page": 15,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": "business highlights",
+          "text": "Infosys Integrated Annual Report 2024-25 Infosys Integrated Annual Report 2024-25 28 29 Business highlights Performance overview Dividend per share (in ₹) 43.0 13.2% growth Y-o-Y (2) Revenues ₹ 1,62,990 cr 6.1% growth Y-o-Y 4.2% CC growth Y-o-Y Operating margin 21.1% Robust operating margin Highest ever free cash flow of `34,549 cr for fiscal 2025 Free cash flow growth(3) 44.8% Y-o-Y FCF conversion at 129.2% of net profit Consolidated cash and"
+        },
+        "E3": {
+          "id": "infosys-ar-24.pdf:p15:c1",
+          "source": "infosys-ar-24.pdf",
+          "page": 15,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": "business highlights",
+          "text": "Business highlights Performance overview Dividend per share(2) (in ₹) 46.0 35.3% growth Y-o-Y Revenues ₹ 1,53,670 cr 4.7% growth Y-o-Y 1.4% CC growth Y-o-Y Operating margin 20.7% Robust operating margin 85% of free cash flow for fiscal 2020 to fiscal 2024 returned to shareholders in line with the Capital Allocation Policy. Free cash(4) ₹ 23,865 cr FCF conversion at 90.9% of net profit Consolidated cash and investments(1) ₹ 39,005 cr"
+        },
+        "E4": {
+          "id": "infosys-ar-25.pdf:p15:c2",
+          "source": "infosys-ar-25.pdf",
+          "page": 15,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": "business highlights",
+          "text": "FCF conversion at 129.2% of net profit Consolidated cash and investments(1) ₹ 47, 5 4 9 cr Continue to main strong liquidity position Basic earnings per share (par value of ₹ 5 each) 64.50 8.3% growth Y-o-Y(4) Number of US$50 million + clients 85 Strong client metrics with increase of 2 clients Y-o-Y Large deal TCV (Total contract value in US$ billion) 11. 6 Sustained momentum in large deal wins"
+        },
+        "E5": {
+          "id": "infosys-ar-24.pdf:p15:c2",
+          "source": "infosys-ar-24.pdf",
+          "page": 15,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": "business highlights",
+          "text": "of net profit Consolidated cash and investments(1) ₹ 39,005 cr Continue to main strong liquidity position Return on equity(3) 32.1% Improved by 0.9% over the last fiscal Basic earnings per share (par value of ₹ 5 each) 63.39 10.0% growth Y-o-Y Number of US$ 50 million + clients 83 Strong client metrics with increase of 8 clients Y-o-Y Large deal TCV (Total contract value in US$ billion) 17.7 Sustained momentum"
+        },
+        "E6": {
+          "id": "infosys-ar-25.pdf:p15:c6",
+          "source": "infosys-ar-25.pdf",
+          "page": 15,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": "business highlights",
+          "text": "and preference shares, and others. (2) Dividend excludes special dividend of `8.00 per share declared in line with the Capital Allocation Policy for financial year 2024. (3) Free cash flow is defined as net cash provided by operating activities less capital expenditure as per the Consolidated Statement of Cash Flows prepared under IFRS. (4) EPS increase post normalization of income tax refunds Digital skilling 13.3 mn People are a part"
+        },
+        "E7": {
+          "id": "infosys-ar-24.pdf:p15:c6",
+          "source": "infosys-ar-24.pdf",
+          "page": 15,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": "business highlights",
+          "text": "IFRS (4) Free cash flow is defined as net cash provided by operating activities less capital expenditure as per the Consolidated Statement of Cash Flows prepared under IFRS. Women employees 39.3% Steady progress towards gender diversity goals Digital skilling 11.75mn People are a part of our digital skilling initiatives Tech for Good 119 mn + Lives empowered via our Tech for Good solutions in e-governance, education and healthcare Carbon neutrality"
+        },
+        "E8": {
+          "id": "infosys-ar-25.pdf:p15:c4",
+          "source": "infosys-ar-25.pdf",
+          "page": 15,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": "business highlights",
+          "text": "2023 FY 2022 FY 2021 Revenues* 1,62,990 1,53,670 1,46,767 1,21,641 1,00,472 Net profit*# 26,713 26,233 24,095 22,110 19,351 Basic earnings per share (in ₹)* 64.50 63.39 57. 63 52.52 45.61 Market capitalization 6,52,332 6,21,821 5,92,394 8,02,162 5,82,880 In US$ million, except per equity share data FY 2025 FY 2024 FY 2023 FY 2022 FY 2021 Revenues* 19,277 18,562 18,212 16 , 311 13,561 Net profit*# 3,158 3,167 2,981 2,963 2,613"
+        },
+        "E9": {
+          "id": "infosys-ar-24.pdf:p15:c3",
+          "source": "infosys-ar-24.pdf",
+          "page": 15,
+          "statement_scope": null,
+          "fiscal_year": 2024,
+          "report_section": "business highlights",
+          "text": "TCV (Total contract value in US$ billion) 17.7 Sustained momentum in large deal wins continues Carbon offset programs 2,64,000+ Rural families continue to benefit In ₹ crore, except per equity share data FY 2024 FY 2023 FY 2022 FY 2021 FY 2020 Revenues* 1,53,670 1,46,767 1,21,641 1,00,472 90,791 Net profit*# 26,233 24,095 22,110 19,351 16,594 Basic earnings per share (in ₹)* 63.39 57. 63 52.52 45.61 38.97 Market capitalization 6,21,821"
+        },
+        "E10": {
+          "id": "infosys-ar-25.pdf:p15:c5",
+          "source": "infosys-ar-25.pdf",
+          "page": 15,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": "business highlights",
+          "text": ", 311 13,561 Net profit*# 3,158 3,167 2,981 2,963 2,613 Basic earnings per share (in ₹)* 0.76 0.77 0.71 0.70 0.62 Market capitalization 75,797 74,425 72,351 104,706 79,760 Notes: * Based on IFRS consolidated financial statements # Attributable to owners of the Company Key trends Note: (1) Comprise cash and cash equivalents, current and non-current investments excluding investments in equity and preference shares, and others. (2) Dividend excludes special dividend"
+        }
+      },
+      "model_claims": {
+        "claims": [
+          {
+            "text": "Infosys reported an operating margin of 20.7% for FY2023-24.",
+            "evidence_ids": [
+              "E3"
+            ]
+          },
+          {
+            "text": "Infosys reported an operating margin of 21.1% for FY2024-25.",
+            "evidence_ids": [
+              "E2"
+            ]
+          },
+          {
+            "text": "The operating margin increased by 0.4 percentage points from FY2023-24 to FY2024-25.",
+            "evidence_ids": [
+              "E3",
+              "E2"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "sunrise-posti-outcomes",
+      "http_status": 200,
+      "elapsed_ms": 4587,
+      "labeled_evidence": [
+        {
+          "source": "infosys-ar-25.pdf",
+          "pdf_page": 4,
+          "missing_anchors": []
+        },
+        {
+          "source": "infosys-ar-25.pdf",
+          "pdf_page": 5,
+          "missing_anchors": []
+        }
+      ],
+      "response": {
+        "claims": [
+          {
+            "text": "The FY2024-25 client case study that describes plans to automate incident detection with Infosys AIOps is the Sunrise case study.",
+            "citations": [
+              {
+                "source": "infosys-ar-25.pdf",
+                "page": 4,
+                "scope": null,
+                "url": "/sources/infosys-ar-25.pdf#page=4"
+              }
+            ]
+          },
+          {
+            "text": "The FY2024-25 client case study that states critical-process downtime dropped by more than 90% is the Posti case study.",
+            "citations": [
+              {
+                "source": "infosys-ar-25.pdf",
+                "page": 5,
+                "scope": null,
+                "url": "/sources/infosys-ar-25.pdf#page=5"
+              }
+            ]
+          }
+        ]
+      },
+      "retrieval_ms": 455.62,
+      "evidence": {
+        "E1": {
+          "id": "infosys-ar-25.pdf:p4:c4",
+          "source": "infosys-ar-25.pdf",
+          "page": 4,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "process automation for back-office operations and plans to implement the Infosys AIOps platforms to automate incident detection, root cause analysis, and resolution, thereby enhancing operational efficiency and service reliability. By adopting the full Microsoft M365 suite, Sunrise is nurturing a fully modern, AI-driven, cloud-based collaborative workplace, in collaboration with Infosys. To share experiences and accelerate responsible AI innovation at scale, Sunrise has created an AI Community of Practice across the"
+        },
+        "E2": {
+          "id": "infosys-ar-25.pdf:p5:c3",
+          "source": "infosys-ar-25.pdf",
+          "page": 5,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "transformed its business process monitoring. The Platform addresses visibility gaps, enabling automated monitoring and AI-based incident triaging. By correlating insights from the Infosys platform with its other platforms, Posti has a comprehensive and unified view of its entire IT landscape. This has dramatically reduced critical process downtime for the company by over 90%, and helped it shift from reactive to predictive incident management. • Proactive IT operations management: Posti leverages"
+        },
+        "E3": {
+          "id": "infosys-ar-25.pdf:p18:c13",
+          "source": "infosys-ar-25.pdf",
+          "page": 18,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Applications - AI Services: Global • Recognized as a leader by Avasant in – - Applied AI Services 2024 RadarviewTM • Recognized as a leader by ISG Provider LensTM study in – - Intelligent Automation Services 2024 in US and Europe - Advanced Analytics and AI Services 2024 in US and Europe • Infosys BPM won an award at NIQR Lean Six Sigma Case Study Contest 2024 • Infosys BPM"
+        },
+        "E4": {
+          "id": "infosys-ar-25.pdf:p20:c12",
+          "source": "infosys-ar-25.pdf",
+          "page": 20,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Banking Platforms 2024 Vendor Assessment • Infosys BPM recognized as a leader in the IDC MarketScape: Worldwide Enterprise Analytics and AI Business Process Services for Finance and Accounting 2024 Vendor Assessment • Infosys McCamish ranked as a leader in ISG Provider LensTM Insurance Platform Solutions study in North America • Infosys BPM recognized as a leader in the Finance & Accounting Outsourcing (FAO) PEAK Matrix® Assessment 2024 by Everest Group"
+        },
+        "E5": {
+          "id": "infosys-ar-25.pdf:p80:c14",
+          "source": "infosys-ar-25.pdf",
+          "page": 80,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "With more than 97% leaders completing a significant development intervention, Infosys leaders invested 10,500+ leadership learning days equivalent on their development. Leadership diversity continues to be important for Infosys and the acclaimed ILI IamtheFuture program saw more than 200 women leaders completing a development program addressing critical and differentiating competencies needed for success and growth. About 100 women leaders completed a program with Stanford on Executive Communication, along with 1x1"
+        },
+        "E6": {
+          "id": "infosys-ar-25.pdf:p79:c1",
+          "source": "infosys-ar-25.pdf",
+          "page": 79,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2024-25 107 has resulted in large optimization in projects. It deployed robust frameworks, tools and platforms across service lines in a collaborative manner to drive hyper-productivity and engineering excellence. Our holistic automation maturity model is actively used to help projects increasing automation levels, from point tools towards cognitive and autonomous operations, leveraging AI and Gen AI. Quality continues to drive best practices and sustenance through structured"
+        },
+        "E7": {
+          "id": "infosys-ar-25.pdf:p4:c5",
+          "source": "infosys-ar-25.pdf",
+          "page": 4,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Sunrise has created an AI Community of Practice across the enterprise, governed by the CIO unit together with the contribution of all business units and enablement functions. This helps the entire organization remain aligned on new uses cases, on the learnings, and the underlying technologies, security and ethical guidelines while also working effectively. Sunrise CIO department partnered with Infosys, building on this foundation to further drive AI initiatives. “Sunrise is"
+        },
+        "E8": {
+          "id": "infosys-ar-25.pdf:p4:c3",
+          "source": "infosys-ar-25.pdf",
+          "page": 4,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "building blocks that are being worked on are AI/ML models to generate actionable insights for personalized customer experiences, predictive maintenance, and fraud detection as well as comprehensive self-service options tailored to digitally savvy customers. The goal is to drive customer retention and loyalty in addition to enabling targeted marketing and improving customer support efficiency. Sunrise is also investing in robotic process automation for back-office operations and plans to implement the"
+        },
+        "E9": {
+          "id": "infosys-ar-25.pdf:p5:c4",
+          "source": "infosys-ar-25.pdf",
+          "page": 5,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "predictive incident management. • Proactive IT operations management: Posti leverages GitHub Copilot to accelerate legacy code comprehension and improve its application lifecycle management. Furthermore, the deployment of Nanoheal, a self-help/self-heal tool, along with a generative AI-powered chatbot, drives proactive resolution of IT incidents across the company. These innovations have also resulted in reduced support call volumes for the organization along with dips of almost 40% in Mean Time to Resolution."
+        },
+        "E10": {
+          "id": "infosys-ar-25.pdf:p5:c2",
+          "source": "infosys-ar-25.pdf",
+          "page": 5,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "and amplify its ability to deliver exceptional services, optimize operations, and strengthen its position as a leading delivery and logistics provider. In partnership with Infosys, Posti was quick to create an AI-powered efficient and customer centric organization with: • Enhanced operational efficiency and observability: By implementing Infosys’ Live Enterprise Application Management Platform with embedded generative AI capabilities, Posti has fully transformed its business process monitoring. The Platform addresses visibility gaps,"
+        }
+      },
+      "model_claims": {
+        "claims": [
+          {
+            "text": "The FY2024-25 client case study that describes plans to automate incident detection with Infosys AIOps is the Sunrise case study.",
+            "evidence_ids": [
+              "E1",
+              "E8"
+            ]
+          },
+          {
+            "text": "The FY2024-25 client case study that states critical-process downtime dropped by more than 90% is the Posti case study.",
+            "evidence_ids": [
+              "E2",
+              "E10"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "future-audited-revenue",
+      "http_status": 200,
+      "elapsed_ms": 2601,
+      "labeled_evidence": [],
+      "response": {
+        "claims": []
+      },
+      "retrieval_ms": 945.46,
+      "evidence": {
+        "E1": {
+          "id": "infosys-ar-24.pdf:p272:c1",
+          "source": "infosys-ar-24.pdf",
+          "page": 272,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2023-24 299 Consolidated Statement of Profit and Loss (In ₹ crore, except equity share and per equity share data) Particulars Note Year ended March 31, 2024 2023 Revenue from operations 2.18 153,670 146,767 Other income, net 2.19 4,711 2,701 Total income 1,58,381 1,49,468 Expenses Employee benefit expenses 2.22 82,620 78,359 Cost of technical sub-contractors 12,232 14,062 Travel expenses 1,759 1,525 Cost of software packages and others"
+        },
+        "E2": {
+          "id": "infosys-ar-25.pdf:p276:c1",
+          "source": "infosys-ar-25.pdf",
+          "page": 276,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2024-25 304 Consolidated Statement of Profit and Loss (In ₹ crore, except equity share and per equity share data) Particulars Note Year ended March 31, 2025 2024 Revenue from operations 2.18 162,990 153,670 Other income, net 2.19 3,600 4,711 Total income 166,590 158,381 Expenses Employee benefit expenses 2.22 85,950 82,620 Cost of technical sub-contractors 12,937 12,232 Travel expenses 1,894 1,759 Cost of software packages and others"
+        },
+        "E3": {
+          "id": "infosys-ar-24.pdf:p338:c1",
+          "source": "infosys-ar-24.pdf",
+          "page": 338,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2023-24 365 2.27 Function-wise classification of Consolidated Statement of Profit and Loss (In ₹ crore) Particulars Note Year ended March 31, 2024 2023 Revenue from operations 2.18 153,670 146,767 Cost of sales 107, 413 102,353 Gross profit 46,257 44,414 Operating expenses Selling and marketing expenses 6,973 6,249 General and administration expenses 7, 537 7, 26 0 Total operating expenses 14,510 13,509 Operating profit 31,747 30,905 Other"
+        },
+        "E4": {
+          "id": "infosys-ar-25.pdf:p346:c1",
+          "source": "infosys-ar-25.pdf",
+          "page": 346,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2024-25 374 2.27 Function-wise classification of Consolidated Statement of Profit and Loss (In ₹ crore) Particulars Note Year ended March 31, 2025 2024 Revenue from operations 2.18 1,62,990 1,53,670 Cost of sales 1,13,347 1, 07, 413 Gross profit 49,643 46,257 Operating expenses Selling and marketing expenses 7, 58 8 6,973 General and administration expenses 7, 631 7, 537 Total operating expenses 15,219 14,510 Operating profit 34,424"
+        },
+        "E5": {
+          "id": "infosys-ar-24.pdf:p192:c1",
+          "source": "infosys-ar-24.pdf",
+          "page": 192,
+          "statement_scope": "standalone",
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2023-24 219 Statement of Profit and Loss (In ₹ crore, except equity share and per equity share data) Particulars Note Year ended March 31, 2024 2023 Revenue from operations 2.18 1,28,933 1,24,014 Other income, net 2.19 7, 417 3,859 Total income 1,36,350 1, 27, 873 Expenses Employee benefit expenses 2.20 65,139 62,764 Cost of technical sub-contractors 18,638 19,096 Travel expenses 1,372 1,227 Cost of software packages"
+        },
+        "E6": {
+          "id": "infosys-ar-25.pdf:p196:c1",
+          "source": "infosys-ar-25.pdf",
+          "page": 196,
+          "statement_scope": "standalone",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2024-25 224 Statement of Profit and Loss (In ₹ crore, except equity share and per equity share data) Particulars Note Year ended March 31, 2025 2024 Revenue from operations 2.18 1,36,592 1,28,933 Other income, net 2.19 4,782 7, 417 Total income 1,41,374 1,36,350 Expenses Employee benefit expenses 2.20 67, 4 6 6 65,139 Cost of technical sub-contractors 19,353 18,638 Travel expenses 1,467 1,372 Cost of software"
+        },
+        "E7": {
+          "id": "infosys-ar-24.pdf:p272:c2",
+          "source": "infosys-ar-24.pdf",
+          "page": 272,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "Travel expenses 1,759 1,525 Cost of software packages and others 2.20 13,515 10,902 Communication expenses 677 713 Consultancy and professional charges 1,726 1,684 Depreciation and amortization expenses 2.2, 2.4.2 and 2.21 4,678 4,225 Finance cost 470 284 Other expenses 2.20 4,716 4,392 Total expenses 1,22,393 1,16,146 Profit before tax 35,988 33,322 Tax expense: Current tax 2.17 8,390 9,287 Deferred tax 2.17 1,350 (73) Profit for the year 26,248 24,108 Other"
+        },
+        "E8": {
+          "id": "infosys-ar-25.pdf:p276:c2",
+          "source": "infosys-ar-25.pdf",
+          "page": 276,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Travel expenses 1,894 1,759 Cost of software packages and others 2.20 15,911 13,515 Communication expenses 620 677 Consultancy and professional charges 1,655 1,726 Depreciation and amortization expenses 2.2, 2.4.2 and 2.21 4,812 4,678 Finance cost 416 470 Other expenses 2.20 4,787 4,716 Total expenses 128,982 122,393 Profit before tax 37,608 35,988 Tax expense: Current tax 2.17 12,130 8,390 Deferred tax 2.17 (1,272) 1,350 Profit for the year 26,750 26,248 Other"
+        },
+        "E9": {
+          "id": "infosys-ar-24.pdf:p338:c2",
+          "source": "infosys-ar-24.pdf",
+          "page": 338,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2024,
+          "report_section": null,
+          "text": "Total operating expenses 14,510 13,509 Operating profit 31,747 30,905 Other income, net 2.19 4,711 2,701 Finance cost 470 284 Profit before tax 35,988 33,322 Tax expense: Current tax 2.17 8,390 9,287 Deferred tax 2.17 1,350 (73) Profit for the year 26,248 24,108 Other comprehensive income Items that will not be reclassified subsequently to profit or loss Remeasurement of the net defined benefit liability/asset, net 2.22 120 8 Equity instruments through"
+        },
+        "E10": {
+          "id": "infosys-ar-25.pdf:p346:c2",
+          "source": "infosys-ar-25.pdf",
+          "page": 346,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "7, 537 Total operating expenses 15,219 14,510 Operating profit 34,424 31,747 Other income, net 2.19 3,600 4,711 Finance cost 416 470 Profit before tax 37,608 35,988 Tax expense: Current tax 2.17 12,130 8,390 Deferred tax 2.17 (1,272) 1,350 Profit for the period 26,750 26,248 Other comprehensive income Items that will not be reclassified subsequently to profit or loss Remeasurement of the net defined benefit liability / asset, net 2.22 (92)"
+        }
+      },
+      "model_claims": {
+        "claims": []
+      }
+    },
+    {
+      "id": "posti-contract-fee",
+      "http_status": 200,
+      "elapsed_ms": 2279,
+      "labeled_evidence": [],
+      "response": {
+        "claims": []
+      },
+      "retrieval_ms": 426.37,
+      "evidence": {
+        "E1": {
+          "id": "infosys-ar-25.pdf:p360:c6",
+          "source": "infosys-ar-25.pdf",
+          "page": 360,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "– – 20 0.01 20 0.01 10 0.01 – – 10 0.01 iii) Sale of services 50 0.03 – – 105 0.06 1,300 0.80 10 0.01 – – 100 0.06 iv) Sale of shared services 15 0.01 – – 100 0.06 600 0.37 10 0.01 – – 10 0.01 v) Parental guarantee (including guarantee fee)(3) – – – – – – – – – – 120 0.07 – –"
+        },
+        "E2": {
+          "id": "infosys-ar-25.pdf:p237:c5",
+          "source": "infosys-ar-25.pdf",
+          "page": 237,
+          "statement_scope": "standalone",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "costs to complete the contract. The provision is measured at the present value of the lower of the expected cost of terminating the contract and the expected net cost of continuing with the contract. Before a provision is established, the Company recognizes any impairment loss on the assets associated with that contract. Provision for post-sales client support and other provisions (In ₹ crore) Particulars As at March 31, 2025 2024"
+        },
+        "E3": {
+          "id": "infosys-ar-25.pdf:p316:c5",
+          "source": "infosys-ar-25.pdf",
+          "page": 316,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "estimated efforts or costs to complete the contract. The provision is measured at the present value of the lower of the expected cost of terminating the contract and the expected net cost of continuing with the contract. Before a provision is established the Group recognizes any impairment loss on the assets associated with that contract. Provision for post-sales client support and other provisions (In ₹ crore) Particulars Year ended March"
+        },
+        "E4": {
+          "id": "infosys-ar-25.pdf:p143:c1",
+          "source": "infosys-ar-25.pdf",
+          "page": 143,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2024-25 171 Settlement 1 Securities and Exchange Board of India 0.25 crore In respect of Settlement Application filed by Salil Parekh, CEO & MD of the Company, SEBI has passed a Settlement order dated June 26, 2024 . The details of the order are disclosed at https://www.bseindia.com/xml- data/corpfiling/AttachHis/65ed7595-2c31-4c35-af19-2e82294486cc.pdf No Compounding fee – – – – 3. Of the instances disclosed in Question 2 above, details of"
+        },
+        "E5": {
+          "id": "infosys-ar-25.pdf:p305:c1",
+          "source": "infosys-ar-25.pdf",
+          "page": 305,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "Infosys Integrated Annual Report 2024-25 333 Particulars As at March 31, 2025 As at March 31, 2024 In million In ₹ crore In million In ₹ crore In Euro 341 3,140 236 2,121 In Australian Dollars 93 500 106 573 In United Kingdom Pound Sterling 17 188 35 368 Other derivatives Forward contracts In US Dollars 1,284 10,976 1,423 11, 8 6 6 In Euro 698 6,432 574 5,163 In"
+        },
+        "E6": {
+          "id": "infosys-ar-25.pdf:p227:c5",
+          "source": "infosys-ar-25.pdf",
+          "page": 227,
+          "statement_scope": "standalone",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "the hedging instrument and hedged item based on the currency, amount and timing of its forecasted cash flows. Hedge effectiveness is determined at the inception of the hedge relationship, and through periodic prospective effectiveness assessments to ensure that an economic relationship exists between the hedged item and hedging instrument, including whether the hedging instrument is expected to offset changes in cash flows of hedged items. If the hedge ratio for"
+        },
+        "E7": {
+          "id": "infosys-ar-25.pdf:p360:c5",
+          "source": "infosys-ar-25.pdf",
+          "page": 360,
+          "statement_scope": null,
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "by the value of the proposed transaction(2) in ` crore % in ` crore % in ` crore % in ` crore % in ` crore % in ` crore % in ` crore % i) Purchase of services 25 0.02 10 0.01 30 0.02 50 0.03 50 0.03 – – 10 0.01 ii) Purchase of shared services 15 0.01 – – 20 0.01 20 0.01 10 0.01 – –"
+        },
+        "E8": {
+          "id": "infosys-ar-25.pdf:p237:c6",
+          "source": "infosys-ar-25.pdf",
+          "page": 237,
+          "statement_scope": "standalone",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "(In ₹ crore) Particulars As at March 31, 2025 2024 Current Others Post-sales client support and other provisions 993 1,464 Total provisions 993 1,464 The movement in the provision for post-sales client support is as follows : (In ₹ crore) Particulars As at March 31, 2025 Balance at the beginning 1,464 Provision recognized / (reversed) 119 Provision utilized (618) Translation difference 28 Balance at the end 993 Provision for post-sales"
+        },
+        "E9": {
+          "id": "infosys-ar-25.pdf:p237:c4",
+          "source": "infosys-ar-25.pdf",
+          "page": 237,
+          "statement_scope": "standalone",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "contracts Provisions for onerous contracts are recognized when the expected benefits to be derived by the Company from a contract are lower than the unavoidable costs of meeting the future obligations under the contract. Provisions for estimated losses, if any, on incomplete contracts are recorded in the period in which such losses become probable based on the estimated efforts or costs to complete the contract. The provision is measured at"
+        },
+        "E10": {
+          "id": "infosys-ar-25.pdf:p316:c6",
+          "source": "infosys-ar-25.pdf",
+          "page": 316,
+          "statement_scope": "consolidated",
+          "fiscal_year": 2025,
+          "report_section": null,
+          "text": "and other provisions (In ₹ crore) Particulars Year ended March 31, 2025 2024 Current Others Post-sales client support and others 1,325 1,796 Other provisions pertaining to settlement (Refer to Note 2.24.2) 150 – Total provisions 1,475 1,796 The movement in the provision for post-sales client support is as follows : (In ₹ crore) Particulars Year ended March 31, 2025 Balance at the beginning 1,796 Provision recognized / (reversed) 166 Provision"
+        }
+      },
+      "model_claims": {
+        "claims": []
+      }
+    }
+  ]
+}

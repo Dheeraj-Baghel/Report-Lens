@@ -1,0 +1,12 @@
+Meridian Tools — FY2024 sample annual report
+
+Fictional data for the Report Lens tutorial. All amounts are in INR crore.
+
+Financial highlights
+Revenue for FY2024 was 120 crore. Operating profit was 18 crore.
+
+Operations
+The company opened a second assembly line and finished the year with 310 employees.
+
+Risks
+The board identified rising freight costs and a reliance on two component suppliers.

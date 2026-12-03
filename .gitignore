@@ -1,0 +1,11 @@
+/env/
+.env
+.env.*
+/.venv/
+__pycache__/
+*.py[cod]
+/.pytest_cache/
+/docs/infosys-ar-24.pdf
+/docs/infosys-ar-25.pdf
+/docs/practice.txt
+/eval/*_local.json

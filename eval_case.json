@@ -1,0 +1,58 @@
+[
+    {
+        "id": "currency-settlement",
+        "question": "When do foreign currency gains or losses count toward earnings once a deal is completed?",
+        "corpus": {"infosys-ar-25.pdf": [243, 323]},
+        "expected_evidence": [
+            {
+                "id": "infosys-ar-25.pdf:p243:c5", "source": "infosys-ar-25.pdf", "pdf_page": 243, "scope": "standalone",
+                "contains": "included in determining net profit for the period in which the transaction is settled"
+            },
+            {
+                "id": "infosys-ar-25.pdf:p323:c3", "source": "infosys-ar-25.pdf", "pdf_page": 323, "scope": "consolidated",
+                "contains": "included in determining net profit for the period in which the transaction is settled"
+            }
+        ],
+        "reference_answer": "Infosys includes realized foreign-currency transaction gains or losses in net profit for the period in which the transaction is settled. The standalone and consolidated statements give the same rule."
+    },
+    {
+        "id": "fy25-consolidated-settlement",
+        "question": "In FY2024-25 consolidated statements, when do realized foreign currency gains or losses count toward net profit?",
+        "corpus": {"infosys-ar-24.pdf": [240, 317, 318], "infosys-ar-25.pdf": [243, 323]},
+        "expected_evidence": [
+            {
+                "id": "infosys-ar-25.pdf:p323:c3", "source": "infosys-ar-25.pdf", "pdf_page": 323, "scope": "consolidated",
+                "contains": "included in determining net profit for the period in which the transaction is settled"
+            }
+        ],
+        "reference_answer": "The FY2024-25 consolidated statements recognize realized foreign-currency transaction gains or losses in net profit for the settlement period."
+    },
+    {
+        "id": "subsidiary-translation",
+        "question": "When translating foreign subsidiaries' financial statements, which exchange rate is used for revenue, expenses and cash flows?",
+        "corpus": {"infosys-ar-24.pdf": [240, 317, 318], "infosys-ar-25.pdf": [243, 323]},
+        "expected_evidence": [
+            {
+                "id": "infosys-ar-24.pdf:p318:c2", "source": "infosys-ar-24.pdf", "pdf_page": 318, "scope": "consolidated",
+                "contains": "using the average exchange rate for the respective periods"
+            },
+            {
+                "id": "infosys-ar-25.pdf:p323:c4", "source": "infosys-ar-25.pdf", "pdf_page": 323, "scope": "consolidated",
+                "contains": "using the average exchange rate for the respective periods"
+            }
+        ],
+        "reference_answer": "Both consolidated reports use the average exchange rate for the respective reporting periods to translate foreign subsidiaries' revenue, expenses, and cash flows."
+    },
+    {
+        "id": "fy24-ceo-ai",
+        "question": "In the FY2023-24 CEO letter, which examples of client generative AI projects involve building software or helping customers?",
+        "corpus": {"infosys-ar-24.pdf": [17], "infosys-ar-25.pdf": [17]},
+        "expected_evidence": [
+            {
+                "id": "infosys-ar-24.pdf:p17:c1", "source": "infosys-ar-24.pdf", "pdf_page": 17, "scope": null,
+                "contains": "software engineering, process optimization, customer support"
+            }
+        ],
+        "reference_answer": "The FY2023-24 CEO letter names software engineering and customer support as client uses of generative AI."
+    }
+]

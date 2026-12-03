@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Report Lens · Annual report Q&A</title>
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script src="/assets/app.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand"><span class="brand-mark" aria-hidden="true"></span>Report Lens</div>
+      <span class="report-year">Infosys FY2023–24 and FY2024–25</span>
+    </div>
+  </header>
+  <main>
+    <h1>Ask the annual reports</h1>
+    <p class="scope">Search both Infosys reports and open citations at the source PDF page.</p>
+
+    <form id="question-form" class="question-card">
+      <label for="question">Your question</label>
+      <textarea id="question" name="question" rows="3" maxlength="1000" required>When do foreign currency gains or losses count toward earnings once a deal is completed?</textarea>
+      <div class="form-footer">
+        <button type="submit" id="ask">Ask Report Lens <span aria-hidden="true">→</span></button>
+      </div>
+    </form>
+
+    <p id="status" class="status" role="status" aria-live="polite" hidden></p>
+    <section id="answer" class="answer-card" aria-labelledby="answer-heading" hidden>
+      <h2 id="answer-heading">Answer</h2>
+      <div id="claims"></div>
+    </section>
+  </main>
+</body>
+</html>
